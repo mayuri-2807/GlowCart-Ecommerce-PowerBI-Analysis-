@@ -38,7 +38,7 @@ The analysis revealed key insights into GlowCart’s sales performance and order
 
 ### Customer & Order Operations Dashboard
 
-![Customer and Order Operations](screenshots/02_Customer_Order_Operations.png)
+![Customer and Order Operations](screenshots/02_Customer_Order_Operations.png.png)
 
 ## Business Recommendations
 
