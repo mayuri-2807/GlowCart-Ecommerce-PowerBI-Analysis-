@@ -1,0 +1,2506 @@
+customer_id,signup_date,city,state,acquisition_channel,customer_segment,age_band,gender
+C00001,2025-02-26,Aurangabad,Maharashtra,Organic Search,New,35-44,Prefer not to say
+C00002,2024-09-11,Nashik,Maharashtra,Instagram,New,18-24,Prefer not to say
+C00003,2025-04-26,Mumbai,Maharashtra,Paid Search,New,45-54,Non-binary
+C00004,2024-08-21,Delhi,Delhi,Paid Search,New,25-34,Prefer not to say
+C00005,2024-10-12,Hyderabad,Telangana,Organic Search,Loyal,35-44,Non-binary
+C00006,2025-06-05,Nashik,Maharashtra,YouTube,Returning,55+,Non-binary
+C00007,2024-04-28,Mumbai,Maharashtra,Instagram,New,35-44,Female
+C00008,2025-09-02,Pune,Maharashtra,YouTube,New,35-44,Prefer not to say
+C00009,2025-06-07,Nagpur,Maharashtra,Organic Search,New,55+,Male
+C00010,2024-02-15,Delhi,Delhi,Direct,New,55+,Male
+C00011,2025-03-17,Hyderabad,Telangana,Organic Search,Loyal,35-44,Non-binary
+C00012,2024-05-07,Nashik,Maharashtra,Direct,Loyal,55+,Non-binary
+C00013,2025-02-22,Nashik,Maharashtra,Instagram,New,35-44,Male
+C00014,2025-03-06,Bengaluru,Karnataka,Direct,Loyal,25-34,Non-binary
+C00015,2025-07-15,Chennai,Tamil Nadu,Organic Search,New,25-34,Prefer not to say
+C00016,2025-09-13,Nagpur,Maharashtra,Direct,New,45-54,Prefer not to say
+C00017,2024-08-06,Nashik,Maharashtra,Referral,New,25-34,Female
+C00018,2025-06-11,Delhi,Delhi,Direct,Returning,35-44,Female
+C00019,2025-11-19,Bengaluru,Karnataka,Instagram,New,25-34,Male
+C00020,2024-02-17,Mumbai,Maharashtra,Paid Search,Loyal,55+,Female
+C00021,2025-02-28,Kolkata,West Bengal,Direct,Returning,45-54,Prefer not to say
+C00022,2024-09-06,Chennai,Tamil Nadu,Paid Search,Returning,18-24,Female
+C00023,2024-08-12,Chennai,Tamil Nadu,Paid Search,Returning,55+,Prefer not to say
+C00024,2025-07-24,Mumbai,Maharashtra,Paid Search,Loyal,18-24,Prefer not to say
+C00025,2025-04-20,Aurangabad,Maharashtra,Direct,Returning,55+,Non-binary
+C00026,2025-09-19,Kolkata,West Bengal,Direct,Loyal,45-54,Prefer not to say
+C00027,2025-05-01,Aurangabad,Maharashtra,YouTube,New,25-34,Non-binary
+C00028,2025-05-11,Jaipur,Rajasthan,Direct,New,45-54,Female
+C00029,2024-10-19,Ahmedabad,Gujarat,Paid Search,New,35-44,Female
+C00030,2024-06-03,Aurangabad,Maharashtra,Paid Search,New,25-34,Male
+C00031,2025-02-28,Pune,Maharashtra,YouTube,New,45-54,Prefer not to say
+C00032,2024-07-30,Mumbai,Maharashtra,YouTube,New,55+,Female
+C00033,2025-01-24,Nagpur,Maharashtra,YouTube,New,35-44,Non-binary
+C00034,2025-03-05,Chennai,Tamil Nadu,Referral,Returning,55+,Male
+C00035,2024-08-12,Kolkata,West Bengal,Instagram,New,18-24,Prefer not to say
+C00036,2025-11-15,Hyderabad,Telangana,Direct,Returning,25-34,Prefer not to say
+C00037,2025-09-29,Aurangabad,Maharashtra,Referral,New,45-54,Female
+C00038,2025-10-20,Pune,Maharashtra,YouTube,New,45-54,Male
+C00039,2024-09-23,Mumbai,Maharashtra,YouTube,New,45-54,Non-binary
+C00040,2025-01-23,Hyderabad,Telangana,Instagram,Returning,45-54,Non-binary
+C00041,2025-04-26,Pune,Maharashtra,Organic Search,Returning,18-24,Non-binary
+C00042,2025-10-27,Bengaluru,Karnataka,Organic Search,Returning,18-24,Female
+C00043,2024-07-23,Bengaluru,Karnataka,Organic Search,Returning,25-34,Male
+C00044,2025-11-16,Kolkata,West Bengal,Organic Search,Returning,25-34,Prefer not to say
+C00045,2024-09-19,Ahmedabad,Gujarat,Instagram,New,55+,Female
+C00046,2024-11-14,Aurangabad,Maharashtra,Organic Search,Returning,35-44,Prefer not to say
+C00047,2024-07-22,Chennai,Tamil Nadu,Organic Search,Returning,25-34,Female
+C00048,2024-11-04,Ahmedabad,Gujarat,Direct,Returning,18-24,Female
+C00049,2025-06-29,Hyderabad,Telangana,YouTube,Returning,18-24,Non-binary
+C00050,2025-03-06,Mumbai,Maharashtra,YouTube,New,35-44,Prefer not to say
+C00051,2024-06-05,Ahmedabad,Gujarat,YouTube,New,55+,Non-binary
+C00052,2025-07-05,Nagpur,Maharashtra,YouTube,New,55+,Non-binary
+C00053,2024-09-08,Hyderabad,Telangana,Organic Search,New,45-54,Male
+C00054,2025-08-06,Kolkata,West Bengal,Referral,Returning,35-44,Female
+C00055,2024-11-28,Kolkata,West Bengal,Paid Search,Returning,35-44,Non-binary
+C00056,2024-10-13,Hyderabad,Telangana,Referral,Returning,35-44,Female
+C00057,2024-07-14,Jaipur,Rajasthan,Organic Search,New,45-54,Prefer not to say
+C00058,2024-09-03,Jaipur,Rajasthan,Direct,New,45-54,Prefer not to say
+C00059,2024-04-05,Mumbai,Maharashtra,Instagram,New,25-34,Non-binary
+C00060,2025-08-18,Nashik,Maharashtra,Instagram,New,55+,Non-binary
+C00061,2025-07-17,Chennai,Tamil Nadu,Instagram,New,45-54,Non-binary
+C00062,2024-09-14,Delhi,Delhi,Paid Search,New,25-34,Non-binary
+C00063,2025-07-02,Pune,Maharashtra,Direct,New,25-34,Prefer not to say
+C00064,2025-08-26,Delhi,Delhi,Referral,Returning,18-24,Male
+C00065,2024-08-20,Delhi,Delhi,Instagram,New,18-24,Male
+C00066,2024-02-16,Delhi,Delhi,Organic Search,Returning,25-34,Prefer not to say
+C00067,2024-01-13,Pune,Maharashtra,Referral,New,45-54,Prefer not to say
+C00068,2024-07-07,Hyderabad,Telangana,Organic Search,New,45-54,Female
+C00069,2025-02-14,Pune,Maharashtra,YouTube,New,18-24,Male
+C00070,2025-07-30,Aurangabad,Maharashtra,Instagram,New,25-34,Female
+C00071,2025-03-02,Jaipur,Rajasthan,Referral,Returning,55+,Male
+C00072,2025-01-24,Jaipur,Rajasthan,YouTube,Loyal,35-44,Prefer not to say
+C00073,2025-08-05,Delhi,Delhi,Referral,New,18-24,Male
+C00074,2024-08-04,Nashik,Maharashtra,Instagram,Returning,25-34,Male
+C00075,2025-07-19,Aurangabad,Maharashtra,Organic Search,New,45-54,Prefer not to say
+C00076,2025-08-31,Ahmedabad,Gujarat,YouTube,New,25-34,Non-binary
+C00077,2024-10-16,Ahmedabad,Gujarat,Direct,Loyal,18-24,Male
+C00078,2025-10-02,Delhi,Delhi,Referral,Returning,25-34,Prefer not to say
+C00079,2025-07-11,Pune,Maharashtra,Paid Search,Returning,35-44,Male
+C00080,2024-03-02,Pune,Maharashtra,Paid Search,Returning,55+,Non-binary
+C00081,2024-05-07,Kolkata,West Bengal,YouTube,Returning,45-54,Non-binary
+C00082,2025-07-06,Jaipur,Rajasthan,YouTube,New,55+,Female
+C00083,2024-11-26,Chennai,Tamil Nadu,Referral,New,18-24,Male
+C00084,2025-08-12,Nashik,Maharashtra,Referral,Loyal,35-44,Female
+C00085,2025-04-26,Aurangabad,Maharashtra,Referral,Returning,35-44,Male
+C00086,2025-03-22,Nagpur,Maharashtra,Direct,Returning,18-24,Prefer not to say
+C00087,2025-02-22,Hyderabad,Telangana,Instagram,New,18-24,Male
+C00088,2025-02-25,Hyderabad,Telangana,Direct,Returning,45-54,Female
+C00089,2024-03-31,Kolkata,West Bengal,Instagram,New,18-24,Prefer not to say
+C00090,2024-01-02,Jaipur,Rajasthan,Direct,Loyal,45-54,Prefer not to say
+C00091,2024-07-11,Mumbai,Maharashtra,Referral,New,45-54,Prefer not to say
+C00092,2024-07-27,Mumbai,Maharashtra,Instagram,Returning,35-44,Prefer not to say
+C00093,2025-05-11,Ahmedabad,Gujarat,Organic Search,New,55+,Male
+C00094,2024-06-11,Ahmedabad,Gujarat,Instagram,Returning,55+,Prefer not to say
+C00095,2024-08-18,Pune,Maharashtra,Organic Search,New,18-24,Male
+C00096,2024-10-25,Kolkata,West Bengal,Referral,Returning,45-54,Prefer not to say
+C00097,2024-09-06,Kolkata,West Bengal,YouTube,Returning,45-54,Male
+C00098,2025-06-04,Nagpur,Maharashtra,Direct,Loyal,18-24,Non-binary
+C00099,2024-12-14,Chennai,Tamil Nadu,Referral,New,18-24,Non-binary
+C00100,2024-11-01,Ahmedabad,Gujarat,Referral,Returning,45-54,Male
+C00101,2025-07-05,Kolkata,West Bengal,YouTube,New,55+,Prefer not to say
+C00102,2024-11-25,Kolkata,West Bengal,Paid Search,Loyal,25-34,Prefer not to say
+C00103,2025-02-24,Bengaluru,Karnataka,Organic Search,New,45-54,Prefer not to say
+C00104,2025-11-10,Chennai,Tamil Nadu,Direct,Loyal,45-54,Female
+C00105,2025-05-29,Aurangabad,Maharashtra,Referral,New,18-24,Prefer not to say
+C00106,2025-06-22,Pune,Maharashtra,YouTube,New,25-34,Prefer not to say
+C00107,2024-06-07,Nashik,Maharashtra,Organic Search,New,35-44,Non-binary
+C00108,2025-02-11,Nagpur,Maharashtra,Direct,New,35-44,Prefer not to say
+C00109,2025-10-03,Hyderabad,Telangana,Direct,Loyal,45-54,Female
+C00110,2024-03-11,Nagpur,Maharashtra,Paid Search,Returning,35-44,Male
+C00111,2024-04-02,Ahmedabad,Gujarat,YouTube,Loyal,18-24,Prefer not to say
+C00112,2024-11-02,Aurangabad,Maharashtra,Organic Search,New,18-24,Non-binary
+C00113,2025-01-18,Hyderabad,Telangana,YouTube,New,55+,Prefer not to say
+C00114,2025-11-29,Nagpur,Maharashtra,Paid Search,New,18-24,Prefer not to say
+C00115,2025-11-30,Nagpur,Maharashtra,Paid Search,Returning,55+,Male
+C00116,2025-04-17,Bengaluru,Karnataka,Direct,New,35-44,Female
+C00117,2024-10-21,Kolkata,West Bengal,Direct,Returning,18-24,Prefer not to say
+C00118,2025-08-24,Hyderabad,Telangana,Instagram,Returning,45-54,Non-binary
+C00119,2024-11-05,Kolkata,West Bengal,Paid Search,Loyal,45-54,Female
+C00120,2025-01-25,Bengaluru,Karnataka,Referral,New,35-44,Non-binary
+C00121,2025-11-05,Mumbai,Maharashtra,YouTube,New,55+,Female
+C00122,2025-05-23,Nagpur,Maharashtra,Instagram,Returning,25-34,Non-binary
+C00123,2025-10-13,Bengaluru,Karnataka,Paid Search,Returning,25-34,Female
+C00124,2025-10-23,Nashik,Maharashtra,Organic Search,New,45-54,Female
+C00125,2025-01-08,Nagpur,Maharashtra,Direct,New,35-44,Non-binary
+C00126,2025-03-01,Ahmedabad,Gujarat,Paid Search,New,55+,Non-binary
+C00127,2025-05-28,Jaipur,Rajasthan,Instagram,Returning,35-44,Prefer not to say
+C00128,2024-12-12,Delhi,Delhi,Organic Search,New,18-24,Male
+C00129,2025-11-23,Bengaluru,Karnataka,Direct,Returning,45-54,Non-binary
+C00130,2025-02-08,Pune,Maharashtra,Organic Search,New,18-24,Prefer not to say
+C00131,2025-11-19,Hyderabad,Telangana,Direct,Returning,55+,Prefer not to say
+C00132,2025-01-15,Nashik,Maharashtra,Organic Search,Returning,45-54,Female
+C00133,2025-07-28,Nagpur,Maharashtra,Instagram,Loyal,25-34,Female
+C00134,2025-04-20,Nashik,Maharashtra,Direct,New,45-54,Female
+C00135,2024-02-16,Aurangabad,Maharashtra,Organic Search,New,45-54,Female
+C00136,2024-08-28,Pune,Maharashtra,Referral,New,45-54,Non-binary
+C00137,2025-07-07,Nashik,Maharashtra,YouTube,Returning,25-34,Prefer not to say
+C00138,2024-04-11,Nashik,Maharashtra,YouTube,Returning,35-44,Female
+C00139,2025-01-14,Ahmedabad,Gujarat,Paid Search,New,25-34,Non-binary
+C00140,2025-01-11,Pune,Maharashtra,Referral,Loyal,35-44,Female
+C00141,2024-10-09,Chennai,Tamil Nadu,Paid Search,Loyal,45-54,Female
+C00142,2024-08-05,Nashik,Maharashtra,Direct,Returning,18-24,Female
+C00143,2024-09-06,Hyderabad,Telangana,Paid Search,Returning,25-34,Female
+C00144,2024-07-31,Jaipur,Rajasthan,Referral,New,25-34,Non-binary
+C00145,2025-09-02,Aurangabad,Maharashtra,Organic Search,New,25-34,Male
+C00146,2024-09-13,Jaipur,Rajasthan,Paid Search,New,18-24,Male
+C00147,2025-01-01,Mumbai,Maharashtra,Paid Search,Returning,18-24,Male
+C00148,2024-02-23,Delhi,Delhi,Paid Search,Returning,55+,Female
+C00149,2024-03-06,Ahmedabad,Gujarat,YouTube,New,35-44,Female
+C00150,2025-05-30,Kolkata,West Bengal,Paid Search,Loyal,18-24,Non-binary
+C00151,2025-10-20,Kolkata,West Bengal,Organic Search,New,45-54,Prefer not to say
+C00152,2024-04-20,Chennai,Tamil Nadu,YouTube,Returning,45-54,Female
+C00153,2024-11-25,Pune,Maharashtra,Referral,New,25-34,Non-binary
+C00154,2025-10-10,Nagpur,Maharashtra,Referral,Returning,35-44,Prefer not to say
+C00155,2025-06-27,Nagpur,Maharashtra,Instagram,New,55+,Prefer not to say
+C00156,2024-04-27,Pune,Maharashtra,Direct,Returning,55+,Male
+C00157,2025-04-07,Chennai,Tamil Nadu,Paid Search,New,45-54,Prefer not to say
+C00158,2024-04-07,Chennai,Tamil Nadu,Instagram,New,35-44,Non-binary
+C00159,2025-04-30,Aurangabad,Maharashtra,Organic Search,New,18-24,Female
+C00160,2024-04-08,Chennai,Tamil Nadu,Direct,Returning,25-34,Female
+C00161,2025-07-29,Nagpur,Maharashtra,Referral,New,18-24,Prefer not to say
+C00162,2025-11-12,Hyderabad,Telangana,YouTube,Loyal,18-24,Non-binary
+C00163,2024-11-15,Nagpur,Maharashtra,Instagram,New,55+,Male
+C00164,2025-11-03,Aurangabad,Maharashtra,YouTube,New,18-24,Non-binary
+C00165,2025-01-11,Jaipur,Rajasthan,Organic Search,Returning,55+,Male
+C00166,2025-07-28,Chennai,Tamil Nadu,Referral,Returning,55+,Female
+C00167,2025-11-04,Nagpur,Maharashtra,Direct,New,25-34,Non-binary
+C00168,2024-11-12,Ahmedabad,Gujarat,Instagram,New,25-34,Male
+C00169,2025-11-04,Nagpur,Maharashtra,YouTube,New,18-24,Female
+C00170,2025-06-27,Ahmedabad,Gujarat,Paid Search,New,45-54,Non-binary
+C00171,2025-01-13,Aurangabad,Maharashtra,Instagram,Returning,55+,Female
+C00172,2024-06-08,Mumbai,Maharashtra,Paid Search,Returning,18-24,Female
+C00173,2025-03-29,Delhi,Delhi,Direct,New,55+,Prefer not to say
+C00174,2024-10-06,Chennai,Tamil Nadu,Paid Search,Returning,18-24,Non-binary
+C00175,2024-04-23,Chennai,Tamil Nadu,Instagram,Returning,55+,Prefer not to say
+C00176,2025-11-14,Jaipur,Rajasthan,Instagram,New,45-54,Female
+C00177,2024-07-28,Mumbai,Maharashtra,Instagram,Loyal,25-34,Non-binary
+C00178,2024-12-01,Delhi,Delhi,Organic Search,New,45-54,Male
+C00179,2025-01-24,Aurangabad,Maharashtra,Referral,Returning,55+,Non-binary
+C00180,2025-02-10,Pune,Maharashtra,Direct,New,18-24,Prefer not to say
+C00181,2024-11-16,Pune,Maharashtra,Referral,New,45-54,Prefer not to say
+C00182,2024-04-27,Delhi,Delhi,YouTube,New,35-44,Male
+C00183,2025-04-16,Nagpur,Maharashtra,Direct,Loyal,18-24,Prefer not to say
+C00184,2024-09-06,Pune,Maharashtra,YouTube,Returning,55+,Female
+C00185,2024-11-13,Chennai,Tamil Nadu,Direct,New,35-44,Male
+C00186,2025-06-06,Pune,Maharashtra,Direct,New,55+,Male
+C00187,2024-12-25,Hyderabad,Telangana,Direct,Loyal,25-34,Male
+C00188,2024-05-29,Pune,Maharashtra,Instagram,New,55+,Male
+C00189,2024-03-18,Nashik,Maharashtra,Paid Search,Loyal,45-54,Prefer not to say
+C00190,2025-08-16,Nagpur,Maharashtra,YouTube,Returning,55+,Non-binary
+C00191,2024-11-19,Nashik,Maharashtra,Paid Search,New,45-54,Prefer not to say
+C00192,2024-11-06,Nashik,Maharashtra,Instagram,Returning,35-44,Female
+C00193,2025-04-17,Delhi,Delhi,YouTube,New,35-44,Non-binary
+C00194,2025-10-22,Pune,Maharashtra,Organic Search,Returning,55+,Prefer not to say
+C00195,2025-08-17,Kolkata,West Bengal,Referral,Loyal,18-24,Prefer not to say
+C00196,2025-10-29,Nagpur,Maharashtra,Paid Search,New,45-54,Male
+C00197,2025-04-06,Mumbai,Maharashtra,Organic Search,Returning,35-44,Female
+C00198,2025-10-23,Jaipur,Rajasthan,Paid Search,New,45-54,Prefer not to say
+C00199,2025-06-19,Jaipur,Rajasthan,Referral,New,35-44,Non-binary
+C00200,2025-02-22,Chennai,Tamil Nadu,Instagram,Returning,18-24,Non-binary
+C00201,2024-12-03,Pune,Maharashtra,Organic Search,Returning,45-54,Non-binary
+C00202,2025-11-03,Delhi,Delhi,Referral,Loyal,35-44,Female
+C00203,2025-11-10,Nagpur,Maharashtra,Paid Search,Loyal,35-44,Prefer not to say
+C00204,2025-09-01,Aurangabad,Maharashtra,Direct,Loyal,35-44,Prefer not to say
+C00205,2024-12-02,Nashik,Maharashtra,Paid Search,Returning,55+,Female
+C00206,2025-11-17,Nashik,Maharashtra,YouTube,Returning,18-24,Non-binary
+C00207,2024-07-03,Delhi,Delhi,Paid Search,New,45-54,Male
+C00208,2024-05-20,Bengaluru,Karnataka,Paid Search,New,18-24,Female
+C00209,2024-12-10,Nashik,Maharashtra,Referral,New,45-54,Male
+C00210,2024-07-04,Aurangabad,Maharashtra,Direct,Returning,25-34,Prefer not to say
+C00211,2025-02-24,Mumbai,Maharashtra,Instagram,Returning,25-34,Prefer not to say
+C00212,2024-10-18,Nagpur,Maharashtra,Direct,Returning,25-34,Male
+C00213,2025-04-25,Delhi,Delhi,Paid Search,New,55+,Prefer not to say
+C00214,2024-10-15,Kolkata,West Bengal,YouTube,Returning,45-54,Male
+C00215,2025-09-11,Bengaluru,Karnataka,Paid Search,Loyal,18-24,Prefer not to say
+C00216,2025-07-21,Hyderabad,Telangana,Organic Search,Returning,55+,Female
+C00217,2024-03-26,Delhi,Delhi,Paid Search,New,55+,Male
+C00218,2024-04-03,Chennai,Tamil Nadu,Paid Search,Returning,35-44,Female
+C00219,2024-02-24,Chennai,Tamil Nadu,YouTube,Returning,25-34,Prefer not to say
+C00220,2025-01-18,Pune,Maharashtra,Paid Search,New,18-24,Non-binary
+C00221,2024-05-20,Aurangabad,Maharashtra,Organic Search,New,45-54,Male
+C00222,2025-04-25,Ahmedabad,Gujarat,YouTube,Returning,18-24,Female
+C00223,2024-08-08,Delhi,Delhi,Paid Search,Returning,55+,Prefer not to say
+C00224,2024-10-22,Pune,Maharashtra,Paid Search,New,18-24,Male
+C00225,2025-10-16,Chennai,Tamil Nadu,Referral,New,18-24,Prefer not to say
+C00226,2025-07-02,Nagpur,Maharashtra,Organic Search,Returning,55+,Male
+C00227,2024-05-27,Ahmedabad,Gujarat,Instagram,New,55+,Non-binary
+C00228,2025-08-07,Bengaluru,Karnataka,YouTube,New,18-24,Non-binary
+C00229,2025-06-22,Pune,Maharashtra,Referral,Returning,55+,Female
+C00230,2025-04-26,Chennai,Tamil Nadu,Organic Search,Returning,35-44,Non-binary
+C00231,2024-01-17,Ahmedabad,Gujarat,Instagram,Returning,35-44,Male
+C00232,2025-11-03,Ahmedabad,Gujarat,Direct,New,55+,Non-binary
+C00233,2024-02-15,Aurangabad,Maharashtra,Instagram,Returning,25-34,Prefer not to say
+C00234,2025-05-05,Ahmedabad,Gujarat,Direct,New,25-34,Female
+C00235,2025-04-13,Ahmedabad,Gujarat,Organic Search,New,18-24,Male
+C00236,2024-11-19,Mumbai,Maharashtra,Instagram,Returning,55+,Prefer not to say
+C00237,2024-02-07,Delhi,Delhi,Direct,New,35-44,Female
+C00238,2024-12-05,Nashik,Maharashtra,Instagram,New,35-44,Prefer not to say
+C00239,2025-03-26,Chennai,Tamil Nadu,YouTube,New,25-34,Prefer not to say
+C00240,2025-05-24,Ahmedabad,Gujarat,Instagram,Loyal,55+,Non-binary
+C00241,2025-03-10,Pune,Maharashtra,Organic Search,New,25-34,Non-binary
+C00242,2024-04-15,Hyderabad,Telangana,Organic Search,New,35-44,Non-binary
+C00243,2025-09-09,Kolkata,West Bengal,Direct,New,45-54,Non-binary
+C00244,2024-02-13,Kolkata,West Bengal,Direct,Loyal,35-44,Prefer not to say
+C00245,2025-10-16,Delhi,Delhi,Organic Search,New,45-54,Non-binary
+C00246,2025-11-26,Jaipur,Rajasthan,Paid Search,Loyal,25-34,Prefer not to say
+C00247,2024-05-09,Pune ,Maharashtra,Organic Search,New,35-44,Non-binary
+C00248,2025-08-03,Chennai,Tamil Nadu,Organic Search,Returning,45-54,Non-binary
+C00249,2025-03-30,Hyderabad,Telangana,Organic Search,Returning,55+,Non-binary
+C00250,2024-11-17,Chennai,Tamil Nadu,Direct,New,18-24,Female
+C00251,2024-07-09,Ahmedabad,Gujarat,YouTube,Returning,55+,Female
+C00252,2024-09-23,Delhi,Delhi,Direct,New,55+,Non-binary
+C00253,2025-05-17,Ahmedabad,Gujarat,Paid Search,New,18-24,Prefer not to say
+C00254,2025-03-31,Aurangabad,Maharashtra,Organic Search,Returning,35-44,Non-binary
+C00255,2024-03-07,Ahmedabad,Gujarat,Referral,Returning,35-44,Male
+C00256,2025-10-15,Ahmedabad,Gujarat,Paid Search,Returning,55+,Male
+C00257,2024-07-24,Pune,Maharashtra,Paid Search,New,45-54,Female
+C00258,2025-07-21,Hyderabad,Telangana,Referral,New,55+,Male
+C00259,2024-03-29,Nagpur,Maharashtra,Organic Search,New,45-54,Prefer not to say
+C00260,2025-08-11,Chennai,Tamil Nadu,Organic Search,New,35-44,Female
+C00261,2025-04-22,Kolkata,West Bengal,Direct,Returning,25-34,Male
+C00262,2025-03-19,Aurangabad,Maharashtra,Referral,Loyal,18-24,Female
+C00263,2024-06-05,Jaipur,Rajasthan,Instagram,New,35-44,Male
+C00264,2025-06-15,Hyderabad,Telangana,Instagram,Returning,35-44,Male
+C00265,2025-07-18,Nashik,Maharashtra,Instagram,New,35-44,Female
+C00266,2025-10-18,Jaipur,Rajasthan,Paid Search,Returning,55+,Male
+C00267,2025-11-05,Aurangabad,Maharashtra,Referral,Returning,55+,Non-binary
+C00268,2024-02-12,Nagpur,Maharashtra,Organic Search,New,55+,Non-binary
+C00269,2024-08-03,Nashik,Maharashtra,Referral,New,18-24,Prefer not to say
+C00270,2025-07-12,Nashik,Maharashtra,Instagram,Returning,35-44,Prefer not to say
+C00271,2025-02-19,Bengaluru,Karnataka,Instagram,New,18-24,Male
+C00272,2025-03-01,Kolkata,West Bengal,YouTube,New,35-44,Male
+C00273,2024-11-22,Hyderabad,Telangana,Direct,Loyal,35-44,Prefer not to say
+C00274,2025-01-14,Aurangabad,Maharashtra,Referral,Returning,35-44,Male
+C00275,2024-05-05,Kolkata,West Bengal,Instagram,New,25-34,Female
+C00276,2024-10-24,Mumbai,Maharashtra,YouTube,Loyal,45-54,Male
+C00277,2024-12-01,Aurangabad,Maharashtra,Referral,Returning,25-34,Male
+C00278,2025-06-11,Kolkata,West Bengal,YouTube,Returning,35-44,Prefer not to say
+C00279,2024-04-02,Mumbai,Maharashtra,YouTube,Returning,25-34,Male
+C00280,2024-12-27,Nagpur,Maharashtra,Organic Search,New,45-54,Prefer not to say
+C00281,2025-07-03,Delhi,Delhi,Organic Search,Returning,45-54,Male
+C00282,2025-01-09,Delhi,Delhi,YouTube,New,45-54,Female
+C00283,2025-07-29,Nagpur,Maharashtra,Paid Search,New,35-44,Female
+C00284,2025-05-31,Chennai,Tamil Nadu,YouTube,Returning,35-44,Female
+C00285,2024-04-09,Aurangabad,Maharashtra,YouTube,New,35-44,Non-binary
+C00286,2024-07-22,Aurangabad,Maharashtra,Referral,Returning,55+,Female
+C00287,2024-02-09,Mumbai,Maharashtra,Paid Search,Returning,45-54,Prefer not to say
+C00288,2025-09-12,Aurangabad,Maharashtra,Referral,New,55+,Non-binary
+C00289,2025-02-06,Aurangabad,Maharashtra,Referral,Returning,35-44,Non-binary
+C00290,2025-06-05,Jaipur,Rajasthan,Referral,Returning,55+,Non-binary
+C00291,2024-01-18,Kolkata,West Bengal,Instagram,New,18-24,Prefer not to say
+C00292,2024-11-11,Nagpur,Maharashtra,Direct,Loyal,18-24,Prefer not to say
+C00293,2025-11-02,Delhi,Delhi,Referral,Returning,18-24,Prefer not to say
+C00294,2025-06-20,Aurangabad,Maharashtra,Direct,Returning,45-54,Male
+C00295,2024-09-05,Nashik,Maharashtra,Organic Search,Returning,18-24,Male
+C00296,2025-03-27,Mumbai,Maharashtra,Instagram,New,45-54,Male
+C00297,2025-05-28,Chennai,Tamil Nadu,Referral,Loyal,18-24,Male
+C00298,2024-07-31,Jaipur,Rajasthan,Referral,New,45-54,Prefer not to say
+C00299,2024-06-26,Hyderabad,Telangana,YouTube,Loyal,35-44,Non-binary
+C00300,2025-11-28,Nashik,Maharashtra,Direct,Returning,35-44,Prefer not to say
+C00301,2024-09-09,Bengaluru,Karnataka,Instagram,Returning,25-34,Non-binary
+C00302,2024-07-31,Delhi,Delhi,Direct,Returning,35-44,Prefer not to say
+C00303,2025-07-27,Hyderabad,Telangana,Direct,New,18-24,Prefer not to say
+C00304,2024-12-19,Chennai,Tamil Nadu,Paid Search,New,35-44,Female
+C00305,2025-03-28,Hyderabad,Telangana,Direct,New,45-54,Male
+C00306,2025-07-05,Bengaluru,Karnataka,Instagram,Loyal,35-44,Male
+C00307,2025-09-22,Pune,Maharashtra,Direct,Returning,25-34,Female
+C00308,2025-06-27,Nashik,Maharashtra,Paid Search,Returning,18-24,Female
+C00309,2024-12-04,Chennai,Tamil Nadu,Direct,New,25-34,Female
+C00310,2024-06-10,Jaipur,Rajasthan,YouTube,Returning,45-54,Prefer not to say
+C00311,2024-07-23,Nashik,Maharashtra,Instagram,New,18-24,Female
+C00312,2025-08-10,Nashik,Maharashtra,Paid Search,Returning,18-24,Male
+C00313,2024-06-29,Chennai,Tamil Nadu,Organic Search,Loyal,45-54,Prefer not to say
+C00314,2024-10-23,Aurangabad,Maharashtra,Organic Search,New,55+,Female
+C00315,2024-10-18,Hyderabad,Telangana,YouTube,Loyal,55+,Prefer not to say
+C00316,2025-05-31,Aurangabad,Maharashtra,YouTube,New,18-24,Non-binary
+C00317,2025-04-14,Aurangabad,Maharashtra,Direct,New,25-34,Female
+C00318,2024-12-11,Ahmedabad,Gujarat,Instagram,Returning,25-34,Male
+C00319,2025-10-16,Nagpur,Maharashtra,YouTube,Returning,55+,Non-binary
+C00320,2025-02-14,Pune,Maharashtra,Direct,New,25-34,Prefer not to say
+C00321,2024-09-11,Hyderabad,Telangana,Organic Search,New,25-34,Prefer not to say
+C00322,2024-12-03,Delhi,Delhi,Instagram,Returning,55+,Female
+C00323,2025-10-31,Delhi,Delhi,Instagram,Returning,18-24,Female
+C00324,2024-11-10,Kolkata,West Bengal,Paid Search,New,55+,Non-binary
+C00325,2024-04-30,Ahmedabad,Gujarat,Direct,Loyal,35-44,Non-binary
+C00326,2024-08-14,Nagpur,Maharashtra,Paid Search,Loyal,45-54,Male
+C00327,2025-09-12,Kolkata,West Bengal,Instagram,New,55+,Prefer not to say
+C00328,2025-11-11,Jaipur,Rajasthan,Paid Search,Returning,55+,Female
+C00329,2025-04-02,Jaipur,Rajasthan,Referral,Returning,18-24,Female
+C00330,2025-07-14,Mumbai,Maharashtra,Referral,New,55+,Male
+C00331,2024-12-01,Aurangabad,Maharashtra,Referral,New,25-34,Prefer not to say
+C00332,2025-06-06,Pune,Maharashtra,YouTube,Returning,45-54,Male
+C00333,2025-03-01,Jaipur,Rajasthan,YouTube,Returning,55+,Prefer not to say
+C00334,2024-11-11,Nashik,Maharashtra,Direct,New,35-44,Female
+C00335,2024-08-11,Ahmedabad,Gujarat,Referral,New,45-54,Non-binary
+C00336,2024-03-06,Ahmedabad,Gujarat,Referral,Loyal,18-24,Prefer not to say
+C00337,2024-10-20,Mumbai,Maharashtra,YouTube,New,25-34,Prefer not to say
+C00338,2025-01-26,Hyderabad,Telangana,YouTube,Loyal,45-54,Prefer not to say
+C00339,2025-11-30,Pune,Maharashtra,Direct,Loyal,25-34,Non-binary
+C00340,2024-07-01,Pune,Maharashtra,Referral,New,25-34,Male
+C00341,2024-01-24,Mumbai,Maharashtra,Instagram,New,55+,Prefer not to say
+C00342,2025-01-23,Jaipur,Rajasthan,Paid Search,New,35-44,Male
+C00343,2024-07-12,Delhi,Delhi,Direct,Returning,18-24,Prefer not to say
+C00344,2024-01-17,Nagpur,Maharashtra,Paid Search,New,18-24,Female
+C00345,2025-09-04,Kolkata,West Bengal,Direct,Returning,18-24,Male
+C00346,2024-02-15,Ahmedabad,Gujarat,YouTube,New,55+,Male
+C00347,2024-05-23,Mumbai,Maharashtra,Referral,Loyal,25-34,Non-binary
+C00348,2025-09-04,Nagpur,Maharashtra,Direct,Returning,25-34,Non-binary
+C00349,2025-11-07,Aurangabad,Maharashtra,Referral,New,35-44,Non-binary
+C00350,2025-07-24,Mumbai,Maharashtra,Referral,Loyal,25-34,Prefer not to say
+C00351,2025-05-22,Jaipur,Rajasthan,Organic Search,Loyal,45-54,Non-binary
+C00352,2025-03-02,Ahmedabad,Gujarat,YouTube,New,45-54,Male
+C00353,2025-04-29,Jaipur,Rajasthan,Paid Search,Returning,35-44,Male
+C00354,2024-02-29,Kolkata,West Bengal,Referral,New,45-54,Male
+C00355,2024-09-05,Chennai,Tamil Nadu,Instagram,New,18-24,Prefer not to say
+C00356,2024-04-04,Hyderabad,Telangana,Referral,Returning,25-34,Female
+C00357,2025-01-21,Delhi,Delhi,Direct,Returning,18-24,Female
+C00358,2025-08-24,Bengaluru,Karnataka,Direct,Returning,25-34,Prefer not to say
+C00359,2024-12-06,Bengaluru,Karnataka,Instagram,Loyal,18-24,Male
+C00360,2024-04-30,Bengaluru,Karnataka,Direct,Loyal,45-54,Male
+C00361,2025-09-10,Ahmedabad,Gujarat,Direct,New,25-34,Non-binary
+C00362,2025-01-24,Delhi,Delhi,YouTube,Returning,35-44,Non-binary
+C00363,2025-01-03,Delhi,Delhi,Referral,Loyal,45-54,Female
+C00364,2025-04-25,Ahmedabad,Gujarat,Instagram,Loyal,,Non-binary
+C00365,2024-02-16,Chennai,Tamil Nadu,Referral,Loyal,25-34,Female
+C00366,2025-07-20,Delhi,Delhi,Referral,Returning,45-54,Non-binary
+C00367,2024-07-19,Aurangabad,Maharashtra,Instagram,New,55+,Male
+C00368,2025-07-17,Kolkata,West Bengal,Direct,Loyal,35-44,Non-binary
+C00369,2025-10-19,Kolkata,West Bengal,Direct,Returning,25-34,Non-binary
+C00370,2024-05-23,Aurangabad,Maharashtra,Direct,Returning,25-34,Female
+C00371,2024-02-04,Jaipur,Rajasthan,Organic Search,Loyal,18-24,Female
+C00372,2024-05-20,Chennai,Tamil Nadu,Direct,New,25-34,Female
+C00373,2025-06-01,Bengaluru,Karnataka,YouTube,New,55+,Prefer not to say
+C00374,2025-05-14,Nashik,Maharashtra,Organic Search,New,55+,Prefer not to say
+C00375,2024-01-18,Mumbai,Maharashtra,Referral,Returning,55+,Non-binary
+C00376,2025-05-29,Mumbai,Maharashtra,Direct,Returning,25-34,Female
+C00377,2025-06-20,Pune,Maharashtra,Paid Search,New,55+,Non-binary
+C00378,2024-09-30,Hyderabad,Telangana,YouTube,New,45-54,Prefer not to say
+C00379,2024-09-06,Nagpur,Maharashtra,Direct,New,18-24,Female
+C00380,2025-02-19,Pune,Maharashtra,YouTube,New,45-54,Female
+C00381,2024-01-10,Nashik,Maharashtra,Direct,New,45-54,Prefer not to say
+C00382,2024-12-05,Nashik,Maharashtra,Referral,Loyal,18-24,Female
+C00383,2024-08-04,Bengaluru,Karnataka,Direct,Loyal,45-54,Non-binary
+C00384,2024-03-17,Mumbai,Maharashtra,Direct,Loyal,55+,Female
+C00385,2024-11-18,Aurangabad,Maharashtra,Organic Search,Loyal,55+,Male
+C00386,2025-02-11,Ahmedabad,Gujarat,Organic Search,New,55+,Male
+C00387,2025-02-02,Nagpur,Maharashtra,Direct,Loyal,35-44,Prefer not to say
+C00388,2024-05-23,Ahmedabad,Gujarat,Direct,Returning,55+,Non-binary
+C00389,2024-04-10,Mumbai,Maharashtra,YouTube,New,18-24,Non-binary
+C00390,2025-09-20,Nagpur,Maharashtra,Referral,New,35-44,Female
+C00391,2024-10-06,Nashik,Maharashtra,YouTube,Returning,35-44,Prefer not to say
+C00392,2024-07-09,Chennai,Tamil Nadu,Direct,Returning,45-54,Female
+C00393,2024-10-29,Nagpur,Maharashtra,Paid Search,Returning,18-24,Non-binary
+C00394,2025-01-24,Aurangabad,Maharashtra,Direct,Returning,25-34,Prefer not to say
+C00395,2025-01-04,Hyderabad,Telangana,Organic Search,New,35-44,Prefer not to say
+C00396,2024-10-03,Hyderabad,Telangana,Organic Search,New,25-34,Prefer not to say
+C00397,2025-07-24,Kolkata,West Bengal,Referral,Returning,18-24,Female
+C00398,2024-12-28,Pune,Maharashtra,Referral,New,55+,Non-binary
+C00399,2024-01-13,Chennai,Tamil Nadu,Instagram,New,18-24,Male
+C00400,2025-06-17,Nagpur,Maharashtra,Paid Search,Returning,25-34,Male
+C00401,2024-11-04,Delhi,Delhi,Instagram,Returning,18-24,Male
+C00402,2024-10-09,Chennai,Tamil Nadu,YouTube,New,18-24,Non-binary
+C00403,2024-09-09,Delhi,Delhi,Direct,Returning,55+,Male
+C00404,2024-04-19,Kolkata,West Bengal,Paid Search,New,45-54,Non-binary
+C00405,2025-01-24,Nagpur,Maharashtra,Instagram,New,45-54,Male
+C00406,2024-11-24,Delhi,Delhi,Referral,Loyal,25-34,Prefer not to say
+C00407,2024-06-30,Hyderabad,Telangana,YouTube,Loyal,35-44,Prefer not to say
+C00408,2024-09-05,Nagpur,Maharashtra,Instagram,New,45-54,Non-binary
+C00409,2025-07-31,Pune,Maharashtra,Paid Search,Returning,55+,Male
+C00410,2025-07-17,Nashik,Maharashtra,instagram,Loyal,45-54,Male
+C00411,2024-10-25,Kolkata,West Bengal,Direct,New,45-54,Prefer not to say
+C00412,2025-10-10,Aurangabad,Maharashtra,Instagram,New,25-34,Prefer not to say
+C00413,2024-03-16,Chennai,Tamil Nadu,YouTube,Loyal,45-54,Prefer not to say
+C00414,2025-06-02,Jaipur,Rajasthan,Direct,New,18-24,Non-binary
+C00415,2025-07-03,Ahmedabad,Gujarat,Referral,Returning,18-24,Female
+C00416,2025-11-04,Bengaluru,Karnataka,Direct,New,55+,Female
+C00417,2025-10-22,Nagpur,Maharashtra,Direct,Returning,35-44,Prefer not to say
+C00418,2024-01-11,Pune,Maharashtra,Organic Search,New,55+,Male
+C00419,2025-01-18,Kolkata,West Bengal,YouTube,New,55+,Male
+C00420,2024-01-26,Hyderabad,Telangana,YouTube,New,45-54,Female
+C00421,2024-05-25,Pune,Maharashtra,Instagram,New,45-54,Male
+C00422,2025-05-09,Jaipur,Rajasthan,Instagram,New,45-54,Prefer not to say
+C00423,2024-03-09,Hyderabad,Telangana,Instagram,New,18-24,Female
+C00424,2025-10-25,Hyderabad,Telangana,Organic Search,Returning,25-34,Male
+C00425,2024-06-27,Jaipur,Rajasthan,Referral,New,55+,Prefer not to say
+C00426,2024-08-25,Kolkata,West Bengal,YouTube,Returning,25-34,Prefer not to say
+C00427,2024-01-30,Chennai,Tamil Nadu,Direct,Returning,25-34,Prefer not to say
+C00428,2025-03-15,Nagpur,Maharashtra,YouTube,New,25-34,Male
+C00429,2024-03-05,Delhi,Delhi,Referral,New,55+,Male
+C00430,2024-11-29,Hyderabad,Telangana,Paid Search,New,35-44,Prefer not to say
+C00431,2025-10-16,Jaipur,Rajasthan,Instagram,Returning,55+,Prefer not to say
+C00432,2024-04-26,Nagpur,Maharashtra,Instagram,New,45-54,Male
+C00433,2024-10-31,Nashik,Maharashtra,Referral,Returning,25-34,Non-binary
+C00434,2024-09-01,Pune,Maharashtra,Instagram,New,35-44,Male
+C00435,2025-02-01,Jaipur,Rajasthan,YouTube,Returning,55+,Prefer not to say
+C00436,2024-07-09,Chennai,Tamil Nadu,YouTube,Returning,25-34,Male
+C00437,2024-10-22,Kolkata,West Bengal,Paid Search,New,45-54,Female
+C00438,2024-01-10,Hyderabad,Telangana,YouTube,New,45-54,Prefer not to say
+C00439,2025-05-18,Chennai,Tamil Nadu,YouTube,Returning,45-54,Prefer not to say
+C00440,2024-03-25,Aurangabad,Maharashtra,Referral,New,25-34,Non-binary
+C00441,2024-10-08,Mumbai,Maharashtra,Paid Search,Returning,25-34,Prefer not to say
+C00442,2025-05-22,Nagpur,Maharashtra,Referral,Returning,55+,Female
+C00443,2025-07-10,Delhi,Delhi,Instagram,Returning,18-24,Prefer not to say
+C00444,2024-08-11,Jaipur,Rajasthan,YouTube,New,25-34,Non-binary
+C00445,2025-04-05,Mumbai,Maharashtra,Instagram,New,18-24,Prefer not to say
+C00446,2024-08-30,Pune,Maharashtra,Paid Search,Returning,55+,Non-binary
+C00447,2025-09-16,Ahmedabad,Gujarat,Direct,New,55+,Male
+C00448,2024-07-30,Bengaluru,Karnataka,Organic Search,Returning,55+,Non-binary
+C00449,2025-07-05,Nagpur,Maharashtra,Paid Search,New,35-44,Non-binary
+C00450,2024-09-30,Nagpur,Maharashtra,Referral,Loyal,18-24,Male
+C00451,2024-03-01,Chennai,Tamil Nadu,Instagram,Loyal,25-34,Male
+C00452,2024-05-29,Bengaluru,Karnataka,Direct,New,25-34,Prefer not to say
+C00453,2024-05-25,Kolkata,West Bengal,Referral,Returning,45-54,Prefer not to say
+C00454,2024-03-18,Kolkata,West Bengal,Direct,Returning,18-24,Prefer not to say
+C00455,2024-10-11,Jaipur,Rajasthan,Direct,Loyal,35-44,Prefer not to say
+C00456,2024-12-01,Kolkata,West Bengal,Referral,New,18-24,Prefer not to say
+C00457,2025-11-11,Nashik,Maharashtra,Direct,New,18-24,Prefer not to say
+C00458,2025-03-15,Bengaluru,Karnataka,Paid Search,Returning,35-44,Non-binary
+C00459,2025-07-14,Hyderabad,Telangana,Referral,New,45-54,Non-binary
+C00460,2024-02-19,Nashik,Maharashtra,Organic Search,New,45-54,Female
+C00461,2024-06-10,Pune,Maharashtra,YouTube,New,45-54,Male
+C00462,2024-05-15,Ahmedabad,Gujarat,Direct,New,35-44,Female
+C00463,2025-01-04,Nashik,Maharashtra,Instagram,New,25-34,Female
+C00464,2025-10-02,Chennai,Tamil Nadu,Instagram,Returning,25-34,Prefer not to say
+C00465,2024-04-03,Nashik,Maharashtra,Direct,New,25-34,Prefer not to say
+C00466,2024-05-15,Pune,Maharashtra,Referral,New,45-54,Female
+C00467,2024-12-17,Mumbai,Maharashtra,Organic Search,Loyal,45-54,Male
+C00468,2024-03-13,Kolkata,West Bengal,Paid Search,New,18-24,Female
+C00469,2025-01-11,Hyderabad,Telangana,Instagram,New,25-34,Male
+C00470,2025-06-27,Pune,Maharashtra,Referral,New,25-34,Prefer not to say
+C00471,2024-08-06,Hyderabad,Telangana,Direct,Returning,45-54,Prefer not to say
+C00472,2024-03-29, MUMBAI ,Karnataka,Organic Search,New,18-24,Prefer not to say
+C00473,2025-03-15,Hyderabad,Telangana,Instagram,Returning,25-34,Non-binary
+C00474,2024-03-27,Nashik,Maharashtra,Paid Search,Returning,55+,Non-binary
+C00475,2024-01-28,Ahmedabad,Gujarat,Direct,Loyal,25-34,Male
+C00476,2025-02-05,Ahmedabad,Gujarat,Instagram,Returning,25-34,Prefer not to say
+C00477,2024-04-25,Chennai,Tamil Nadu,Paid Search,Returning,55+,Female
+C00478,2024-01-13,Jaipur,Rajasthan,Instagram,Loyal,25-34,Prefer not to say
+C00479,2025-03-06,Nagpur,Maharashtra,Instagram,Returning,25-34,Prefer not to say
+C00480,2024-01-18,Pune,Maharashtra,Referral,New,35-44,Male
+C00481,2024-03-02,Mumbai,Maharashtra,YouTube,Returning,55+,Prefer not to say
+C00482,2025-02-15,Chennai,Tamil Nadu,Organic Search,Returning,55+,Male
+C00483,2024-03-26,Delhi,Delhi,Instagram,New,25-34,Male
+C00484,2024-11-30,Jaipur,Rajasthan,YouTube,Returning,18-24,Non-binary
+C00485,2025-03-23,Ahmedabad,Gujarat,Direct,Loyal,25-34,Female
+C00486,2024-03-29,Bengaluru,Karnataka,YouTube,New,55+,Female
+C00487,2025-11-13,Delhi,Delhi,Direct,Returning,25-34,Female
+C00488,2024-05-20,Mumbai,Maharashtra,Direct,New,45-54,Non-binary
+C00489,2025-06-13,Jaipur,Rajasthan,Direct,New,35-44,Male
+C00490,2024-10-02,Ahmedabad,Gujarat,Direct,Loyal,18-24,Non-binary
+C00491,2024-10-05,Chennai,Tamil Nadu,Referral,New,55+,Female
+C00492,2025-04-11,Kolkata,West Bengal,Referral,New,45-54,Male
+C00493,2024-06-10,Hyderabad,Telangana,Instagram,Returning,55+,Female
+C00494,2025-06-05,Bengaluru,Karnataka,Organic Search,New,18-24,Male
+C00495,2025-04-28,Mumbai,Maharashtra,Instagram,New,25-34,Male
+C00496,2025-07-20,Mumbai,Maharashtra,Direct,Returning,45-54,Male
+C00497,2024-09-11,Hyderabad,Telangana,YouTube,Loyal,35-44,Non-binary
+C00498,2025-08-08,Pune ,Maharashtra,Instagram,New,18-24,Male
+C00499,2025-06-12,Bengaluru,Karnataka,Organic Search,Loyal,18-24,Prefer not to say
+C00500,2024-11-14,Delhi,Delhi,Instagram,New,45-54,Female
+C00501,2024-07-24,Hyderabad,Telangana,Instagram,Returning,35-44,Male
+C00502,2025-01-12,Kolkata,West Bengal,Referral,Loyal,25-34,Male
+C00503,2024-01-07,Aurangabad,Maharashtra,YouTube,New,55+,Non-binary
+C00504,2024-01-10,Nashik,Maharashtra,Instagram,New,45-54,Non-binary
+C00505,2024-07-29,Pune,Maharashtra,Referral,Loyal,45-54,Prefer not to say
+C00506,2024-05-25,Mumbai,Maharashtra,Direct,New,18-24,Male
+C00507,2025-02-26,Jaipur,Rajasthan,Direct,Loyal,45-54,Female
+C00508,2024-04-07,Nagpur,Maharashtra,Referral,New,45-54,Female
+C00509,2025-08-04,Nagpur,Maharashtra,Organic Search,New,25-34,Male
+C00510,2024-09-24,Delhi,Delhi,Instagram,Loyal,45-54,Non-binary
+C00511,2025-04-08,Hyderabad,Telangana,Instagram,New,25-34,Male
+C00512,2024-04-21,Nagpur,Maharashtra,Paid Search,New,45-54,Prefer not to say
+C00513,2025-02-20,Hyderabad,Telangana,Organic Search,Returning,25-34,Prefer not to say
+C00514,2025-04-19,Delhi,Delhi,Instagram,Loyal,18-24,Male
+C00515,2024-11-07,Nashik,Maharashtra,Direct,Returning,18-24,Male
+C00516,2024-05-31,Hyderabad,Telangana,Organic Search,Returning,35-44,Prefer not to say
+C00517,2024-02-20,Jaipur,Rajasthan,Direct,New,25-34,Female
+C00518,2025-04-08,Chennai,Tamil Nadu,Referral,Returning,25-34,Female
+C00519,2024-04-14,Kolkata,West Bengal,Paid Search,New,18-24,Male
+C00520,2024-07-21,Aurangabad,Maharashtra,YouTube,New,18-24,Non-binary
+C00521,2024-01-23,Pune,Maharashtra,Organic Search,New,45-54,Male
+C00522,2024-12-05,Pune,Maharashtra,Organic Search,New,45-54,Female
+C00523,2025-08-10,Aurangabad,Maharashtra,YouTube,Returning,45-54,Prefer not to say
+C00524,2025-01-26,Mumbai,Maharashtra,Direct,New,35-44,Male
+C00525,2024-10-08,Aurangabad,Maharashtra,Instagram,New,25-34,Female
+C00526,2025-09-26,Nagpur,Maharashtra,Referral,New,35-44,Prefer not to say
+C00527,2025-07-17,Chennai,Tamil Nadu,YouTube,New,35-44,Prefer not to say
+C00528,2025-03-05,Aurangabad,Maharashtra,Paid Search,Returning,55+,Male
+C00529,2025-07-10,Nashik,Maharashtra,Organic Search,Loyal,35-44,Prefer not to say
+C00530,2025-05-11,Jaipur,Rajasthan,Instagram,Loyal,55+,Non-binary
+C00531,2024-10-03,Chennai,Tamil Nadu,Paid Search,New,55+,Male
+C00532,2024-10-14,Mumbai,Maharashtra,Organic Search,Returning,45-54,Non-binary
+C00533,2024-08-26,Nagpur,Maharashtra,Paid Search,New,25-34,Non-binary
+C00534,2024-02-27,Jaipur,Rajasthan,Paid Search,Returning,45-54,Non-binary
+C00535,2024-06-29,Aurangabad,Maharashtra,Paid Search,Returning,35-44,Female
+C00536,2024-12-26,Ahmedabad,Gujarat,Referral,Returning,55+,Male
+C00537,2025-07-09,Kolkata,West Bengal,Instagram,New,18-24,Female
+C00538,2024-08-26,Mumbai,Maharashtra,Referral,New,55+,Prefer not to say
+C00539,2024-12-05,Mumbai,Maharashtra,Referral,New,25-34,Non-binary
+C00540,2024-06-30,Ahmedabad,Gujarat,Instagram,New,25-34,Male
+C00541,2025-06-22,Pune,Maharashtra,Instagram,Loyal,35-44,Prefer not to say
+C00542,2024-04-13,Nagpur,Maharashtra,Instagram,New,25-34,Male
+C00543,2025-03-23,Ahmedabad,Gujarat,Direct,Loyal,35-44,Male
+C00544,2025-07-29,Ahmedabad,Gujarat,Direct,Loyal,55+,Non-binary
+C00545,2025-11-12,Bengaluru,Karnataka,Referral,Returning,45-54,Non-binary
+C00546,2024-10-28,Ahmedabad,Gujarat,Paid Search,New,18-24,Prefer not to say
+C00547,2024-02-03,Nagpur,Maharashtra,Paid Search,Returning,55+,Male
+C00548,2025-08-02,Nashik,Maharashtra,Organic Search,Loyal,25-34,Non-binary
+C00549,2024-03-20,Ahmedabad,Gujarat,Paid Search,New,35-44,Male
+C00550,2024-03-31,Nashik,Maharashtra,Direct,Returning,35-44,Prefer not to say
+C00551,2024-09-28,Mumbai,Maharashtra,Paid Search,New,18-24,Non-binary
+C00552,2024-04-20,Delhi,Delhi,Direct,New,45-54,Prefer not to say
+C00553,2025-03-05,Ahmedabad,Gujarat,Paid Search,Loyal,45-54,Prefer not to say
+C00554,2025-07-13,Hyderabad,Telangana,YouTube,New,45-54,Male
+C00555,2025-04-07,Aurangabad,Maharashtra,Organic Search,Returning,18-24,Non-binary
+C00556,2024-11-22,Mumbai,Maharashtra,Instagram,Loyal,18-24,Non-binary
+C00557,2025-01-19,Aurangabad,Maharashtra,Paid Search,Returning,55+,Female
+C00558,2025-08-31,Hyderabad,Telangana,Referral,Loyal,18-24,Prefer not to say
+C00559,2024-06-17,Nashik,Maharashtra,Referral,Loyal,25-34,Female
+C00560,2024-12-05,Pune,Maharashtra,Paid Search,Loyal,45-54,Non-binary
+C00561,2024-10-15,Nashik,Maharashtra,Instagram,New,18-24,Prefer not to say
+C00562,2025-07-16,Nagpur,Maharashtra,YouTube,New,35-44,Female
+C00563,2024-03-30,Chennai,Tamil Nadu,Instagram,Returning,55+,Prefer not to say
+C00564,2024-04-09,Bengaluru,Karnataka,Organic Search,New,35-44,Female
+C00565,2024-04-28,Kolkata,West Bengal,Instagram,Returning,45-54,Prefer not to say
+C00566,2024-09-28,Nashik,Maharashtra,Organic Search,Returning,45-54,Male
+C00567,2025-01-25,Hyderabad,Telangana,Instagram,New,18-24,Non-binary
+C00568,2025-04-21,Kolkata,West Bengal,Instagram,New,35-44,Female
+C00569,2025-11-14,Aurangabad,Maharashtra,Organic Search,New,35-44,Prefer not to say
+C00570,2024-08-20,Nagpur,Maharashtra,Referral,New,45-54,Prefer not to say
+C00571,2025-05-01,Jaipur,Rajasthan,Referral,Loyal,45-54,Non-binary
+C00572,2025-02-08,Pune,Maharashtra,Direct,New,55+,Male
+C00573,2025-04-04,Pune,Maharashtra,Paid Search,Loyal,25-34,Male
+C00574,2024-05-09,Bengaluru,Karnataka,Organic Search,New,45-54,Male
+C00575,2024-05-31,Nashik,Maharashtra,Referral,New,18-24,Female
+C00576,2025-07-23,Chennai,Tamil Nadu,YouTube,Returning,35-44,Prefer not to say
+C00577,2025-09-30,Mumbai,Maharashtra,Referral,Returning,45-54,Female
+C00578,2024-06-02,Chennai,Tamil Nadu,Paid Search,Returning,55+,Female
+C00579,2025-07-30,Pune,Maharashtra,Organic Search,Returning,55+,Non-binary
+C00580,2024-09-27,Chennai,Tamil Nadu,YouTube,Returning,55+,Prefer not to say
+C00581,2024-06-25,Mumbai,Maharashtra,Instagram,New,55+,Prefer not to say
+C00582,2025-02-09,Mumbai,Maharashtra,Instagram,Returning,18-24,Prefer not to say
+C00583,2025-01-16,Delhi,Delhi,Organic Search,New,35-44,Non-binary
+C00584,2025-05-18,Delhi,Delhi,Direct,Returning,25-34,Male
+C00585,2025-03-29,Delhi,Delhi,Instagram,New,45-54,Female
+C00586,2025-03-28,Bengaluru,Karnataka,Paid Search,Loyal,45-54,Prefer not to say
+C00587,2025-01-17,Jaipur,Rajasthan,Organic Search,Returning,25-34,Female
+C00588,2025-06-02,Delhi,Delhi,YouTube,New,55+,Female
+C00589,2024-07-16,Aurangabad,Maharashtra,Paid Search,Returning,25-34,Female
+C00590,2024-02-21,Kolkata,West Bengal,Instagram,Returning,35-44,Non-binary
+C00591,2025-06-01,Kolkata,West Bengal,YouTube,Returning,18-24,Female
+C00592,2025-01-16,Bengaluru,Karnataka,YouTube,Returning,25-34,Prefer not to say
+C00593,2025-07-18,Nagpur,Maharashtra,Instagram,New,35-44,Female
+C00594,2024-01-29,Delhi,Delhi,YouTube,New,55+,Male
+C00595,2025-10-24,Bengaluru,Karnataka,Paid Search,Returning,35-44,Prefer not to say
+C00596,2024-01-21,Jaipur,Rajasthan,Direct,New,25-34,Male
+C00597,2024-01-09,Nagpur,Maharashtra,Paid Search,New,35-44,Non-binary
+C00598,2025-01-20,Chennai,Tamil Nadu,Instagram,New,25-34,Prefer not to say
+C00599,2025-11-24,Delhi,Delhi,Referral,Returning,45-54,Female
+C00600,2025-06-07,Mumbai,Maharashtra,Direct,Loyal,35-44,Non-binary
+C00601,2024-04-20,Delhi,Delhi,YouTube,New,35-44,Non-binary
+C00602,2024-09-24,Delhi,Delhi,Direct,Returning,35-44,Male
+C00603,2025-06-13,Aurangabad,Maharashtra,Paid Search,Loyal,55+,Prefer not to say
+C00604,2024-11-23,Nashik,Maharashtra,Direct,New,18-24,Prefer not to say
+C00605,2024-09-22,Delhi,Delhi,YouTube,New,18-24,Male
+C00606,2024-08-15,Hyderabad,Telangana,Direct,Returning,45-54,Non-binary
+C00607,2024-11-03,Jaipur,Rajasthan,Paid Search,Returning,55+,Male
+C00608,2024-04-09,Delhi,Delhi,YouTube,New,35-44,Male
+C00609,2024-12-09,Nashik,Maharashtra,Direct,New,35-44,Male
+C00610,2024-11-10,Ahmedabad,Gujarat,YouTube,Returning,35-44,Non-binary
+C00611,2025-08-22,Delhi,Delhi,Instagram,New,18-24,Prefer not to say
+C00612,2025-10-11,Mumbai,Maharashtra,Referral,Returning,55+,Female
+C00613,2024-07-18,Kolkata,West Bengal,Referral,New,45-54,Non-binary
+C00614,2024-02-25,Chennai,Tamil Nadu,Paid Search,New,25-34,Non-binary
+C00615,2025-08-06,Chennai,Tamil Nadu,YouTube,New,25-34,Female
+C00616,2024-12-06,Kolkata,West Bengal,Direct,Loyal,35-44,Female
+C00617,2025-04-07,Mumbai,Maharashtra,Instagram,New,25-34,Male
+C00618,2024-03-31,Kolkata,West Bengal,Paid Search,Returning,45-54,Prefer not to say
+C00619,2025-05-03,Chennai,Tamil Nadu,YouTube,New,55+,Male
+C00620,2025-01-17,Ahmedabad,Gujarat,Organic Search,Loyal,55+,Male
+C00621,2025-11-23,Mumbai,Maharashtra,Organic Search,Returning,25-34,Male
+C00622,2024-12-18,Ahmedabad,Gujarat,Instagram,New,45-54,Non-binary
+C00623,2024-03-07,Aurangabad,Maharashtra,Organic Search,New,35-44,Prefer not to say
+C00624,2025-06-16,Ahmedabad,Gujarat,Referral,Returning,45-54,Male
+C00625,2025-05-16,Hyderabad,Telangana,Instagram,Returning,25-34,Prefer not to say
+C00626,2024-08-21,Mumbai,Maharashtra,Paid Search,Returning,25-34,Male
+C00627,2024-01-23,Ahmedabad,Gujarat,Referral,Returning,18-24,Non-binary
+C00628,2025-10-28,Ahmedabad,Gujarat,Organic Search,New,35-44,Female
+C00629,2024-02-19,Nagpur,Maharashtra,Direct,New,18-24,Female
+C00630,2024-04-28,Ahmedabad,Gujarat,YouTube,New,18-24,Non-binary
+C00631,2024-06-05,Kolkata,West Bengal,Paid Search,Returning,18-24,Non-binary
+C00632,2025-11-08,Chennai,Tamil Nadu,Organic Search,Returning,35-44,Male
+C00633,2024-04-17,Chennai,Tamil Nadu,Referral,Returning,18-24,Non-binary
+C00634,2024-04-18,Pune,Maharashtra,YouTube,New,,Non-binary
+C00635,2024-07-25,Jaipur,Rajasthan,Instagram,Returning,35-44,Male
+C00636,2025-07-15,Mumbai,Maharashtra,YouTube,Loyal,45-54,Non-binary
+C00637,2024-01-03,Bengaluru,Karnataka,Organic Search,Returning,18-24,Prefer not to say
+C00638,2024-04-02,Aurangabad,Maharashtra,Referral,New,18-24,Non-binary
+C00639,2024-08-24,Nashik,Maharashtra,YouTube,Loyal,35-44,Non-binary
+C00640,2024-02-21,Kolkata,West Bengal,Organic Search,Returning,18-24,Non-binary
+C00641,2025-11-24,Hyderabad,Telangana,Instagram,New,18-24,Female
+C00642,2024-01-10,Mumbai,Maharashtra,Paid Search,Returning,25-34,Non-binary
+C00643,2025-03-24,Hyderabad,Telangana,Referral,New,18-24,Non-binary
+C00644,2024-07-06,Hyderabad,Telangana,Organic Search,New,45-54,Non-binary
+C00645,2025-05-04,Chennai,Tamil Nadu,YouTube,Returning,25-34,Female
+C00646,2024-03-01,Aurangabad,Maharashtra,Paid Search,New,55+,Prefer not to say
+C00647,2025-11-25,Nagpur,Maharashtra,YouTube,New,45-54,Non-binary
+C00648,2024-01-30,Nagpur,Maharashtra,Direct,Loyal,25-34,Prefer not to say
+C00649,2024-04-25,Kolkata,West Bengal,YouTube,New,18-24,Non-binary
+C00650,2024-11-17,Nashik,Maharashtra,Organic Search,Returning,55+,Male
+C00651,2024-12-12,Nashik,Maharashtra,Referral,Returning,55+,Female
+C00652,2025-11-08,Chennai,Tamil Nadu,Direct,New,35-44,Prefer not to say
+C00653,2025-07-25,Aurangabad,Maharashtra,Referral,New,25-34,Prefer not to say
+C00654,2024-06-18,Kolkata,West Bengal,Organic Search,Returning,35-44,Male
+C00655,2024-10-11,Hyderabad,Telangana,Organic Search,Returning,55+,Prefer not to say
+C00656,2024-08-28,Chennai,Tamil Nadu,Organic Search,New,55+,Prefer not to say
+C00657,2025-05-25,Pune,Maharashtra,YouTube,New,45-54,Female
+C00658,2025-02-17,Pune,Maharashtra,YouTube,New,55+,Female
+C00659,2025-09-10,Pune,Maharashtra,Referral,Returning,55+,Male
+C00660,2025-11-18,Nashik,Maharashtra,YouTube,Loyal,35-44,Female
+C00661,2025-04-10,Bengaluru,Karnataka,Instagram,Returning,55+,Prefer not to say
+C00662,2025-11-03,Ahmedabad,Gujarat,Instagram,Returning,18-24,Female
+C00663,2024-08-15,Nashik,Maharashtra,Organic Search,New,35-44,Non-binary
+C00664,2024-04-18,Ahmedabad,Gujarat,Organic Search,Loyal,45-54,Male
+C00665,2025-02-23,Ahmedabad,Gujarat,Organic Search,New,25-34,Male
+C00666,2025-02-06,Pune,Maharashtra,Paid Search,New,25-34,Non-binary
+C00667,2025-02-28,Pune,Maharashtra,Organic Search,Loyal,55+,Female
+C00668,2025-04-13,Kolkata,West Bengal,Direct,Returning,55+,Male
+C00669,2024-01-05,Pune ,West Bengal,Referral,Returning,55+,Prefer not to say
+C00670,2025-05-09,Nagpur,Maharashtra,Referral,Returning,25-34,Male
+C00671,2024-05-11,Pune ,Gujarat,Organic Search,New,55+,Non-binary
+C00672,2025-01-28,Jaipur,Rajasthan,YouTube,Loyal,25-34,Non-binary
+C00673,2024-12-17,Chennai,Tamil Nadu,Instagram,New,25-34,Male
+C00674,2025-09-08,Chennai,Tamil Nadu,Direct,Loyal,55+,Non-binary
+C00675,2025-07-14,Ahmedabad,Gujarat,Instagram,Returning,55+,Male
+C00676,2024-08-02,Bengaluru,Karnataka,Referral,Returning,35-44,Male
+C00677,2025-10-27,Ahmedabad,Gujarat,Paid Search,Returning,35-44,Female
+C00678,2025-07-29,Hyderabad,Telangana,YouTube,Returning,45-54,Non-binary
+C00679,2024-01-14,Chennai,Tamil Nadu,Referral,New,45-54,Male
+C00680,2025-11-17,Mumbai,Maharashtra,Organic Search,New,25-34,Non-binary
+C00681,2024-09-13,Nashik,Maharashtra,Paid Search,Returning,35-44,Male
+C00682,2024-02-03,Jaipur,Rajasthan,Instagram,Returning,18-24,Male
+C00683,2025-10-24,Ahmedabad,Gujarat,Referral,New,55+,Non-binary
+C00684,2025-11-11,Ahmedabad,Gujarat,Organic Search,Loyal,45-54,Prefer not to say
+C00685,2024-11-16,Nashik,Maharashtra,Referral,New,35-44,Male
+C00686,2025-03-29,Nagpur,Maharashtra,Paid Search,Loyal,35-44,Male
+C00687,2024-07-17,Ahmedabad,Gujarat,Instagram,New,18-24,Male
+C00688,2025-06-10,Aurangabad,Maharashtra,Organic Search,New,45-54,Non-binary
+C00689,2024-09-27,Jaipur,Rajasthan,Paid Search,New,35-44,Female
+C00690,2025-04-22,Hyderabad,Telangana,Direct,Loyal,18-24,Male
+C00691,2025-09-03,Hyderabad,Telangana,Organic Search,Returning,55+,Non-binary
+C00692,2025-08-09,Kolkata,West Bengal,Referral,New,35-44,Male
+C00693,2025-06-17,Aurangabad,Maharashtra,Organic Search,Returning,25-34,Prefer not to say
+C00694,2025-07-03,Jaipur,Rajasthan,YouTube,New,25-34,Male
+C00695,2024-12-05,Nashik,Maharashtra,Instagram,New,25-34,Prefer not to say
+C00696,2025-10-26,Jaipur,Rajasthan,Organic Search,New,35-44,Prefer not to say
+C00697,2025-10-19,Bengaluru,Karnataka,Referral,Loyal,25-34,Female
+C00698,2024-11-24,Nashik,Maharashtra,YouTube,Loyal,18-24,Prefer not to say
+C00699,2025-07-07,Delhi,Delhi,Direct,New,55+,Non-binary
+C00700,2025-06-04,Jaipur,Rajasthan,YouTube,Returning,35-44,Male
+C00701,2025-06-10,Hyderabad,Telangana,Organic Search,Loyal,25-34,Female
+C00702,2024-03-08,Nashik,Maharashtra,Paid Search,Returning,25-34,Prefer not to say
+C00703,2024-07-29,Pune,Maharashtra,Referral,Returning,45-54,Female
+C00704,2024-06-06,Ahmedabad,Gujarat,Organic Search,New,35-44,Female
+C00705,2024-03-16,Pune,Maharashtra,Organic Search,New,35-44,Female
+C00706,2024-08-21,Nagpur,Maharashtra,Instagram,New,45-54,Prefer not to say
+C00707,2024-11-19,Chennai,Tamil Nadu,Organic Search,New,18-24,Female
+C00708,2025-09-25,Nashik,Maharashtra,Organic Search,Returning,55+,Female
+C00709,2024-03-15,Ahmedabad,Gujarat,Instagram,Loyal,18-24,Non-binary
+C00710,2024-11-04,Nashik,Maharashtra,Referral,New,45-54,Prefer not to say
+C00711,2025-11-07,Chennai,Tamil Nadu,Organic Search,New,55+,Male
+C00712,2025-02-04,Aurangabad,Maharashtra,Referral,New,25-34,Non-binary
+C00713,2025-10-25,Nashik,Maharashtra,Instagram,Loyal,18-24,Male
+C00714,2024-02-12,Pune,Maharashtra,Organic Search,Returning,45-54,Female
+C00715,2024-08-03,Delhi,Delhi,Direct,Returning,35-44,Male
+C00716,2025-10-23,Chennai,Tamil Nadu,Referral,New,25-34,Male
+C00717,2024-09-15,Nagpur,Maharashtra,Paid Search,New,55+,Female
+C00718,2025-04-17,Jaipur,Rajasthan,Direct,Returning,35-44,Female
+C00719,2024-04-10,Delhi,Delhi,Paid Search,Returning,45-54,Non-binary
+C00720,2024-05-11,Hyderabad,Telangana,Direct,Returning,18-24,Non-binary
+C00721,2024-03-12,Nagpur,Maharashtra,Paid Search,New,45-54,Non-binary
+C00722,2025-11-06,Nagpur,Maharashtra,Instagram,Returning,25-34,Non-binary
+C00723,2025-03-14,Hyderabad,Telangana,Paid Search,New,25-34,Male
+C00724,2025-10-18,Ahmedabad,Gujarat,YouTube,New,35-44,Male
+C00725,2024-12-05,Nashik,Maharashtra,YouTube,New,35-44,Non-binary
+C00726,2025-07-18,Kolkata,West Bengal,Organic Search,New,55+,Female
+C00727,2024-05-23,Delhi,Delhi,Referral,New,18-24,Female
+C00728,2025-06-03,Mumbai,Maharashtra,Direct,New,55+,Prefer not to say
+C00729,2024-08-05,Nagpur,Maharashtra,Organic Search,Returning,55+,Prefer not to say
+C00730,2024-06-01,Nashik,Maharashtra,Instagram,New,55+,Non-binary
+C00731,2025-04-20,Aurangabad,Maharashtra,Referral,Returning,45-54,Non-binary
+C00732,2024-01-11,Jaipur,Rajasthan,Direct,New,55+,Male
+C00733,2024-05-23,Jaipur,Rajasthan,YouTube,New,55+,Male
+C00734,2025-05-10,Ahmedabad,Gujarat,Instagram,New,45-54,Male
+C00735,2024-09-27,Pune,Maharashtra,Instagram,New,25-34,Non-binary
+C00736,2025-04-25,Chennai,Tamil Nadu,YouTube,Loyal,18-24,Non-binary
+C00737,2025-06-17,Pune,Maharashtra,Direct,Returning,35-44,Male
+C00738,2025-10-31,Chennai,Tamil Nadu,YouTube,New,18-24,Non-binary
+C00739,2024-08-16,Chennai,Tamil Nadu,Referral,New,35-44,Prefer not to say
+C00740,2025-09-10,Kolkata,West Bengal,Organic Search,Returning,25-34,Prefer not to say
+C00741,2024-08-23,Aurangabad,Maharashtra,Organic Search,Returning,35-44,Male
+C00742,2024-07-10,Aurangabad,Maharashtra,Paid Search,New,18-24,Male
+C00743,2024-12-04,Chennai,Tamil Nadu,Direct,New,45-54,Prefer not to say
+C00744,2025-08-27,Bengaluru,Karnataka,Paid Search,Returning,45-54,Female
+C00745,2024-02-14,Bengaluru,Karnataka,Paid Search,Returning,25-34,Male
+C00746,2025-06-08,Nashik,Maharashtra,Organic Search,Loyal,25-34,Female
+C00747,2024-09-21,Aurangabad,Maharashtra,Paid Search,Returning,45-54,Female
+C00748,2025-11-08,Ahmedabad,Gujarat,Instagram,Loyal,25-34,Prefer not to say
+C00749,2025-04-27,Nagpur,Maharashtra,YouTube,New,45-54,Male
+C00750,2024-07-05,Nagpur,Maharashtra,Referral,Returning,35-44,Male
+C00751,2024-12-16,Ahmedabad,Gujarat,YouTube,Returning,18-24,Male
+C00752,2025-01-29,Chennai,Tamil Nadu,Paid Search,New,25-34,Prefer not to say
+C00753,2025-09-12,Aurangabad,Maharashtra,Organic Search,New,55+,Female
+C00754,2025-05-30,Jaipur,Rajasthan,Organic Search,New,25-34,Female
+C00755,2025-10-26,Nashik,Maharashtra,YouTube,Returning,35-44,Female
+C00756,2025-06-26,Ahmedabad,Gujarat,YouTube,New,45-54,Prefer not to say
+C00757,2025-08-26,Hyderabad,Telangana,Direct,Loyal,55+,Female
+C00758,2024-05-17,Chennai,Tamil Nadu,Instagram,New,25-34,Female
+C00759,2025-09-04,Delhi,Delhi,Referral,New,25-34,Female
+C00760,2024-01-08,Ahmedabad,Gujarat,Referral,Returning,55+,Female
+C00761,2025-11-01,Chennai,Tamil Nadu,Paid Search,Returning,35-44,Prefer not to say
+C00762,2024-04-19,Hyderabad,Telangana,Paid Search,New,55+,Non-binary
+C00763,2025-07-02,Delhi,Delhi,YouTube,Returning,55+,Non-binary
+C00764,2025-02-10,Nashik,Maharashtra,Paid Search,New,55+,Prefer not to say
+C00765,2025-01-14,Aurangabad,Maharashtra,Referral,Returning,35-44,Non-binary
+C00766,2024-12-18,Nagpur,Maharashtra,Direct,New,25-34,Female
+C00767,2024-08-23,Ahmedabad,Gujarat,YouTube,Returning,25-34,Female
+C00768,2025-06-04,Bengaluru,Karnataka,YouTube,Returning,55+,Female
+C00769,2025-02-02,Aurangabad,Maharashtra,Direct,New,18-24,Male
+C00770,2025-09-06,Kolkata,West Bengal,YouTube,New,35-44,Male
+C00771,2024-03-22,Hyderabad,Telangana,Referral,New,45-54,Prefer not to say
+C00772,2025-11-02,Nagpur,Maharashtra,Referral,New,55+,Female
+C00773,2025-10-17,Aurangabad,Maharashtra,YouTube,New,25-34,Non-binary
+C00774,2024-02-04,Bengaluru,Karnataka,Referral,Returning,25-34,Male
+C00775,2024-02-06,Nashik,Maharashtra,Instagram,New,18-24,Male
+C00776,2024-10-09,Pune,Maharashtra,YouTube,New,45-54,Prefer not to say
+C00777,2024-07-24,Nagpur,Maharashtra,Referral,New,18-24,Female
+C00778,2024-10-18,Jaipur,Rajasthan,Direct,Returning,55+,Non-binary
+C00779,2024-10-10,Hyderabad,Telangana,Paid Search,Returning,25-34,Prefer not to say
+C00780,2025-08-11,Chennai,Tamil Nadu,Organic Search,New,45-54,Female
+C00781,2024-03-15,Jaipur,Rajasthan,Referral,New,18-24,Non-binary
+C00782,2025-08-11,Jaipur,Rajasthan,Instagram,Returning,45-54,Prefer not to say
+C00783,2024-12-13,Bengaluru,Karnataka,YouTube,Returning,55+,Female
+C00784,2024-04-29,Kolkata,West Bengal,Instagram,New,25-34,Male
+C00785,2025-02-26,Hyderabad,Telangana,Instagram,Returning,18-24,Non-binary
+C00786,2024-10-21,Bengaluru,Karnataka,Organic Search,New,35-44,Female
+C00787,2024-07-01,Jaipur,Rajasthan,YouTube,New,25-34,Non-binary
+C00788,2025-11-30,Aurangabad,Maharashtra,Paid Search,Returning,25-34,Male
+C00789,2024-09-04,Ahmedabad,Gujarat,Instagram,New,25-34,Male
+C00790,2024-12-30,Nagpur,Maharashtra,Paid Search,Returning,18-24,Female
+C00791,2025-11-10,Nashik,Maharashtra,YouTube,Returning,55+,Female
+C00792,2025-01-15,Kolkata,West Bengal,Referral,New,55+,Non-binary
+C00793,2024-07-06,Kolkata,West Bengal,Referral,New,25-34,Male
+C00794,2025-06-22,Mumbai,Maharashtra,YouTube,New,55+,Female
+C00795,2024-12-21,Jaipur,Rajasthan,YouTube,Loyal,25-34,Prefer not to say
+C00796,2025-06-14,Pune,Maharashtra,YouTube,New,18-24,Female
+C00797,2024-08-03,Nashik,Maharashtra,YouTube,Returning,35-44,Non-binary
+C00798,2024-09-22,Nagpur,Maharashtra,Paid Search,Returning,25-34,Non-binary
+C00799,2025-09-19,Kolkata,West Bengal,Instagram,New,45-54,Prefer not to say
+C00800,2025-03-05,Bengaluru,Karnataka,Direct,Returning,35-44,Prefer not to say
+C00801,2025-04-06,Delhi,Delhi,Paid Search,Returning,55+,Male
+C00802,2024-10-03,Pune,Maharashtra,Paid Search,Returning,45-54,Male
+C00803,2024-06-02,Aurangabad,Maharashtra,YouTube,Returning,25-34,Prefer not to say
+C00804,2024-05-17,Kolkata,West Bengal,Direct,Returning,35-44,Prefer not to say
+C00805,2024-09-13,Delhi,Delhi,Referral,Loyal,18-24,Prefer not to say
+C00806,2024-06-16,Pune,Maharashtra,Organic Search,New,35-44,Prefer not to say
+C00807,2024-04-08,Nashik,Maharashtra,YouTube,Returning,35-44,Non-binary
+C00808,2025-07-27,Hyderabad,Telangana,Referral,Loyal,35-44,Non-binary
+C00809,2025-02-25,Mumbai,Maharashtra,Organic Search,New,55+,Male
+C00810,2025-08-12,Nagpur,Maharashtra,Direct,Returning,25-34,Non-binary
+C00811,2024-11-28,Hyderabad,Telangana,Direct,Returning,45-54,Female
+C00812,2025-09-20,Chennai,Tamil Nadu,Instagram,New,25-34,Male
+C00813,2024-12-11,Nashik,Maharashtra,YouTube,Returning,55+,Prefer not to say
+C00814,2024-03-22,Pune,Maharashtra,Paid Search,New,35-44,Non-binary
+C00815,2024-10-25,Nashik,Maharashtra,Direct,New,45-54,Non-binary
+C00816,2025-01-06,Kolkata,West Bengal,Direct,Returning,45-54,Prefer not to say
+C00817,2024-07-07,Aurangabad,Maharashtra,Organic Search,New,25-34,Non-binary
+C00818,2024-03-22,Ahmedabad,Gujarat,Paid Search,New,18-24,Female
+C00819,2025-04-29,Pune,Maharashtra,Referral,New,45-54,Female
+C00820,2024-09-25,Pune,Maharashtra,Referral,New,45-54,Non-binary
+C00821,2024-09-10,Bengaluru,Karnataka,Direct,New,25-34,Male
+C00822,2024-06-23,Jaipur,Rajasthan,Organic Search,New,35-44,Non-binary
+C00823,2025-04-23,Kolkata,West Bengal,Referral,Loyal,55+,Prefer not to say
+C00824,2025-07-06,Aurangabad,Maharashtra,Paid Search,Returning,45-54,Prefer not to say
+C00825,2025-10-17,Jaipur,Rajasthan,Direct,Returning,35-44,Prefer not to say
+C00826,2024-08-20,Jaipur,Rajasthan,Organic Search,New,35-44,Prefer not to say
+C00827,2024-06-08,Delhi,Delhi,Instagram,New,55+,Male
+C00828,2024-10-20,Hyderabad,Telangana,YouTube,Returning,45-54,Prefer not to say
+C00829,2024-01-10,Delhi,Delhi,YouTube,Returning,55+,Male
+C00830,2025-07-15,Mumbai,Maharashtra,Instagram,New,55+,Prefer not to say
+C00831,2024-09-12,Chennai,Tamil Nadu,Paid Search,Returning,45-54,Prefer not to say
+C00832,2024-09-26,Bengaluru,Karnataka,Organic Search,New,25-34,Non-binary
+C00833,2025-10-26,Delhi,Delhi,Direct,Returning,35-44,Prefer not to say
+C00834,2024-03-11,Bengaluru,Karnataka,Paid Search,New,18-24,Prefer not to say
+C00835,2025-04-08,Nagpur,Maharashtra,Instagram,Returning,45-54,Male
+C00836,2024-01-20,Hyderabad,Telangana,Paid Search,New,55+,Female
+C00837,2024-04-14,Aurangabad,Maharashtra,Instagram,New,45-54,Female
+C00838,2024-04-02,Bengaluru,Karnataka,Paid Search,New,25-34,Non-binary
+C00839,2024-11-15,Chennai,Tamil Nadu,YouTube,Loyal,45-54,Female
+C00840,2024-03-23,Hyderabad,Telangana,Paid Search,New,45-54,Female
+C00841,2025-04-26,Jaipur,Rajasthan,Paid Search,New,35-44,Prefer not to say
+C00842,2024-05-04,Mumbai,Maharashtra,Direct,New,45-54,Male
+C00843,2024-02-04,Ahmedabad,Gujarat,Paid Search,New,18-24,Male
+C00844,2025-02-02,Kolkata,West Bengal,Direct,Loyal,35-44,Male
+C00845,2024-02-13,Nashik,Maharashtra,Direct,Loyal,55+,Female
+C00846,2025-05-07,Delhi,Delhi,Direct,New,35-44,Female
+C00847,2024-08-11,Nashik,Maharashtra,Organic Search,New,45-54,Non-binary
+C00848,2024-06-20,Mumbai,Maharashtra,Instagram,Returning,45-54,Male
+C00849,2024-02-13,Mumbai,Maharashtra,Referral,Returning,45-54,Male
+C00850,2024-04-01,Hyderabad,Telangana,Paid Search,New,18-24,Non-binary
+C00851,2024-03-02,Nashik,Maharashtra,Organic Search,New,25-34,Female
+C00852,2025-05-14,Aurangabad,Maharashtra,Paid Search,New,55+,Non-binary
+C00853,2024-07-16,Kolkata,West Bengal,Organic Search,Returning,35-44,Male
+C00854,2024-02-10,Delhi,Delhi,YouTube,Returning,55+,Non-binary
+C00855,2025-05-16,Jaipur,Rajasthan,Paid Search,Returning,55+,Non-binary
+C00856,2025-04-24,Hyderabad,Telangana,Instagram,Loyal,55+,Male
+C00857,2025-06-27,Pune,Maharashtra,Paid Search,New,35-44,Non-binary
+C00858,2024-01-01,Kolkata,West Bengal,Direct,Returning,25-34,Female
+C00859,2025-01-07,Nagpur,Maharashtra,Referral,New,18-24,Prefer not to say
+C00860,2025-06-20,Bengaluru,Karnataka,Direct,Returning,55+,Male
+C00861,2024-10-16,Nagpur,Maharashtra,Instagram,New,35-44,Female
+C00862,2025-06-19,Pune,Maharashtra,Direct,New,25-34,Male
+C00863,2024-07-25,Mumbai,Maharashtra,Organic Search,Returning,18-24,Female
+C00864,2025-10-19,Nagpur,Maharashtra,YouTube,Returning,55+,Non-binary
+C00865,2025-01-10,Mumbai,Maharashtra,Paid Search,Returning,18-24,Female
+C00866,2025-11-02,Bengaluru,Karnataka,YouTube,Loyal,18-24,Prefer not to say
+C00867,2024-03-03,Nashik,Maharashtra,Instagram,Returning,45-54,Non-binary
+C00868,2024-02-29,Ahmedabad,Gujarat,Referral,New,18-24,Female
+C00869,2024-03-20,Delhi,Delhi,Paid Search,Loyal,18-24,Female
+C00870,2024-08-24,Ahmedabad,Gujarat,Referral,New,25-34,Male
+C00871,2025-10-02,Nagpur,Maharashtra,Paid Search,Returning,55+,Prefer not to say
+C00872,2024-04-18,Ahmedabad,Gujarat,Direct,Returning,45-54,Prefer not to say
+C00873,2024-06-19,Pune,Maharashtra,Paid Search,Returning,55+,Non-binary
+C00874,2024-06-10,Nashik,Maharashtra,Referral,Loyal,45-54,Non-binary
+C00875,2025-07-17,Hyderabad,Telangana,Instagram,Returning,45-54,Prefer not to say
+C00876,2024-11-27,Ahmedabad,Gujarat,Referral,New,55+,Male
+C00877,2025-07-17,Chennai,Tamil Nadu,Direct,New,45-54,Prefer not to say
+C00878,2024-01-01,Chennai,Tamil Nadu,Direct,New,35-44,Female
+C00879,2024-05-18,Jaipur,Rajasthan,Instagram,New,25-34,Male
+C00880,2024-01-23,Hyderabad,Telangana,Direct,Returning,55+,Male
+C00881,2024-02-08,Pune,Maharashtra,YouTube,New,25-34,Non-binary
+C00882,2025-08-19,Hyderabad,Telangana,Paid Search,New,35-44,Female
+C00883,2025-02-13,Nagpur,Maharashtra,Referral,Loyal,18-24,Non-binary
+C00884,2024-06-26,Kolkata,West Bengal,YouTube,Returning,55+,Female
+C00885,2025-10-19,Nagpur,Maharashtra,Instagram,New,55+,Prefer not to say
+C00886,2024-02-27,Pune,Maharashtra,Instagram,New,45-54,Prefer not to say
+C00887,2024-08-20,Pune,Maharashtra,Direct,Returning,55+,Female
+C00888,2025-10-09,Nashik,Maharashtra,YouTube,New,55+,Female
+C00889,2025-07-06,Hyderabad,Telangana,Referral,New,55+,Male
+C00890,2024-02-21,Aurangabad,Maharashtra,Direct,Returning,45-54,Prefer not to say
+C00891,2025-08-12,Nagpur,Maharashtra,Referral,New,45-54,Non-binary
+C00892,2024-05-31,Chennai,Tamil Nadu,Paid Search,New,45-54,Female
+C00893,2025-02-12,Jaipur,Rajasthan,Instagram,New,55+,Prefer not to say
+C00894,2024-05-13,Ahmedabad,Gujarat,Paid Search,Returning,25-34,Prefer not to say
+C00895,2025-10-29,Chennai,Tamil Nadu,Referral,New,55+,Male
+C00896,2024-03-14,Bengaluru,Karnataka,Instagram,Returning,35-44,Female
+C00897,2025-11-18,Pune,Maharashtra,YouTube,New,35-44,Male
+C00898,2024-12-18,Hyderabad,Telangana,Referral,Returning,35-44,Male
+C00899,2025-09-23,Hyderabad,Telangana,YouTube,Returning,45-54,Female
+C00900,2024-07-23,Bengaluru,Karnataka,Direct,New,18-24,Female
+C00901,2024-02-25,Ahmedabad,Gujarat,Paid Search,Loyal,25-34,Non-binary
+C00902,2024-12-17,Mumbai,Maharashtra,Direct,Returning,35-44,Prefer not to say
+C00903,2024-01-24,Kolkata,West Bengal,Instagram,New,55+,Male
+C00904,2025-07-13,Bengaluru,Karnataka,Referral,Returning,55+,Prefer not to say
+C00905,2024-05-24,Nagpur,Maharashtra,Direct,Returning,18-24,Prefer not to say
+C00906,2025-11-10,Nagpur,Maharashtra,Referral,New,25-34,Female
+C00907,2024-07-24,Delhi,Delhi,Direct,Returning,18-24,Prefer not to say
+C00908,2024-01-09,Nashik,Maharashtra,Organic Search,New,35-44,Non-binary
+C00909,2024-01-20,Pune,Maharashtra,Instagram,Loyal,45-54,Male
+C00910,2025-06-04,Chennai,Tamil Nadu,Direct,New,35-44,Prefer not to say
+C00911,2025-06-28,Nagpur,Maharashtra,Organic Search,New,55+,Prefer not to say
+C00912,2024-01-23,Jaipur,Rajasthan,Organic Search,New,55+,Non-binary
+C00913,2025-05-16,Hyderabad,Telangana,YouTube,Returning,18-24,Non-binary
+C00914,2024-12-26,Nashik,Maharashtra,Instagram,Returning,25-34,Non-binary
+C00915,2025-10-02,Mumbai,Maharashtra,Instagram,Loyal,18-24,Non-binary
+C00916,2024-06-04,Bengaluru,Karnataka,Instagram,Loyal,25-34,Female
+C00917,2025-01-26,Ahmedabad,Gujarat,Referral,Loyal,55+,Male
+C00918,2024-09-03,Chennai,Tamil Nadu,Referral,New,35-44,Non-binary
+C00919,2025-07-09,Kolkata,West Bengal,Paid Search,New,25-34,Male
+C00920,2024-11-12,Aurangabad,Maharashtra,Direct,Returning,55+,Male
+C00921,2024-05-28,Chennai,Tamil Nadu,Direct,Loyal,25-34,Non-binary
+C00922,2025-07-24,Pune,Maharashtra,Referral,Loyal,18-24,Male
+C00923,2024-05-29,Hyderabad,Telangana,Direct,New,35-44,Prefer not to say
+C00924,2024-11-06,mumbai,Tamil Nadu,YouTube,Returning,35-44,Male
+C00925,2024-04-19,Bengaluru,Karnataka,Paid Search,New,55+,Non-binary
+C00926,2025-08-03,Nagpur,Maharashtra,Referral,New,25-34,Male
+C00927,2024-01-27,Nashik,Maharashtra,Instagram,New,45-54,Male
+C00928,2025-09-11,Jaipur,Rajasthan,YouTube,Returning,35-44,Male
+C00929,2025-05-18,Chennai,Tamil Nadu,YouTube,New,25-34,Male
+C00930,2025-02-22,Mumbai,Maharashtra,Organic Search,Loyal,45-54,Male
+C00931,2025-11-18,Ahmedabad,Gujarat,Paid Search,Returning,18-24,Male
+C00932,2025-09-23,Kolkata,West Bengal,YouTube,Returning,45-54,Male
+C00933,2025-02-18,Chennai,Tamil Nadu,Organic Search,Returning,45-54,Non-binary
+C00934,2025-09-18,Chennai,Tamil Nadu,Direct,Returning,55+,Female
+C00935,2024-04-21,Jaipur,Rajasthan,YouTube,New,18-24,Male
+C00936,2025-07-04,Jaipur,Rajasthan,YouTube,Loyal,18-24,Prefer not to say
+C00937,2025-10-07,Jaipur,Rajasthan,Organic Search,New,45-54,Prefer not to say
+C00938,2024-10-19,Delhi,Delhi,YouTube,New,35-44,Female
+C00939,2025-06-13,Ahmedabad,Gujarat,Paid Search,New,45-54,Female
+C00940,2025-05-27,Ahmedabad,Gujarat,Organic Search,New,55+,Male
+C00941,2025-02-27,Chennai,Tamil Nadu,Instagram,New,25-34,Prefer not to say
+C00942,2024-07-25,Nagpur,Maharashtra,YouTube,New,35-44,Male
+C00943,2024-05-06,Ahmedabad,Gujarat,Organic Search,New,45-54,Non-binary
+C00944,2025-06-20,Pune,Maharashtra,Direct,New,55+,Male
+C00945,2025-07-17,Chennai,Tamil Nadu,YouTube,New,25-34,Non-binary
+C00946,2025-11-06,Nagpur,Maharashtra,Paid Search,New,25-34,Male
+C00947,2024-02-22,Ahmedabad,Gujarat,YouTube,New,45-54,Non-binary
+C00948,2024-07-04,Nashik,Maharashtra,Organic Search,Loyal,25-34,Female
+C00949,2024-09-16,Nagpur,Maharashtra,Organic Search,New,45-54,Female
+C00950,2025-05-20,Nagpur,Maharashtra,Paid Search,New,45-54,Prefer not to say
+C00951,2025-03-28,Chennai,Tamil Nadu,Organic Search,Returning,18-24,Male
+C00952,2024-10-11,Jaipur,Rajasthan,Referral,Returning,25-34,Female
+C00953,2024-05-31,Aurangabad,Maharashtra,Organic Search,Returning,18-24,Male
+C00954,2025-11-14,Mumbai,Maharashtra,Referral,Returning,35-44,Non-binary
+C00955,2024-02-20,Pune,Maharashtra,Organic Search,New,25-34,Male
+C00956,2024-10-18,Nashik,Maharashtra,Referral,Returning,55+,Male
+C00957,2025-08-15,Kolkata,West Bengal,Instagram,Loyal,18-24,Non-binary
+C00958,2025-01-12,Hyderabad,Telangana,YouTube,Returning,45-54,Female
+C00959,2025-04-27,Delhi,Delhi,Paid Search,New,35-44,Non-binary
+C00960,2025-02-27,Jaipur,Rajasthan,Referral,New,25-34,Female
+C00961,2025-08-08,Pune,Maharashtra,Direct,Loyal,55+,Female
+C00962,2025-09-11,Kolkata,West Bengal,Direct,New,55+,Non-binary
+C00963,2025-06-22,Delhi,Delhi,Referral,Loyal,35-44,Male
+C00964,2025-07-30,Nagpur,Maharashtra,YouTube,Returning,45-54,Prefer not to say
+C00965,2025-09-16,Aurangabad,Maharashtra,Paid Search,Returning,25-34,Female
+C00966,2024-01-25,Pune,Maharashtra,YouTube,Returning,18-24,Male
+C00967,2025-02-28,Nagpur,Maharashtra,YouTube,New,35-44,Male
+C00968,2025-10-17,Mumbai,Maharashtra,Paid Search,Returning,35-44,Female
+C00969,2024-11-03,Delhi,Delhi,Referral,Returning,18-24,Female
+C00970,2024-12-07,Nashik,Maharashtra,Instagram,New,55+,Female
+C00971,2024-07-17,Aurangabad,Maharashtra,Instagram,Returning,45-54,Prefer not to say
+C00972,2025-10-23,Mumbai,Maharashtra,Paid Search,Returning,45-54,Non-binary
+C00973,2025-02-27,Kolkata,West Bengal,Direct,New,55+,Non-binary
+C00974,2025-11-25,Nagpur,Maharashtra,Instagram,Returning,18-24,Male
+C00975,2024-12-05,Nagpur,Maharashtra,Instagram,New,25-34,Non-binary
+C00976,2024-12-13,Mumbai,Maharashtra,YouTube,Returning,25-34,Prefer not to say
+C00977,2025-09-01,Aurangabad,Maharashtra,Organic Search,Loyal,35-44,Non-binary
+C00978,2024-02-02,Ahmedabad,Gujarat,Instagram,New,45-54,Male
+C00979,2025-04-07,Hyderabad,Telangana,Instagram,New,35-44,Male
+C00980,2025-01-18,Pune,Maharashtra,Organic Search,Returning,18-24,Prefer not to say
+C00981,2024-01-26,Jaipur,Rajasthan,YouTube,Loyal,25-34,Male
+C00982,2025-05-10,Hyderabad,Telangana,Direct,Loyal,35-44,Non-binary
+C00983,2024-04-10,Aurangabad,Maharashtra,Referral,Returning,25-34,Male
+C00984,2024-02-07,Ahmedabad,Gujarat,YouTube,New,55+,Female
+C00985,2024-11-14,Mumbai,Maharashtra,Organic Search,Returning,55+,Female
+C00986,2025-04-23,Hyderabad,Telangana,Organic Search,New,35-44,Female
+C00987,2024-11-15,Nagpur,Maharashtra,Direct,Loyal,35-44,Male
+C00988,2024-10-20,Bengaluru,Karnataka,Instagram,Returning,45-54,Female
+C00989,2024-06-01,Delhi,Delhi,Paid Search,New,18-24,Female
+C00990,2025-07-09,Bengaluru,Karnataka,Instagram,Returning,35-44,Male
+C00991,2024-10-17,Ahmedabad,Gujarat,Referral,New,18-24,Non-binary
+C00992,2024-12-12,Nagpur,Maharashtra,Referral,New,25-34,Female
+C00993,2025-11-22,Kolkata,West Bengal,Organic Search,New,18-24,Female
+C00994,2025-02-05,Chennai,Tamil Nadu,Paid Search,Returning,55+,Prefer not to say
+C00995,2024-12-30,Nagpur,Maharashtra,Instagram,New,25-34,Female
+C00996,2025-08-04,Kolkata,West Bengal,Paid Search,New,45-54,Female
+C00997,2024-11-13,Kolkata,West Bengal,Direct,Returning,45-54,Prefer not to say
+C00998,2024-08-17,Bengaluru,Karnataka,Paid Search,Loyal,55+,Non-binary
+C00999,2025-02-05,Hyderabad,Telangana,Paid Search,Returning,35-44,Non-binary
+C01000,2025-05-14,Kolkata,West Bengal,Organic Search,New,18-24,Non-binary
+C01001,2025-04-17,Kolkata,West Bengal,Paid Search,New,35-44,Male
+C01002,2024-04-15,Jaipur,Rajasthan,YouTube,Returning,18-24,Non-binary
+C01003,2025-10-27,Jaipur,Rajasthan,Organic Search,Returning,55+,Prefer not to say
+C01004,2025-08-27,Chennai,Tamil Nadu,YouTube,New,25-34,Male
+C01005,2025-01-28,Kolkata,West Bengal,Organic Search,New,55+,Prefer not to say
+C01006,2025-08-03,Chennai,Tamil Nadu,Instagram,Returning,25-34,Male
+C01007,2025-11-16,Nashik,Maharashtra,Organic Search,Returning,55+,Prefer not to say
+C01008,2025-08-29,Pune,Maharashtra,Referral,New,55+,Female
+C01009,2024-06-29,Kolkata,West Bengal,Instagram,Loyal,18-24,Female
+C01010,2025-09-02,Nashik,Maharashtra,YouTube,New,18-24,Female
+C01011,2024-05-22,Bengaluru,Karnataka,Referral,Loyal,18-24,Male
+C01012,2024-06-01,Nashik,Maharashtra,YouTube,Returning,45-54,Prefer not to say
+C01013,2024-07-29,Bengaluru,Karnataka,Direct,Loyal,35-44,Non-binary
+C01014,2024-12-18,Chennai,Tamil Nadu,Organic Search,Returning,55+,Prefer not to say
+C01015,2024-10-28,Aurangabad,Maharashtra,Organic Search,New,55+,Female
+C01016,2025-07-27,Mumbai,Maharashtra,Instagram,New,35-44,Female
+C01017,2025-03-18,Bengaluru,Karnataka,Direct,Returning,35-44,Prefer not to say
+C01018,2025-01-25,Chennai,Tamil Nadu,YouTube,Returning,25-34,Prefer not to say
+C01019,2024-07-11,Aurangabad,Maharashtra,Referral,New,35-44,Prefer not to say
+C01020,2024-10-22,Aurangabad,Maharashtra,Direct,New,18-24,Female
+C01021,2024-01-17,Nashik,Maharashtra,Paid Search,Returning,45-54,Prefer not to say
+C01022,2024-03-27,Aurangabad,Maharashtra,Paid Search,Returning,45-54,Prefer not to say
+C01023,2025-09-10,Ahmedabad,Gujarat,YouTube,Returning,45-54,Prefer not to say
+C01024,2025-04-05,Jaipur,Rajasthan,YouTube,New,25-34,Prefer not to say
+C01025,2024-01-08,Nagpur,Maharashtra,Referral,Returning,25-34,Non-binary
+C01026,2025-07-13,Chennai,Tamil Nadu,Referral,New,18-24,Prefer not to say
+C01027,2025-01-12,Ahmedabad,Gujarat,Organic Search,Returning,18-24,Male
+C01028,2025-06-23,Ahmedabad,Gujarat,Instagram,New,18-24,Female
+C01029,2025-04-28,Bengaluru,Karnataka,Direct,Returning,18-24,Non-binary
+C01030,2024-02-24,Nagpur,Maharashtra,Instagram,Returning,18-24,Prefer not to say
+C01031,2025-06-08,Kolkata,West Bengal,YouTube,Returning,35-44,Prefer not to say
+C01032,2024-10-28,Hyderabad,Telangana,Instagram,New,55+,Non-binary
+C01033,2025-07-31,Ahmedabad,Gujarat,Instagram,New,45-54,Male
+C01034,2024-02-22,Nagpur,Maharashtra,Direct,Loyal,55+,Female
+C01035,2025-05-11,Delhi,Delhi,Organic Search,New,18-24,Non-binary
+C01036,2024-05-15,Delhi,Delhi,Referral,New,35-44,Female
+C01037,2024-04-24,Ahmedabad,Gujarat,Referral,New,55+,Male
+C01038,2025-04-02,Nashik,Maharashtra,Instagram,Returning,35-44,Male
+C01039,2024-07-04,Kolkata,West Bengal,Referral,Loyal,35-44,Female
+C01040,2025-09-01,Aurangabad,Maharashtra,Paid Search,Returning,45-54,Prefer not to say
+C01041,2025-11-07,Bengaluru,Karnataka,YouTube,Returning,25-34,Male
+C01042,2024-12-19,Nagpur,Maharashtra,Organic Search,Returning,18-24,Female
+C01043,2025-04-20,Aurangabad,Maharashtra,YouTube,New,45-54,Male
+C01044,2025-11-30,Chennai,Tamil Nadu,Direct,New,35-44,Male
+C01045,2025-03-21,Jaipur,Rajasthan,Organic Search,New,45-54,Prefer not to say
+C01046,2024-11-19,Nashik,Maharashtra,Referral,Returning,18-24,Female
+C01047,2025-10-14,Jaipur,Rajasthan,Instagram,Loyal,45-54,Non-binary
+C01048,2024-10-03,Hyderabad,Telangana,Instagram,Returning,35-44,Prefer not to say
+C01049,2025-11-22,Kolkata,West Bengal,Direct,New,55+,Male
+C01050,2024-12-11,Jaipur,Rajasthan,Direct,Returning,25-34,Non-binary
+C01051,2024-01-11,Jaipur,Rajasthan,Direct,New,18-24,Female
+C01052,2024-04-10,Chennai,Tamil Nadu,Referral,New,45-54,Non-binary
+C01053,2024-10-17,Bengaluru,Karnataka,Instagram,New,18-24,Female
+C01054,2025-08-31,Mumbai,Maharashtra,Direct,Loyal,25-34,Female
+C01055,2024-05-02,Ahmedabad,Gujarat,Organic Search,Loyal,25-34,Prefer not to say
+C01056,2025-10-25,Nashik,Maharashtra,Referral,Returning,25-34,Female
+C01057,2024-07-07,Ahmedabad,Gujarat,Instagram,New,18-24,Prefer not to say
+C01058,2025-03-13,Delhi,Delhi,Direct,Loyal,35-44,Non-binary
+C01059,2024-03-16,Aurangabad,Maharashtra,Instagram,Returning,45-54,Prefer not to say
+C01060,2024-03-02,Hyderabad,Telangana,Instagram,Loyal,35-44,Male
+C01061,2024-03-12,Kolkata,West Bengal,YouTube,Loyal,25-34,Prefer not to say
+C01062,2025-10-22,Aurangabad,Maharashtra,YouTube,New,55+,Prefer not to say
+C01063,2025-09-20,Bengaluru,Karnataka,Direct,New,45-54,Non-binary
+C01064,2024-02-05,Pune,Maharashtra,Organic Search,New,35-44,Prefer not to say
+C01065,2025-05-24,Pune ,Maharashtra,Paid Search,Returning,18-24,Female
+C01066,2025-02-03,Nashik,Maharashtra,Instagram,New,35-44,Prefer not to say
+C01067,2024-01-04,Nagpur,Maharashtra,Referral,Returning,45-54,Prefer not to say
+C01068,2025-02-17,Chennai,Tamil Nadu,Direct,Returning,18-24,Male
+C01069,2025-01-28,Mumbai,Maharashtra,Direct,Returning,45-54,Female
+C01070,2025-07-02,Nagpur,Maharashtra,Instagram,New,35-44,Prefer not to say
+C01071,2025-10-09,Mumbai,Maharashtra,Direct,New,55+,Non-binary
+C01072,2025-04-15,Pune,Maharashtra,Instagram,Returning,25-34,Female
+C01073,2025-11-07,Chennai,Tamil Nadu,Paid Search,New,45-54,Female
+C01074,2025-01-02,Nashik,Maharashtra,YouTube,New,45-54,Male
+C01075,2024-02-06,Aurangabad,Maharashtra,Paid Search,New,55+,Male
+C01076,2025-02-02,Kolkata,West Bengal,Organic Search,Returning,35-44,Prefer not to say
+C01077,2025-04-05,Jaipur,Rajasthan,Organic Search,New,18-24,Non-binary
+C01078,2024-02-13,Ahmedabad,Gujarat,YouTube,New,55+,Prefer not to say
+C01079,2025-07-03,Nashik,Maharashtra,Paid Search,Returning,25-34,Female
+C01080,2024-05-24,Mumbai,Maharashtra,YouTube,Returning,45-54,Female
+C01081,2025-10-26,Bengaluru,Karnataka,Paid Search,New,18-24,Non-binary
+C01082,2025-04-12,Pune,Maharashtra,Referral,New,55+,Female
+C01083,2024-04-26,Pune,Maharashtra,YouTube,Returning,55+,Male
+C01084,2024-07-26,Pune,Maharashtra,YouTube,New,45-54,Non-binary
+C01085,2025-08-12,Pune,Maharashtra,Referral,New,25-34,Female
+C01086,2024-06-26,Nagpur,Maharashtra,Instagram,New,35-44,Male
+C01087,2024-06-21,Chennai,Tamil Nadu,Direct,New,25-34,Prefer not to say
+C01088,2025-08-18,Bengaluru,Karnataka,Organic Search,New,55+,Prefer not to say
+C01089,2024-01-17,Aurangabad,Maharashtra,YouTube,New,18-24,Male
+C01090,2025-10-29,Pune,Maharashtra,Referral,Loyal,45-54,Prefer not to say
+C01091,2024-05-09,Ahmedabad,Gujarat,Paid Search,New,35-44,Prefer not to say
+C01092,2024-09-01,Chennai,Tamil Nadu,Paid Search,Returning,18-24,Male
+C01093,2025-05-26,Ahmedabad,Gujarat,Referral,Loyal,35-44,Non-binary
+C01094,2024-01-05,Chennai,Tamil Nadu,Referral,New,18-24,Female
+C01095,2025-01-05,Nagpur,Maharashtra,Referral,Returning,45-54,Male
+C01096,2024-02-24,Delhi,Delhi,Paid Search,New,25-34,Prefer not to say
+C01097,2024-06-29,Kolkata,West Bengal,Paid Search,Returning,18-24,Female
+C01098,2025-01-07,Nashik,Maharashtra,Instagram,New,35-44,Non-binary
+C01099,2025-04-09,Nagpur,Maharashtra,Organic Search,New,18-24,Male
+C01100,2024-01-30,Aurangabad,Maharashtra,YouTube,Returning,18-24,Male
+C01101,2025-03-31,Ahmedabad,Gujarat,Referral,Returning,45-54,Male
+C01102,2025-11-24,Ahmedabad,Gujarat,Instagram,New,18-24,Non-binary
+C01103,2024-04-10,Bengaluru,Karnataka,Paid Search,Returning,25-34,Prefer not to say
+C01104,2024-03-16,Bengaluru,Karnataka,YouTube,Returning,18-24,Prefer not to say
+C01105,2024-08-09,Aurangabad,Maharashtra,Referral,New,45-54,Non-binary
+C01106,2025-04-13,Aurangabad,Maharashtra,Direct,New,35-44,Non-binary
+C01107,2024-12-09,Bengaluru,Karnataka,Paid Search,New,55+,Female
+C01108,2024-05-19,Delhi,Delhi,Organic Search,Loyal,45-54,Prefer not to say
+C01109,2024-12-17,Aurangabad,Maharashtra,Paid Search,Loyal,55+,Male
+C01110,2025-09-18,Nashik,Maharashtra,Paid Search,Returning,55+,Male
+C01111,2025-02-25,Pune,Maharashtra,Referral,Returning,25-34,Prefer not to say
+C01112,2024-10-12,Kolkata,West Bengal,Organic Search,Returning,25-34,Male
+C01113,2025-03-20,Hyderabad,Telangana,Referral,New,55+,Male
+C01114,2024-01-06,Nagpur,Maharashtra,YouTube,Loyal,18-24,Prefer not to say
+C01115,2025-05-31, MUMBAI ,Gujarat,Organic Search,New,45-54,Prefer not to say
+C01116,2024-04-10,Ahmedabad,Gujarat,YouTube,Returning,18-24,Female
+C01117,2025-02-20,Ahmedabad,Gujarat,Paid Search,New,35-44,Male
+C01118,2024-04-02,Nashik,Maharashtra,Organic Search,New,35-44,Male
+C01119,2025-04-15,Ahmedabad,Gujarat,Referral,Returning,18-24,Prefer not to say
+C01120,2024-05-21,Kolkata,West Bengal,Direct,New,35-44,Prefer not to say
+C01121,2025-10-10,Ahmedabad,Gujarat,Organic Search,Loyal,18-24,Prefer not to say
+C01122,2024-12-06,Ahmedabad,Gujarat,Referral,New,45-54,Non-binary
+C01123,2025-09-19,Ahmedabad,Gujarat,Referral,Returning,25-34,Female
+C01124,2024-12-09,Nagpur,Maharashtra,Direct,Loyal,55+,Non-binary
+C01125,2024-04-23,Mumbai,Maharashtra,YouTube,New,55+,Female
+C01126,2025-01-10,Hyderabad,Telangana,Paid Search,Returning,18-24,Male
+C01127,2024-12-08,Aurangabad,Maharashtra,Paid Search,Returning,45-54,Male
+C01128,2024-08-18,Ahmedabad,Gujarat,Instagram,New,35-44,Prefer not to say
+C01129,2024-02-25,Delhi,Delhi,Organic Search,New,45-54,Prefer not to say
+C01130,2025-06-23,Jaipur,Rajasthan,Organic Search,New,55+,Non-binary
+C01131,2025-09-27,Kolkata,West Bengal,Instagram,Returning,18-24,Male
+C01132,2024-03-30, MUMBAI ,West Bengal,Organic Search,New,25-34,Non-binary
+C01133,2024-04-21,Pune,Maharashtra,Paid Search,New,25-34,Prefer not to say
+C01134,2024-07-28,Aurangabad,Maharashtra,Referral,Loyal,18-24,Non-binary
+C01135,2025-11-29,Chennai,Tamil Nadu,Referral,Loyal,45-54,Non-binary
+C01136,2025-03-30,Chennai,Tamil Nadu,Direct,Returning,35-44,Male
+C01137,2024-01-23,Pune,Maharashtra,Paid Search,Returning,55+,Non-binary
+C01138,2025-08-15,Chennai,Tamil Nadu,Instagram,Returning,35-44,Prefer not to say
+C01139,2025-11-12,Nagpur,Maharashtra,Direct,Returning,55+,Prefer not to say
+C01140,2024-11-07,Kolkata,West Bengal,Referral,New,35-44,Male
+C01141,2024-08-20,Delhi,Delhi,YouTube,New,35-44,Female
+C01142,2024-12-27,Aurangabad,Maharashtra,Instagram,New,25-34,Male
+C01143,2025-07-02,Ahmedabad,Gujarat,Instagram,New,25-34,Male
+C01144,2024-08-31,Aurangabad,Maharashtra,Organic Search,New,35-44,Male
+C01145,2024-09-23,Kolkata,West Bengal,Instagram,New,55+,Female
+C01146,2024-11-20,Nashik,Maharashtra,Instagram,New,45-54,Male
+C01147,2024-11-04,Jaipur,Rajasthan,Organic Search,Loyal,45-54,Prefer not to say
+C01148,2025-04-14,Aurangabad,Maharashtra,Instagram,New,55+,Non-binary
+C01149,2024-10-29,Nashik,Maharashtra,YouTube,Loyal,55+,Male
+C01150,2025-03-28,Nagpur,Maharashtra,Instagram,Returning,45-54,Female
+C01151,2025-11-25,Aurangabad,Maharashtra,Referral,New,18-24,Prefer not to say
+C01152,2024-08-13,Nagpur,Maharashtra,YouTube,New,35-44,Female
+C01153,2025-10-18,Nagpur,Maharashtra,Paid Search,Returning,25-34,Non-binary
+C01154,2024-01-24,Bengaluru,Karnataka,Organic Search,Returning,45-54,Female
+C01155,2025-02-07,Jaipur,Rajasthan,Paid Search,Returning,55+,Female
+C01156,2025-01-04,Nashik,Maharashtra,YouTube,New,45-54,Non-binary
+C01157,2025-01-16,Chennai,Tamil Nadu,instagram,New,35-44,Non-binary
+C01158,2025-07-28,Kolkata,West Bengal,Organic Search,New,45-54,Prefer not to say
+C01159,2024-10-22,Kolkata,West Bengal,Paid Search,Returning,45-54,Prefer not to say
+C01160,2025-08-24,Aurangabad,Maharashtra,Referral,New,25-34,Non-binary
+C01161,2025-06-21,Kolkata,West Bengal,Instagram,New,55+,Prefer not to say
+C01162,2024-01-07,Pune,Maharashtra,YouTube,Returning,35-44,Prefer not to say
+C01163,2025-07-23,Aurangabad,Maharashtra,YouTube,Returning,25-34,Male
+C01164,2025-01-25,Aurangabad,Maharashtra,Instagram,Returning,18-24,Non-binary
+C01165,2024-11-07,Nagpur,Maharashtra,YouTube,Returning,45-54,Male
+C01166,2024-01-03,Mumbai,Maharashtra,Paid Search,New,45-54,Female
+C01167,2025-11-12,Nashik,Maharashtra,Instagram,New,45-54,Male
+C01168,2024-05-02,Mumbai,Maharashtra,Instagram,Returning,18-24,Non-binary
+C01169,2025-05-07,Nagpur,Maharashtra,Referral,New,35-44,Prefer not to say
+C01170,2024-05-02,Ahmedabad,Gujarat,Instagram,Returning,55+,Female
+C01171,2024-06-15,Delhi,Delhi,,New,35-44,Prefer not to say
+C01172,2024-05-18,Ahmedabad,Gujarat,Instagram,New,35-44,Non-binary
+C01173,2025-10-13,Chennai,Tamil Nadu,Instagram,New,35-44,Female
+C01174,2024-07-17,Jaipur,Rajasthan,Direct,New,18-24,Male
+C01175,2024-11-26,Jaipur,Rajasthan,Instagram,Returning,35-44,Non-binary
+C01176,2025-01-06,Nashik,Maharashtra,Organic Search,Returning,35-44,Male
+C01177,2024-05-20,Mumbai,Maharashtra,Referral,New,45-54,Prefer not to say
+C01178,2024-06-15,Hyderabad,Telangana,Organic Search,New,55+,Male
+C01179,2025-07-26,Bengaluru,Karnataka,Referral,Returning,55+,Female
+C01180,2025-04-16,Chennai,Tamil Nadu,Organic Search,New,25-34,Female
+C01181,2024-12-22,Kolkata,West Bengal,Instagram,Returning,25-34,Prefer not to say
+C01182,2025-06-19,Nagpur,Maharashtra,Instagram,New,35-44,Female
+C01183,2024-05-01,Ahmedabad,Gujarat,Paid Search,New,25-34,Male
+C01184,2024-05-08,Delhi,Delhi,Paid Search,New,18-24,Prefer not to say
+C01185,2024-04-24,Ahmedabad,Gujarat,Organic Search,New,45-54,Prefer not to say
+C01186,2024-07-20,Mumbai,Maharashtra,Organic Search,New,55+,Female
+C01187,2024-05-01,Kolkata,West Bengal,Instagram,New,35-44,Female
+C01188,2024-05-06,Pune,Maharashtra,Referral,New,25-34,Male
+C01189,2024-12-25,Nashik,Maharashtra,Organic Search,New,35-44,Non-binary
+C01190,2024-06-13,Hyderabad,Telangana,Referral,Returning,55+,Male
+C01191,2025-08-06,Jaipur,Rajasthan,Organic Search,New,55+,Female
+C01192,2024-08-10,Jaipur,Rajasthan,Direct,New,35-44,Male
+C01193,2024-01-05,Jaipur,Rajasthan,Direct,New,25-34,Prefer not to say
+C01194,2025-08-26,Hyderabad,Telangana,Paid Search,New,18-24,Male
+C01195,2025-01-23,Hyderabad,Telangana,YouTube,New,25-34,Prefer not to say
+C01196,2024-11-17,Pune,Maharashtra,Organic Search,New,55+,Male
+C01197,2025-01-04,Kolkata,West Bengal,Direct,New,18-24,Female
+C01198,2025-05-20,Hyderabad,Telangana,Organic Search,New,45-54,Non-binary
+C01199,2025-03-30,Nashik,Maharashtra,Paid Search,Returning,35-44,Prefer not to say
+C01200,2024-03-12,Bengaluru,Karnataka,YouTube,Loyal,35-44,Male
+C01201,2025-11-21,Mumbai,Maharashtra,YouTube,Returning,45-54,Prefer not to say
+C01202,2025-11-05,Jaipur,Rajasthan,Direct,New,25-34,Prefer not to say
+C01203,2025-08-27,Chennai,Tamil Nadu,Organic Search,Returning,25-34,Female
+C01204,2024-07-22,Hyderabad,Telangana,Instagram,New,45-54,Female
+C01205,2025-03-10,Bengaluru,Karnataka,Direct,Returning,55+,Non-binary
+C01206,2025-02-13,Nashik,Maharashtra,Instagram,New,55+,Prefer not to say
+C01207,2025-06-07,Kolkata,West Bengal,Instagram,New,45-54,Female
+C01208,2024-09-13,Pune,Maharashtra,YouTube,Returning,25-34,Female
+C01209,2024-02-24,Pune,Maharashtra,Organic Search,Returning,18-24,Male
+C01210,2025-09-11,Chennai,Tamil Nadu,Direct,New,35-44,Female
+C01211,2025-11-07,Pune,Maharashtra,Referral,Returning,45-54,Male
+C01212,2025-11-08,Delhi,Delhi,YouTube,Returning,35-44,Non-binary
+C01213,2025-07-13,Jaipur,Rajasthan,Organic Search,Loyal,18-24,Prefer not to say
+C01214,2025-01-27,Pune,Maharashtra,YouTube,New,45-54,Prefer not to say
+C01215,2024-02-06,Kolkata,West Bengal,Organic Search,New,35-44,Male
+C01216,2025-03-17,Kolkata,West Bengal,Paid Search,New,45-54,Prefer not to say
+C01217,2025-08-05,Pune,Maharashtra,Direct,Returning,55+,Prefer not to say
+C01218,2025-07-29,Kolkata,West Bengal,Paid Search,Returning,45-54,Non-binary
+C01219,2025-08-28,Kolkata,West Bengal,YouTube,Returning,35-44,Non-binary
+C01220,2024-03-03,Hyderabad,Telangana,Organic Search,Returning,25-34,Non-binary
+C01221,2025-08-20,Hyderabad,Telangana,Organic Search,Returning,35-44,Prefer not to say
+C01222,2025-03-14,Pune,Maharashtra,Instagram,Loyal,45-54,Non-binary
+C01223,2025-11-08,Mumbai,Maharashtra,Paid Search,New,35-44,Female
+C01224,2024-03-08,Ahmedabad,Gujarat,Instagram,New,25-34,Female
+C01225,2024-11-29,Jaipur,Rajasthan,Organic Search,New,45-54,Prefer not to say
+C01226,2024-01-21,Delhi,Delhi,Direct,New,18-24,Non-binary
+C01227,2025-08-07,Chennai,Tamil Nadu,YouTube,New,18-24,Prefer not to say
+C01228,2025-11-22,Pune,Maharashtra,Paid Search,New,55+,Non-binary
+C01229,2025-09-21,Aurangabad,Maharashtra,Instagram,New,45-54,Male
+C01230,2025-10-12,Kolkata,West Bengal,Organic Search,Returning,55+,Male
+C01231,2024-09-28,Delhi,Delhi,Organic Search,New,55+,Prefer not to say
+C01232,2025-10-01,Bengaluru,Karnataka,Direct,Loyal,55+,Female
+C01233,2024-12-10,Nagpur,Maharashtra,Instagram,New,55+,Prefer not to say
+C01234,2024-08-02,Chennai,Tamil Nadu,Instagram,Returning,35-44,Non-binary
+C01235,2025-11-10,Chennai,Tamil Nadu,Referral,New,45-54,Prefer not to say
+C01236,2025-10-01,Delhi,Delhi,Referral,New,55+,Male
+C01237,2025-10-04,Mumbai,Maharashtra,Direct,Returning,25-34,Prefer not to say
+C01238,2025-11-07,Bengaluru,Karnataka,Direct,Loyal,35-44,Prefer not to say
+C01239,2025-10-03,Nagpur,Maharashtra,Organic Search,Returning,35-44,Prefer not to say
+C01240,2024-09-03,Aurangabad,Maharashtra,Paid Search,Returning,35-44,Prefer not to say
+C01241,2024-11-22,Chennai,Tamil Nadu,Organic Search,Returning,45-54,Non-binary
+C01242,2025-10-23,Delhi,Delhi,Paid Search,New,55+,Male
+C01243,2024-09-01,Chennai,Tamil Nadu,Organic Search,New,18-24,Male
+C01244,2025-04-20,Delhi,Delhi,YouTube,Returning,45-54,Prefer not to say
+C01245,2024-02-07,Nashik,Maharashtra,Paid Search,New,25-34,Female
+C01246,2024-10-11,Delhi,Delhi,Direct,Returning,18-24,Prefer not to say
+C01247,2024-02-26,Mumbai,Maharashtra,Organic Search,New,35-44,Female
+C01248,2025-01-07,Chennai,Tamil Nadu,Direct,Returning,18-24,Prefer not to say
+C01249,2024-05-23,Ahmedabad,Gujarat,Paid Search,New,55+,Female
+C01250,2025-11-11,Jaipur,Rajasthan,Referral,Loyal,55+,Non-binary
+C01251,2024-04-02,Kolkata,West Bengal,Paid Search,Returning,35-44,Non-binary
+C01252,2025-02-03,Nagpur,Maharashtra,Direct,Returning,45-54,Male
+C01253,2024-04-19,Aurangabad,Maharashtra,Paid Search,New,35-44,Prefer not to say
+C01254,2024-09-17,Chennai,Tamil Nadu,Referral,New,55+,Non-binary
+C01255,2024-04-25,Ahmedabad,Gujarat,Instagram,Returning,45-54,Male
+C01256,2024-05-28,Delhi,Delhi,Instagram,New,35-44,Non-binary
+C01257,2025-10-22,Mumbai,Maharashtra,Referral,New,18-24,Male
+C01258,2025-07-19,Delhi,Delhi,YouTube,New,35-44,Female
+C01259,2024-08-30,Jaipur,Rajasthan,YouTube,New,45-54,Non-binary
+C01260,2024-04-02,Delhi,Delhi,Paid Search,New,25-34,Prefer not to say
+C01261,2024-11-20,Nashik,Maharashtra,Direct,New,18-24,Non-binary
+C01262,2025-05-18,Pune,Maharashtra,YouTube,Returning,35-44,Prefer not to say
+C01263,2024-06-13,Pune,Maharashtra,Direct,New,18-24,Non-binary
+C01264,2025-09-08,Chennai,Tamil Nadu,Direct,Returning,35-44,Prefer not to say
+C01265,2024-01-29,Ahmedabad,Gujarat,Organic Search,Returning,25-34,Prefer not to say
+C01266,2024-05-19,Nashik,Maharashtra,Organic Search,New,35-44,Non-binary
+C01267,2024-03-25,Nagpur,Maharashtra,Organic Search,New,55+,Male
+C01268,2025-02-24,Nagpur,Maharashtra,Instagram,New,25-34,Non-binary
+C01269,2025-08-30,Aurangabad,Maharashtra,Instagram,Returning,25-34,Female
+C01270,2025-01-11,Chennai,Tamil Nadu,Paid Search,New,45-54,Male
+C01271,2024-01-24,Mumbai,Maharashtra,Referral,Returning,25-34,Female
+C01272,2024-07-22,Kolkata,West Bengal,Instagram,Returning,25-34,Female
+C01273,2025-09-24,Chennai,Tamil Nadu,YouTube,Returning,25-34,Female
+C01274,2024-06-23,Hyderabad,Telangana,Referral,New,55+,Prefer not to say
+C01275,2025-11-20,Kolkata,West Bengal,YouTube,New,25-34,Male
+C01276,2024-10-21,Delhi,Delhi,Direct,Returning,25-34,Prefer not to say
+C01277,2025-09-06,Bengaluru,Karnataka,Paid Search,Loyal,35-44,Male
+C01278,2024-07-03,Chennai,Tamil Nadu,YouTube,Returning,18-24,Non-binary
+C01279,2024-08-29,Delhi,Delhi,Referral,New,25-34,Non-binary
+C01280,2025-10-24,Nagpur,Maharashtra,YouTube,New,45-54,Male
+C01281,2025-02-11,Hyderabad,Telangana,Direct,New,45-54,Prefer not to say
+C01282,2025-09-03,Ahmedabad,Gujarat,Instagram,New,55+,Female
+C01283,2024-12-06,Mumbai,Maharashtra,Paid Search,New,35-44,Female
+C01284,2024-09-16,Mumbai,Maharashtra,Referral,Returning,35-44,Prefer not to say
+C01285,2025-01-14,Nashik,Maharashtra,Paid Search,Loyal,55+,Female
+C01286,2024-07-02,Nagpur,Maharashtra,Instagram,New,45-54,Non-binary
+C01287,2024-05-15,Kolkata,West Bengal,Organic Search,New,55+,Prefer not to say
+C01288,2024-09-23,Aurangabad,Maharashtra,Organic Search,New,25-34,Prefer not to say
+C01289,2025-01-04,Delhi,Delhi,YouTube,New,35-44,Non-binary
+C01290,2024-11-16,Jaipur,Rajasthan,YouTube,Loyal,35-44,Prefer not to say
+C01291,2025-07-23,Aurangabad,Maharashtra,Direct,Returning,45-54,Female
+C01292,2024-06-01,Bengaluru,Karnataka,Organic Search,New,18-24,Prefer not to say
+C01293,2024-06-16,Delhi,Delhi,Direct,New,18-24,Prefer not to say
+C01294,2025-03-28,Mumbai,Maharashtra,Instagram,Loyal,55+,Prefer not to say
+C01295,2025-05-19,Kolkata,West Bengal,Organic Search,Returning,25-34,Female
+C01296,2024-04-05,Hyderabad,Telangana,Paid Search,Loyal,25-34,Male
+C01297,2025-06-04,Ahmedabad,Gujarat,Instagram,Returning,55+,Male
+C01298,2024-01-05,Nagpur,Maharashtra,Referral,Returning,25-34,Prefer not to say
+C01299,2024-09-09,Pune,Maharashtra,YouTube,Returning,35-44,Female
+C01300,2025-11-28,Delhi,Delhi,Direct,New,35-44,Female
+C01301,2024-06-06,Hyderabad,Telangana,Organic Search,New,45-54,Prefer not to say
+C01302,2024-10-02,Nashik,Maharashtra,Referral,Returning,35-44,Female
+C01303,2025-09-29,Nashik,Maharashtra,YouTube,New,55+,Male
+C01304,2024-02-19,Bengaluru,Karnataka,Direct,New,18-24,Female
+C01305,2025-09-08,Jaipur,Rajasthan,YouTube,New,35-44,Male
+C01306,2025-02-12,Bengaluru,Karnataka,Organic Search,New,25-34,Male
+C01307,2025-02-16,Chennai,Tamil Nadu,Instagram,Returning,25-34,Female
+C01308,2025-05-17,Delhi,Delhi,YouTube,Returning,35-44,Male
+C01309,2025-11-12,Hyderabad,Telangana,Organic Search,Returning,55+,Male
+C01310,2025-04-01,Kolkata,West Bengal,YouTube,New,55+,Prefer not to say
+C01311,2025-03-08,Pune,Maharashtra,Instagram,Returning,45-54,Prefer not to say
+C01312,2024-02-11,Pune,Maharashtra,Referral,New,45-54,Male
+C01313,2024-06-07,Nashik,Maharashtra,YouTube,Returning,55+,Female
+C01314,2025-04-24,Delhi,Delhi,YouTube,New,45-54,Non-binary
+C01315,2024-05-10,Aurangabad,Maharashtra,Direct,Loyal,25-34,Prefer not to say
+C01316,2025-08-05,Delhi,Delhi,Organic Search,Returning,18-24,Female
+C01317,2025-03-11,Jaipur,Rajasthan,YouTube,New,55+,Non-binary
+C01318,2024-09-17,Hyderabad,Telangana,Referral,New,55+,Female
+C01319,2025-11-08,Pune,Maharashtra,YouTube,New,25-34,Prefer not to say
+C01320,2024-03-26,Mumbai,Maharashtra,YouTube,Loyal,35-44,Non-binary
+C01321,2025-04-10,Nagpur,Maharashtra,Direct,New,35-44,Non-binary
+C01322,2024-08-04,Aurangabad,Maharashtra,Paid Search,New,55+,Non-binary
+C01323,2024-04-18,Nashik,Maharashtra,YouTube,Returning,18-24,Prefer not to say
+C01324,2024-01-14,Pune,Maharashtra,Paid Search,Returning,45-54,Prefer not to say
+C01325,2025-09-08,Nashik,Maharashtra,Direct,Returning,55+,Non-binary
+C01326,2025-11-20,Ahmedabad,Gujarat,Direct,Returning,35-44,Female
+C01327,2024-05-18,Aurangabad,Maharashtra,Organic Search,New,18-24,Male
+C01328,2024-08-02,Mumbai,Maharashtra,YouTube,Returning,25-34,Prefer not to say
+C01329,2025-07-05,Nashik,Maharashtra,Paid Search,New,45-54,Male
+C01330,2025-03-08,Kolkata,West Bengal,Organic Search,New,25-34,Prefer not to say
+C01331,2025-04-27,Kolkata,West Bengal,Organic Search,Loyal,55+,Male
+C01332,2024-10-28,Bengaluru,Karnataka,Referral,Returning,45-54,Female
+C01333,2024-01-09,Hyderabad,Telangana,Organic Search,Returning,45-54,Prefer not to say
+C01334,2025-08-15,Kolkata,West Bengal,Referral,Returning,35-44,Female
+C01335,2025-02-13,Kolkata,West Bengal,YouTube,Returning,55+,Prefer not to say
+C01336,2024-03-03,Bengaluru,Karnataka,Referral,New,55+,Non-binary
+C01337,2024-03-06,Jaipur,Rajasthan,Instagram,Loyal,45-54,Prefer not to say
+C01338,2025-05-21,Pune,Maharashtra,Referral,Loyal,35-44,Prefer not to say
+C01339,2025-03-22,Ahmedabad,Gujarat,Organic Search,New,25-34,Prefer not to say
+C01340,2025-03-24,Hyderabad,Telangana,Paid Search,Returning,55+,Non-binary
+C01341,2025-11-03,Nagpur,Maharashtra,YouTube,New,35-44,Prefer not to say
+C01342,2025-11-20,Chennai,Tamil Nadu,Direct,Returning,45-54,Male
+C01343,2024-07-31,Nagpur,Maharashtra,Instagram,Returning,18-24,Prefer not to say
+C01344,2024-06-26,Aurangabad,Maharashtra,Paid Search,New,45-54,Female
+C01345,2025-05-20,Chennai,Tamil Nadu,Instagram,New,55+,Female
+C01346,2025-01-02,Mumbai,Maharashtra,Instagram,New,25-34,Male
+C01347,2024-02-02,Jaipur,Rajasthan,Organic Search,New,18-24,Male
+C01348,2025-07-29,Pune,Maharashtra,Paid Search,Returning,35-44,Non-binary
+C01349,2025-07-24,Mumbai,Maharashtra,Instagram,Loyal,55+,Female
+C01350,2024-02-21,Ahmedabad,Gujarat,YouTube,Returning,18-24,Female
+C01351,2025-09-16,Nagpur,Maharashtra,Organic Search,Returning,18-24,Female
+C01352,2025-10-07,Aurangabad,Maharashtra,Organic Search,Loyal,35-44,Male
+C01353,2024-10-26,Ahmedabad,Gujarat,Direct,New,55+,Prefer not to say
+C01354,2024-04-11,Ahmedabad,Gujarat,Paid Search,Returning,35-44,Male
+C01355,2024-07-25,Pune,Maharashtra,YouTube,Loyal,18-24,Male
+C01356,2024-12-15,Kolkata,West Bengal,Instagram,Returning,18-24,Non-binary
+C01357,2025-02-28,Hyderabad,Telangana,Instagram,Returning,25-34,Male
+C01358,2025-03-07,Jaipur,Rajasthan,Paid Search,New,45-54,Prefer not to say
+C01359,2025-04-14,Chennai,Tamil Nadu,Referral,Returning,35-44,Female
+C01360,2024-05-29,Kolkata,West Bengal,Organic Search,Returning,55+,Female
+C01361,2024-12-12,Pune,Maharashtra,Instagram,New,25-34,Prefer not to say
+C01362,2025-02-06,Mumbai,Maharashtra,Organic Search,Returning,25-34,Female
+C01363,2025-11-07,Nashik,Maharashtra,Referral,Loyal,45-54,Prefer not to say
+C01364,2025-07-20,Nashik,Maharashtra,Instagram,Returning,35-44,Non-binary
+C01365,2024-10-13,Mumbai,Maharashtra,Referral,Returning,25-34,Prefer not to say
+C01366,2025-10-21,Kolkata,West Bengal,Paid Search,Loyal,55+,Prefer not to say
+C01367,2024-12-19,Ahmedabad,Gujarat,Direct,New,25-34,Non-binary
+C01368,2024-02-07,Pune,Maharashtra,Referral,New,25-34,Non-binary
+C01369,2024-04-05,Bengaluru,Karnataka,Referral,Returning,55+,Non-binary
+C01370,2024-06-12,Nashik,Maharashtra,Organic Search,New,55+,Non-binary
+C01371,2024-11-07,Bengaluru,Karnataka,Direct,New,55+,Female
+C01372,2024-03-02,Ahmedabad,Gujarat,Instagram,New,55+,Non-binary
+C01373,2024-02-18,Pune,Maharashtra,Direct,Loyal,45-54,Non-binary
+C01374,2024-01-06,Nagpur,Maharashtra,YouTube,New,25-34,Male
+C01375,2024-11-02,Hyderabad,Telangana,Instagram,Returning,55+,Male
+C01376,2025-01-21,Ahmedabad,Gujarat,Referral,Returning,18-24,Non-binary
+C01377,2025-08-19,Jaipur,Rajasthan,Paid Search,Returning,35-44,Prefer not to say
+C01378,2024-05-30,Pune,Maharashtra,Direct,New,45-54,Female
+C01379,2024-03-04,Pune,Maharashtra,YouTube,Loyal,45-54,Male
+C01380,2024-03-20,Kolkata,West Bengal,Instagram,Returning,45-54,Prefer not to say
+C01381,2025-08-21,Delhi,Delhi,YouTube,Returning,45-54,Prefer not to say
+C01382,2025-03-02,Ahmedabad,Gujarat,Paid Search,New,25-34,Prefer not to say
+C01383,2025-04-13,Ahmedabad,Gujarat,Paid Search,Loyal,55+,Female
+C01384,2024-08-05,Ahmedabad,Gujarat,YouTube,New,25-34,Non-binary
+C01385,2025-09-08,Pune,Maharashtra,YouTube,New,35-44,Non-binary
+C01386,2025-06-19,Mumbai,Maharashtra,Paid Search,New,35-44,Non-binary
+C01387,2024-10-28,Delhi,Delhi,YouTube,New,25-34,Male
+C01388,2025-03-07,Nagpur,Maharashtra,Organic Search,Loyal,35-44,Non-binary
+C01389,2024-07-06,Bengaluru,Karnataka,Direct,Returning,18-24,Non-binary
+C01390,2024-02-15,Pune,Maharashtra,YouTube,Returning,35-44,Prefer not to say
+C01391,2025-01-21,Hyderabad,Telangana,YouTube,Returning,55+,Male
+C01392,2025-05-31,Aurangabad,Maharashtra,Direct,New,45-54,Prefer not to say
+C01393,2024-11-29,Aurangabad,Maharashtra,Organic Search,Returning,55+,Prefer not to say
+C01394,2024-08-26,Chennai,Tamil Nadu,YouTube,New,18-24,Prefer not to say
+C01395,2024-10-11,Ahmedabad,Gujarat,Direct,New,25-34,Female
+C01396,2025-10-07,Nagpur,Maharashtra,Direct,New,18-24,Female
+C01397,2025-09-25,Bengaluru,Karnataka,Referral,Returning,18-24,Male
+C01398,2025-05-29,Kolkata,West Bengal,Organic Search,New,55+,Male
+C01399,2024-10-08,Mumbai,Maharashtra,Paid Search,New,55+,Prefer not to say
+C01400,2025-06-30,Pune,Maharashtra,Referral,New,55+,Female
+C01401,2024-01-24,Kolkata,West Bengal,Instagram,New,45-54,Female
+C01402,2024-11-20,Jaipur,Rajasthan,YouTube,New,18-24,Female
+C01403,2024-06-21,Jaipur,Rajasthan,Instagram,New,35-44,Female
+C01404,2024-11-10,Aurangabad,Maharashtra,YouTube,Returning,18-24,Non-binary
+C01405,2024-01-28,Aurangabad,Maharashtra,Direct,New,45-54,Female
+C01406,2024-05-25,Hyderabad,Telangana,YouTube,Loyal,35-44,Prefer not to say
+C01407,2024-02-23,Pune,Maharashtra,Paid Search,New,55+,Male
+C01408,2025-06-04,Kolkata,West Bengal,Referral,New,18-24,Non-binary
+C01409,2024-11-21,Mumbai,Maharashtra,YouTube,Returning,18-24,Prefer not to say
+C01410,2025-02-21,Mumbai,Maharashtra,Direct,New,18-24,Non-binary
+C01411,2025-08-23,Jaipur,Rajasthan,Direct,New,55+,Male
+C01412,2025-08-04,Delhi,Delhi,YouTube,New,55+,Male
+C01413,2025-01-17,Aurangabad,Maharashtra,Referral,Loyal,25-34,Prefer not to say
+C01414,2025-04-07,Jaipur,Rajasthan,Organic Search,New,45-54,Non-binary
+C01415,2024-06-20,Nashik,Maharashtra,Organic Search,New,45-54,Non-binary
+C01416,2024-09-13,Nagpur,Maharashtra,Direct,New,35-44,Male
+C01417,2025-06-06,Nagpur,Maharashtra,Instagram,New,55+,Female
+C01418,2024-04-01,Delhi,Delhi,YouTube,Returning,25-34,Non-binary
+C01419,2024-08-03,Chennai,Tamil Nadu,Referral,Returning,35-44,Non-binary
+C01420,2024-09-24,Nashik,Maharashtra,Direct,New,25-34,Non-binary
+C01421,2024-08-03,Hyderabad,Telangana,YouTube,Loyal,35-44,Female
+C01422,2024-05-16,Ahmedabad,Gujarat,Direct,Loyal,55+,Prefer not to say
+C01423,2024-01-10,Mumbai,Maharashtra,Direct,New,55+,Prefer not to say
+C01424,2025-07-05,Chennai,Tamil Nadu,Organic Search,Returning,18-24,Female
+C01425,2025-03-31,Nashik,Maharashtra,Direct,New,45-54,Non-binary
+C01426,2024-06-30,Chennai,Tamil Nadu,Direct,Loyal,18-24,Prefer not to say
+C01427,2024-07-16,Hyderabad,Telangana,YouTube,New,18-24,Non-binary
+C01428,2025-01-01,Nashik,Maharashtra,Paid Search,New,55+,Non-binary
+C01429,2024-08-14,Ahmedabad,Gujarat,Paid Search,Loyal,35-44,Female
+C01430,2025-05-19,Delhi,Delhi,Direct,Returning,25-34,Female
+C01431,2025-10-15,Bengaluru,Karnataka,YouTube,New,35-44,Prefer not to say
+C01432,2025-07-19,Aurangabad,Maharashtra,Paid Search,Returning,55+,Male
+C01433,2025-08-25,Pune,Maharashtra,Paid Search,Returning,25-34,Non-binary
+C01434,2024-08-21,Nagpur,Maharashtra,Referral,Returning,35-44,Male
+C01435,2024-01-24,Nashik,Maharashtra,Direct,Returning,55+,Non-binary
+C01436,2025-07-27,Nashik,Maharashtra,YouTube,New,45-54,Female
+C01437,2025-03-18,Hyderabad,Telangana,YouTube,New,55+,Prefer not to say
+C01438,2025-01-05,Kolkata,West Bengal,Referral,Returning,25-34,Female
+C01439,2025-03-06,Delhi,Delhi,Referral,New,18-24,Prefer not to say
+C01440,2024-12-08,Bengaluru,Karnataka,Organic Search,Loyal,18-24,Male
+C01441,2025-03-09,Ahmedabad,Gujarat,Organic Search,Loyal,25-34,Male
+C01442,2024-11-14,Hyderabad,Telangana,Organic Search,Returning,18-24,Female
+C01443,2025-03-18,Kolkata,West Bengal,Organic Search,Returning,35-44,Non-binary
+C01444,2024-04-20,Bengaluru,Karnataka,YouTube,New,35-44,Female
+C01445,2025-06-16,Hyderabad,Telangana,Paid Search,Loyal,55+,Prefer not to say
+C01446,2025-10-02,Pune,Maharashtra,YouTube,Returning,18-24,Female
+C01447,2025-01-21,Mumbai,Maharashtra,Instagram,Loyal,18-24,Male
+C01448,2025-03-28,mumbai,Maharashtra,Organic Search,New,45-54,Female
+C01449,2025-11-24,Pune,Maharashtra,Organic Search,Returning,35-44,Prefer not to say
+C01450,2024-04-08,Chennai,Tamil Nadu,Referral,Returning,25-34,Female
+C01451,2025-01-28,Kolkata,West Bengal,YouTube,Returning,55+,Female
+C01452,2025-10-28,Hyderabad,Telangana,Direct,Returning,45-54,Non-binary
+C01453,2024-07-16,Nagpur,Maharashtra,Organic Search,New,55+,Female
+C01454,2024-07-17,Nagpur,Maharashtra,Referral,New,55+,Non-binary
+C01455,2025-03-07,Hyderabad,Telangana,YouTube,Returning,45-54,Male
+C01456,2024-05-20,Bengaluru,Karnataka,Organic Search,New,35-44,Prefer not to say
+C01457,2025-10-29,Jaipur,Rajasthan,Instagram,New,55+,Male
+C01458,2025-04-25,Aurangabad,Maharashtra,Instagram,Returning,35-44,Non-binary
+C01459,2025-06-14,Mumbai,Maharashtra,Referral,Returning,25-34,Female
+C01460,2025-06-03,Bengaluru,Karnataka,Referral,Loyal,45-54,Non-binary
+C01461,2024-07-24,Bengaluru,Karnataka,Direct,Loyal,18-24,Non-binary
+C01462,2025-11-14,Bengaluru,Karnataka,YouTube,Returning,45-54,Non-binary
+C01463,2025-08-02,Nagpur,Maharashtra,Instagram,Returning,45-54,Non-binary
+C01464,2024-04-17,Aurangabad,Maharashtra,YouTube,Loyal,18-24,Prefer not to say
+C01465,2024-01-04,Bengaluru,Karnataka,Direct,New,25-34,Prefer not to say
+C01466,2024-08-06,Nagpur,Maharashtra,Paid Search,Returning,35-44,Prefer not to say
+C01467,2025-02-13,Bengaluru,Karnataka,Paid Search,Returning,18-24,Non-binary
+C01468,2024-03-16,Mumbai,Maharashtra,Instagram,New,18-24,Male
+C01469,2025-03-26,Delhi,Delhi,Paid Search,Returning,35-44,Female
+C01470,2024-07-22,Mumbai,Maharashtra,Paid Search,New,25-34,Non-binary
+C01471,2024-06-27,Ahmedabad,Gujarat,Instagram,Returning,25-34,Male
+C01472,2024-01-23,Bengaluru,Karnataka,Paid Search,Returning,18-24,Female
+C01473,2024-05-20,Nashik,Maharashtra,YouTube,Returning,18-24,Non-binary
+C01474,2024-11-08,Bengaluru,Karnataka,YouTube,New,35-44,Male
+C01475,2025-09-30,Jaipur,Rajasthan,YouTube,Loyal,18-24,Female
+C01476,2024-05-13,Aurangabad,Maharashtra,Paid Search,New,45-54,Non-binary
+C01477,2025-09-05,Hyderabad,Telangana,YouTube,Loyal,25-34,Female
+C01478,2025-08-24,Nagpur,Maharashtra,Paid Search,Loyal,,Male
+C01479,2024-09-10,Hyderabad,Telangana,Organic Search,Returning,35-44,Male
+C01480,2025-08-21,Jaipur,Rajasthan,YouTube,New,18-24,Prefer not to say
+C01481,2025-09-21,Nashik,Maharashtra,Organic Search,New,45-54,Non-binary
+C01482,2025-06-15,Kolkata,West Bengal,YouTube,New,35-44,Prefer not to say
+C01483,2025-05-21,Ahmedabad,Gujarat,YouTube,New,45-54,Female
+C01484,2024-08-12,Bengaluru,Karnataka,Paid Search,New,25-34,Prefer not to say
+C01485,2024-11-09,Bengaluru,Karnataka,YouTube,Loyal,55+,Male
+C01486,2024-09-17,Hyderabad,Telangana,Referral,New,18-24,Non-binary
+C01487,2025-06-15,Kolkata,West Bengal,Instagram,New,18-24,Prefer not to say
+C01488,2025-09-28,Jaipur,Rajasthan,Instagram,New,45-54,Prefer not to say
+C01489,2025-01-11,Chennai,Tamil Nadu,YouTube,New,45-54,Female
+C01490,2025-03-28,Aurangabad,Maharashtra,Paid Search,New,18-24,Non-binary
+C01491,2024-10-28,Pune,Maharashtra,Referral,Returning,18-24,Non-binary
+C01492,2024-04-10,Bengaluru,Karnataka,Organic Search,New,18-24,Male
+C01493,2024-07-20,Hyderabad,Telangana,Direct,New,35-44,Non-binary
+C01494,2025-09-10,Bengaluru,Karnataka,Paid Search,Loyal,55+,Non-binary
+C01495,2024-11-02,Mumbai,Maharashtra,Instagram,Returning,45-54,Prefer not to say
+C01496,2025-11-02,Nagpur,Maharashtra,Organic Search,New,55+,Male
+C01497,2024-08-21,Chennai,Tamil Nadu,Paid Search,Returning,25-34,Prefer not to say
+C01498,2025-06-12,Bengaluru,Karnataka,Referral,Returning,45-54,Prefer not to say
+C01499,2024-03-28,Hyderabad,Telangana,Instagram,Returning,45-54,Prefer not to say
+C01500,2025-03-25,Bengaluru,Karnataka,YouTube,Loyal,18-24,Non-binary
+C01501,2025-08-14,Aurangabad,Maharashtra,Paid Search,New,18-24,Prefer not to say
+C01502,2024-12-29,Nashik,Maharashtra,Instagram,New,45-54,Prefer not to say
+C01503,2025-07-04,Ahmedabad,Gujarat,Instagram,New,18-24,Female
+C01504,2024-06-06,Aurangabad,Maharashtra,Instagram,Returning,55+,Prefer not to say
+C01505,2024-07-28,Chennai,Tamil Nadu,YouTube,New,45-54,Male
+C01506,2024-04-21,Kolkata,West Bengal,Instagram,Returning,45-54,Non-binary
+C01507,2024-06-24,Pune,Maharashtra,Organic Search,Returning,25-34,Female
+C01508,2025-09-09,Ahmedabad,Gujarat,YouTube,New,25-34,Female
+C01509,2024-10-17,Chennai,Tamil Nadu,Paid Search,New,55+,Female
+C01510,2024-02-28,Kolkata,West Bengal,Instagram,Returning,25-34,Non-binary
+C01511,2025-02-04,Chennai,Tamil Nadu,Paid Search,Loyal,25-34,Prefer not to say
+C01512,2024-03-11,Kolkata,West Bengal,YouTube,Loyal,25-34,Male
+C01513,2024-11-13,Bengaluru,Karnataka,YouTube,Returning,45-54,Male
+C01514,2025-08-11,Nagpur,Maharashtra,Instagram,Returning,55+,Prefer not to say
+C01515,2024-07-25,Delhi,Delhi,Organic Search,Loyal,45-54,Female
+C01516,2025-09-11,Chennai,Tamil Nadu,Paid Search,Returning,55+,Prefer not to say
+C01517,2025-04-18,Kolkata,West Bengal,Referral,New,18-24,Non-binary
+C01518,2025-04-12,Nashik,Maharashtra,Instagram,Returning,35-44,Prefer not to say
+C01519,2024-06-28,Nagpur,Maharashtra,YouTube,New,55+,Prefer not to say
+C01520,2025-01-28,Kolkata,West Bengal,Direct,New,55+,Female
+C01521,2024-02-14,Chennai,Tamil Nadu,Paid Search,Loyal,25-34,Non-binary
+C01522,2025-07-04,Nashik,Maharashtra,Instagram,Returning,18-24,Male
+C01523,2025-02-25,Kolkata,West Bengal,Referral,New,35-44,Female
+C01524,2025-05-31,Pune,Maharashtra,Instagram,New,25-34,Non-binary
+C01525,2025-06-02,Bengaluru,Karnataka,Organic Search,New,18-24,Prefer not to say
+C01526,2024-12-17,Chennai,Tamil Nadu,Direct,New,25-34,Prefer not to say
+C01527,2024-01-11,Mumbai,Maharashtra,Instagram,New,,Non-binary
+C01528,2025-04-20,Nashik,Maharashtra,YouTube,New,18-24,Male
+C01529,2025-03-24,Ahmedabad,Gujarat,Paid Search,New,35-44,Male
+C01530,2024-01-19,Aurangabad,Maharashtra,Referral,New,35-44,Female
+C01531,2025-02-04,Jaipur,Rajasthan,Paid Search,New,18-24,Non-binary
+C01532,2025-03-27,Aurangabad,Maharashtra,Instagram,New,18-24,Male
+C01533,2024-02-18,Kolkata,West Bengal,Direct,Returning,18-24,Prefer not to say
+C01534,2024-11-11,Ahmedabad,Gujarat,YouTube,New,18-24,Female
+C01535,2024-07-25,Chennai,Tamil Nadu,Paid Search,New,25-34,Male
+C01536,2024-01-17,Pune,Maharashtra,YouTube,New,18-24,Non-binary
+C01537,2025-11-27,Bengaluru,Karnataka,Direct,New,18-24,Male
+C01538,2024-06-20, MUMBAI ,Gujarat,Organic Search,New,18-24,Non-binary
+C01539,2025-07-29,Hyderabad,Telangana,Direct,New,25-34,Prefer not to say
+C01540,2024-05-03,Chennai,Tamil Nadu,Paid Search,New,35-44,Non-binary
+C01541,2024-01-16,Aurangabad,Maharashtra,YouTube,Returning,18-24,Prefer not to say
+C01542,2025-04-14,Bengaluru,Karnataka,Paid Search,New,35-44,Non-binary
+C01543,2024-03-09,Mumbai,Maharashtra,Paid Search,New,55+,Prefer not to say
+C01544,2025-07-03,Pune,Maharashtra,,New,18-24,Non-binary
+C01545,2025-02-01,Nashik,Maharashtra,Direct,Loyal,25-34,Non-binary
+C01546,2025-10-12,Aurangabad,Maharashtra,Direct,New,45-54,Female
+C01547,2024-01-19,Hyderabad,Telangana,Referral,Loyal,45-54,Prefer not to say
+C01548,2025-10-17,Jaipur,Rajasthan,Direct,New,55+,Female
+C01549,2024-01-22,Bengaluru,Karnataka,Referral,Returning,18-24,Non-binary
+C01550,2025-03-14,Bengaluru,Karnataka,Paid Search,Returning,18-24,Male
+C01551,2025-05-25,Hyderabad,Telangana,Instagram,New,45-54,Male
+C01552,2024-02-08,Nashik,Maharashtra,Paid Search,Loyal,55+,Prefer not to say
+C01553,2024-12-02,Ahmedabad,Gujarat,Paid Search,New,18-24,Prefer not to say
+C01554,2024-10-22,Nashik,Maharashtra,Organic Search,New,35-44,Non-binary
+C01555,2024-07-29,Bengaluru,Karnataka,Referral,New,25-34,Male
+C01556,2025-01-25,Nagpur,Maharashtra,Referral,New,45-54,Female
+C01557,2025-05-18,Pune,Maharashtra,Organic Search,Loyal,18-24,Male
+C01558,2024-05-08,Bengaluru,Karnataka,Organic Search,New,55+,Male
+C01559,2025-06-03,Bengaluru,Karnataka,Organic Search,New,45-54,Non-binary
+C01560,2024-07-21,Aurangabad,Maharashtra,Paid Search,New,55+,Male
+C01561,2024-10-19,Delhi,Delhi,Referral,New,25-34,Non-binary
+C01562,2024-03-22,Kolkata,West Bengal,Instagram,New,25-34,Prefer not to say
+C01563,2025-03-08,Kolkata,West Bengal,Referral,Returning,45-54,Male
+C01564,2024-01-21,Kolkata,West Bengal,YouTube,New,18-24,Non-binary
+C01565,2025-07-04,Nagpur,Maharashtra,Paid Search,Returning,25-34,Non-binary
+C01566,2025-04-19,Chennai,Tamil Nadu,Instagram,New,45-54,Prefer not to say
+C01567,2024-12-07,Pune,Maharashtra,Paid Search,Returning,25-34,Male
+C01568,2024-01-05,Bengaluru,Karnataka,Organic Search,Loyal,35-44,Prefer not to say
+C01569,2025-03-01,Chennai,Tamil Nadu,YouTube,Loyal,35-44,Prefer not to say
+C01570,2024-11-11,Kolkata,West Bengal,Direct,Loyal,18-24,Prefer not to say
+C01571,2024-05-07,Mumbai,Maharashtra,YouTube,Loyal,25-34,Male
+C01572,2024-09-18,Chennai,Tamil Nadu,Direct,New,45-54,Non-binary
+C01573,2024-02-29,Ahmedabad,Gujarat,Direct,New,45-54,Male
+C01574,2025-05-04,Bengaluru,Karnataka,Organic Search,Loyal,35-44,Female
+C01575,2025-11-12,Ahmedabad,Gujarat,Direct,New,55+,Prefer not to say
+C01576,2024-05-30,Nashik,Maharashtra,Instagram,New,55+,Male
+C01577,2024-04-29,Mumbai,Maharashtra,Organic Search,Returning,45-54,Prefer not to say
+C01578,2025-08-23,Ahmedabad,Gujarat,Organic Search,Returning,25-34,Prefer not to say
+C01579,2025-03-13,Aurangabad,Maharashtra,Instagram,Returning,55+,Prefer not to say
+C01580,2024-11-11,Nagpur,Maharashtra,Direct,New,18-24,Female
+C01581,2025-08-09,Nashik,Maharashtra,Instagram,Returning,35-44,Male
+C01582,2025-02-11,Ahmedabad,Gujarat,Direct,New,25-34,Prefer not to say
+C01583,2024-04-09,Mumbai,Maharashtra,Organic Search,Returning,45-54,Prefer not to say
+C01584,2024-10-22,mumbai,Maharashtra,Direct,New,25-34,Non-binary
+C01585,2024-05-17,Aurangabad,Maharashtra,Paid Search,Returning,55+,Female
+C01586,2025-08-03,Kolkata,West Bengal,Paid Search,New,18-24,Male
+C01587,2024-09-22,Bengaluru,Karnataka,YouTube,New,55+,Female
+C01588,2024-06-19,Nashik,Maharashtra,Organic Search,New,45-54,Female
+C01589,2024-03-06,Delhi,Delhi,Instagram,New,25-34,Prefer not to say
+C01590,2025-11-19,Kolkata,West Bengal,Organic Search,New,35-44,Female
+C01591,2025-08-19,Nashik,Maharashtra,Organic Search,New,55+,Female
+C01592,2025-09-09,Chennai,Tamil Nadu,Referral,Loyal,35-44,Prefer not to say
+C01593,2024-12-11,Kolkata,West Bengal,Referral,New,35-44,Non-binary
+C01594,2024-09-02,Hyderabad,Telangana,Instagram,Returning,45-54,Female
+C01595,2024-12-04,Hyderabad,Telangana,Organic Search,New,45-54,Male
+C01596,2025-09-08,Mumbai,Maharashtra,Organic Search,Loyal,35-44,Male
+C01597,2025-04-07,Hyderabad,Telangana,Referral,Returning,45-54,Prefer not to say
+C01598,2024-07-11,Nashik,Maharashtra,Organic Search,Loyal,35-44,Female
+C01599,2025-01-03,Nashik,Maharashtra,Organic Search,Loyal,35-44,Prefer not to say
+C01600,2025-09-13,Bengaluru,Karnataka,YouTube,New,55+,Female
+C01601,2025-03-14,Hyderabad,Telangana,YouTube,Loyal,18-24,Prefer not to say
+C01602,2025-09-13,Delhi,Delhi,Paid Search,Returning,55+,Female
+C01603,2025-05-24,Aurangabad,Maharashtra,Organic Search,New,55+,Prefer not to say
+C01604,2025-04-01,Aurangabad,Maharashtra,Organic Search,Returning,55+,Male
+C01605,2024-08-04,Bengaluru,Karnataka,Paid Search,Returning,18-24,Female
+C01606,2024-01-30,Chennai,Tamil Nadu,Paid Search,Loyal,35-44,Prefer not to say
+C01607,2024-08-13,Delhi,Delhi,Direct,New,45-54,Female
+C01608,2024-05-19,Nashik,Maharashtra,Referral,Returning,45-54,Female
+C01609,2024-12-06,Ahmedabad,Gujarat,Paid Search,Loyal,55+,Female
+C01610,2024-12-17,Nashik,Maharashtra,YouTube,Loyal,45-54,Prefer not to say
+C01611,2024-08-16,Bengaluru,Karnataka,Instagram,New,18-24,Female
+C01612,2024-12-14,Pune,Maharashtra,Direct,Returning,25-34,Female
+C01613,2025-01-11,Nagpur,Maharashtra,Paid Search,Loyal,45-54,Female
+C01614,2024-03-04,Delhi,Delhi,Referral,Returning,45-54,Prefer not to say
+C01615,2025-01-08,Hyderabad,Telangana,Direct,Loyal,25-34,Male
+C01616,2025-02-08,Pune,Maharashtra,Organic Search,Returning,45-54,Non-binary
+C01617,2024-10-30,Aurangabad,Maharashtra,Paid Search,Returning,45-54,Male
+C01618,2024-10-17,Nagpur,Maharashtra,Paid Search,Returning,18-24,Non-binary
+C01619,2025-05-29,Delhi,Delhi,Direct,New,55+,Prefer not to say
+C01620,2024-08-08,Nashik,Maharashtra,YouTube,New,45-54,Female
+C01621,2024-06-05,Hyderabad,Telangana,Direct,New,25-34,Female
+C01622,2025-05-14,Aurangabad,Maharashtra,Direct,New,25-34,Female
+C01623,2025-02-05,Jaipur,Rajasthan,Instagram,New,45-54,Non-binary
+C01624,2025-02-04,Chennai,Tamil Nadu,Organic Search,Returning,35-44,Non-binary
+C01625,2024-07-18,Ahmedabad,Gujarat,,Loyal,45-54,Female
+C01626,2024-11-27,Aurangabad,Maharashtra,Referral,Loyal,18-24,Non-binary
+C01627,2025-11-01,Kolkata,West Bengal,Paid Search,Returning,45-54,Prefer not to say
+C01628,2024-05-28,Delhi,Delhi,Paid Search,New,25-34,Female
+C01629,2025-08-12,Hyderabad,Telangana,Organic Search,Returning,25-34,Prefer not to say
+C01630,2025-11-26,Chennai,Tamil Nadu,Paid Search,Loyal,18-24,Non-binary
+C01631,2024-07-02,Kolkata,West Bengal,Organic Search,New,55+,Non-binary
+C01632,2025-03-20,Nagpur,Maharashtra,Paid Search,Returning,45-54,Male
+C01633,2024-05-01,Mumbai,Maharashtra,Paid Search,New,35-44,Male
+C01634,2025-01-19,Nashik,Maharashtra,Direct,Loyal,18-24,Prefer not to say
+C01635,2025-01-26,Nashik,Maharashtra,Instagram,Returning,45-54,Non-binary
+C01636,2024-05-02,Mumbai,Maharashtra,Organic Search,New,45-54,Male
+C01637,2025-08-23,Mumbai,Maharashtra,Referral,Loyal,45-54,Non-binary
+C01638,2024-04-06,Ahmedabad,Gujarat,Referral,New,45-54,Prefer not to say
+C01639,2025-08-08,Delhi,Delhi,Paid Search,New,18-24,Male
+C01640,2024-01-21,Chennai,Tamil Nadu,YouTube,Returning,55+,Prefer not to say
+C01641,2025-06-15,Pune,Maharashtra,Referral,Returning,18-24,Male
+C01642,2024-04-30,Nashik,Maharashtra,Paid Search,Loyal,25-34,Female
+C01643,2025-04-02,Jaipur,Rajasthan,Instagram,New,25-34,Male
+C01644,2024-06-14,Nashik,Maharashtra,Organic Search,Returning,18-24,Female
+C01645,2025-06-02,Pune,Maharashtra,Instagram,New,55+,Male
+C01646,2025-11-04,Chennai,Tamil Nadu,Organic Search,New,18-24,Non-binary
+C01647,2025-06-30,Nashik,Maharashtra,YouTube,New,45-54,Non-binary
+C01648,2024-12-26,Jaipur,Rajasthan,Referral,Returning,25-34,Female
+C01649,2024-02-15,Nashik,Maharashtra,Paid Search,New,25-34,Non-binary
+C01650,2024-05-17,Bengaluru,Karnataka,Referral,Returning,55+,Non-binary
+C01651,2024-05-11,Delhi,Delhi,Direct,Returning,18-24,Non-binary
+C01652,2025-01-25,Delhi,Delhi,Direct,Loyal,45-54,Prefer not to say
+C01653,2024-09-17,Pune,Maharashtra,Direct,New,25-34,Male
+C01654,2025-10-06,Pune,Maharashtra,Direct,New,25-34,Non-binary
+C01655,2025-11-04,Nagpur,Maharashtra,Direct,Returning,55+,Male
+C01656,2024-06-06,Chennai,Tamil Nadu,Instagram,Loyal,45-54,Prefer not to say
+C01657,2025-09-10,Mumbai,Maharashtra,Paid Search,New,18-24,Female
+C01658,2025-07-15,Nashik,Maharashtra,YouTube,New,18-24,Non-binary
+C01659,2024-10-06,Hyderabad,Telangana,Paid Search,Loyal,25-34,Non-binary
+C01660,2024-04-10,Mumbai,Maharashtra,YouTube,Loyal,25-34,Prefer not to say
+C01661,2024-05-06,Pune,Maharashtra,Paid Search,Returning,35-44,Prefer not to say
+C01662,2025-06-25,Pune,Maharashtra,Instagram,Returning,35-44,Non-binary
+C01663,2024-04-11,Nagpur,Maharashtra,Organic Search,New,45-54,Male
+C01664,2025-11-25,Hyderabad,Telangana,Referral,Returning,45-54,Prefer not to say
+C01665,2024-05-10,Nagpur,Maharashtra,Instagram,New,55+,Male
+C01666,2024-05-09,Nashik,Maharashtra,Paid Search,New,35-44,Female
+C01667,2025-10-16,Ahmedabad,Gujarat,Paid search,Returning,25-34,Prefer not to say
+C01668,2025-04-13,Ahmedabad,Gujarat,Paid Search,New,35-44,Prefer not to say
+C01669,2024-10-20,Jaipur,Rajasthan,Instagram,Loyal,55+,Male
+C01670,2025-10-12,Delhi,Delhi,Organic Search,Loyal,45-54,Non-binary
+C01671,2025-10-11,Pune,Maharashtra,Organic Search,New,25-34,Female
+C01672,2025-08-12,Aurangabad,Maharashtra,Organic Search,New,35-44,Prefer not to say
+C01673,2025-03-10,Mumbai,Maharashtra,Direct,Returning,25-34,Prefer not to say
+C01674,2025-06-11,Kolkata,West Bengal,Direct,Loyal,55+,Female
+C01675,2024-01-15,Chennai,Tamil Nadu,Referral,New,18-24,Prefer not to say
+C01676,2025-07-01,Ahmedabad,Gujarat,Direct,New,55+,Female
+C01677,2025-04-04,Nagpur,Maharashtra,Paid Search,Returning,55+,Male
+C01678,2024-03-17,Aurangabad,Maharashtra,Instagram,Returning,55+,Non-binary
+C01679,2025-03-08,Mumbai,Maharashtra,YouTube,New,35-44,Female
+C01680,2025-11-26,Hyderabad,Telangana,Paid Search,Returning,18-24,Non-binary
+C01681,2025-05-09,Delhi,Delhi,Instagram,New,18-24,Prefer not to say
+C01682,2024-11-08,Bengaluru,Karnataka,Direct,Returning,18-24,Prefer not to say
+C01683,2025-05-14,Nagpur,Maharashtra,Organic Search,New,55+,Prefer not to say
+C01684,2024-11-01,Hyderabad,Telangana,Instagram,New,35-44,Male
+C01685,2024-12-29,Chennai,Tamil Nadu,Organic Search,New,45-54,Male
+C01686,2025-06-25,Pune,Maharashtra,Referral,Loyal,45-54,Female
+C01687,2024-01-08,Kolkata,West Bengal,Paid Search,Returning,35-44,Male
+C01688,2025-02-08,Kolkata,West Bengal,Instagram,New,45-54,Male
+C01689,2024-10-02,Jaipur,Rajasthan,Organic Search,Loyal,45-54,Male
+C01690,2024-12-28,Aurangabad,Maharashtra,Direct,New,35-44,Male
+C01691,2024-07-13,Pune,Maharashtra,Instagram,New,45-54,Prefer not to say
+C01692,2024-12-05,Ahmedabad,Gujarat,Organic Search,New,25-34,Prefer not to say
+C01693,2024-09-29,Nashik,Maharashtra,Organic Search,New,55+,Prefer not to say
+C01694,2024-05-10,Nashik,Maharashtra,Instagram,Returning,45-54,Prefer not to say
+C01695,2024-04-22,Aurangabad,Maharashtra,Organic Search,Returning,25-34,Male
+C01696,2025-05-27,Hyderabad,Telangana,Organic Search,Returning,25-34,Female
+C01697,2024-12-16,Nashik,Maharashtra,YouTube,Loyal,18-24,Prefer not to say
+C01698,2024-10-23,Kolkata,West Bengal,Instagram,Returning,45-54,Male
+C01699,2024-06-05,Nagpur,Maharashtra,Direct,Returning,25-34,Non-binary
+C01700,2024-09-26,Pune,Maharashtra,Direct,New,45-54,Male
+C01701,2024-04-15,Kolkata,West Bengal,Direct,Returning,55+,Male
+C01702,2025-08-28,Bengaluru,Karnataka,Direct,Returning,25-34,Female
+C01703,2025-02-14,Aurangabad,Maharashtra,Organic Search,New,25-34,Male
+C01704,2024-01-19,Chennai,Tamil Nadu,Referral,New,18-24,Prefer not to say
+C01705,2025-06-21,Chennai,Tamil Nadu,Instagram,Returning,25-34,Male
+C01706,2025-03-12,Hyderabad,Telangana,YouTube,New,45-54,Female
+C01707,2024-04-22,Delhi,Delhi,Instagram,New,35-44,Prefer not to say
+C01708,2024-11-23,Bengaluru,Karnataka,Organic Search,New,18-24,Female
+C01709,2024-11-25,Nashik,Maharashtra,Paid Search,New,35-44,Female
+C01710,2024-07-08,Chennai,Tamil Nadu,Instagram,Loyal,35-44,Non-binary
+C01711,2024-04-24,Delhi,Delhi,Organic Search,Returning,55+,Male
+C01712,2025-01-04,Hyderabad,Telangana,Direct,Returning,55+,Non-binary
+C01713,2025-10-27,Bengaluru,Karnataka,Instagram,New,45-54,Female
+C01714,2024-05-13,Pune,Maharashtra,Direct,Returning,18-24,Female
+C01715,2025-11-01,Nagpur,Maharashtra,Paid Search,New,45-54,Female
+C01716,2025-07-13,Pune,Maharashtra,Referral,New,45-54,Male
+C01717,2024-06-06,Jaipur,Rajasthan,Organic Search,New,45-54,Non-binary
+C01718,2024-12-21,Jaipur,Rajasthan,Instagram,New,18-24,Prefer not to say
+C01719,2025-05-09,Pune,Maharashtra,YouTube,Returning,55+,Female
+C01720,2025-09-05,Aurangabad,Maharashtra,Instagram,Returning,25-34,Non-binary
+C01721,2025-08-02,Mumbai,Maharashtra,Organic Search,Returning,25-34,Prefer not to say
+C01722,2025-06-29,Kolkata,West Bengal,Referral,Loyal,25-34,Prefer not to say
+C01723,2025-01-28,Jaipur,Rajasthan,Referral,Returning,45-54,Non-binary
+C01724,2024-07-07,Bengaluru,Karnataka,Organic Search,New,25-34,Female
+C01725,2025-04-11,Jaipur,Rajasthan,Referral,Returning,55+,Non-binary
+C01726,2024-08-13,Delhi,Delhi,Instagram,Returning,55+,Female
+C01727,2024-08-17,Aurangabad,Maharashtra,Organic Search,Returning,35-44,Female
+C01728,2024-05-31,Nashik,Maharashtra,Instagram,Loyal,35-44,Female
+C01729,2024-09-11,Nashik,Maharashtra,Paid Search,Returning,18-24,Non-binary
+C01730,2025-09-11,Nashik,Maharashtra,Instagram,New,55+,Non-binary
+C01731,2024-05-16,Ahmedabad,Gujarat,YouTube,Loyal,35-44,Non-binary
+C01732,2025-10-02,Mumbai,Maharashtra,Organic Search,Returning,25-34,Non-binary
+C01733,2024-09-19,Aurangabad,Maharashtra,Organic Search,Returning,55+,Female
+C01734,2025-01-26,Ahmedabad,Gujarat,Direct,New,55+,Male
+C01735,2024-08-13,Kolkata,West Bengal,Instagram,New,55+,Prefer not to say
+C01736,2025-04-01,Aurangabad,Maharashtra,Paid Search,Returning,45-54,Non-binary
+C01737,2025-05-05,Aurangabad,Maharashtra,Organic Search,Returning,45-54,Male
+C01738,2024-07-12,Aurangabad,Maharashtra,Referral,Returning,25-34,Non-binary
+C01739,2024-11-13,Mumbai,Maharashtra,Paid Search,Loyal,45-54,Male
+C01740,2024-05-26,Pune,Maharashtra,Organic Search,New,45-54,Prefer not to say
+C01741,2025-06-23,Pune,Maharashtra,Paid Search,Returning,18-24,Female
+C01742,2025-01-28,Chennai,Tamil Nadu,Organic Search,New,18-24,Female
+C01743,2024-09-11,Aurangabad,Maharashtra,Organic Search,New,55+,Female
+C01744,2024-04-18,Mumbai,Maharashtra,Referral,Returning,35-44,Female
+C01745,2024-05-22,Bengaluru,Karnataka,YouTube,Returning,45-54,Male
+C01746,2024-12-05,Delhi,Delhi,YouTube,New,18-24,Non-binary
+C01747,2025-07-10,Nashik,Maharashtra,Organic Search,New,18-24,Female
+C01748,2024-10-30,Jaipur,Rajasthan,Organic Search,Returning,45-54,Male
+C01749,2024-08-17,Mumbai,Maharashtra,Organic Search,New,45-54,Male
+C01750,2025-11-02,Hyderabad,Telangana,Instagram,New,45-54,Female
+C01751,2024-06-22,Kolkata,West Bengal,Organic Search,New,35-44,Non-binary
+C01752,2025-09-22,Pune,Maharashtra,Instagram,New,18-24,Female
+C01753,2024-06-03,Nagpur,Maharashtra,Paid Search,New,35-44,Male
+C01754,2025-03-11,Nashik,Maharashtra,Paid Search,Loyal,35-44,Non-binary
+C01755,2024-04-16,Hyderabad,Telangana,Instagram,Loyal,35-44,Non-binary
+C01756,2024-03-19,Ahmedabad,Gujarat,Organic Search,Loyal,25-34,Male
+C01757,2024-05-31,Hyderabad,Telangana,YouTube,New,45-54,Female
+C01758,2025-08-14,Pune,Maharashtra,YouTube,Loyal,35-44,Male
+C01759,2024-11-26,Pune,Maharashtra,Paid Search,New,45-54,Non-binary
+C01760,2025-05-21,Hyderabad,Telangana,YouTube,Returning,45-54,Non-binary
+C01761,2025-10-31,Aurangabad,Maharashtra,Paid Search,New,55+,Prefer not to say
+C01762,2025-06-30,Jaipur,Rajasthan,YouTube,Returning,25-34,Prefer not to say
+C01763,2025-08-17,Pune,Maharashtra,Direct,New,55+,Male
+C01764,2024-03-30,Ahmedabad,Gujarat,Paid Search,New,25-34,Female
+C01765,2025-07-25,Hyderabad,Telangana,YouTube,Loyal,18-24,Female
+C01766,2025-01-04,Hyderabad,Telangana,Paid Search,New,25-34,Prefer not to say
+C01767,2024-08-03,Bengaluru,Karnataka,Paid Search,New,25-34,Female
+C01768,2024-05-26,Ahmedabad,Gujarat,YouTube,Returning,45-54,Non-binary
+C01769,2024-04-18,Mumbai,Maharashtra,Direct,Returning,45-54,Male
+C01770,2024-05-30,Mumbai,Maharashtra,Instagram,New,25-34,Female
+C01771,2025-08-05,Mumbai,Maharashtra,YouTube,New,25-34,Prefer not to say
+C01772,2024-05-23,Ahmedabad,Gujarat,Direct,Returning,,Prefer not to say
+C01773,2024-12-11,Chennai,Tamil Nadu,YouTube,Returning,18-24,Non-binary
+C01774,2024-06-08,Pune,Maharashtra,Organic Search,Loyal,18-24,Male
+C01775,2024-06-13,Jaipur,Rajasthan,Organic Search,New,45-54,Prefer not to say
+C01776,2024-09-21,Jaipur,Rajasthan,Referral,Returning,25-34,Prefer not to say
+C01777,2024-10-05,Aurangabad,Maharashtra,Organic Search,Returning,25-34,Male
+C01778,2025-09-25,Chennai,Tamil Nadu,Organic Search,New,25-34,Female
+C01779,2025-04-24,Ahmedabad,Gujarat,YouTube,New,45-54,Prefer not to say
+C01780,2024-02-25,Aurangabad,Maharashtra,Instagram,Returning,25-34,Non-binary
+C01781,2024-04-16,Pune,Maharashtra,Organic Search,New,35-44,Female
+C01782,2024-10-15,Bengaluru,Karnataka,Paid Search,Returning,18-24,Male
+C01783,2024-01-12,Nagpur,Maharashtra,Instagram,New,25-34,Female
+C01784,2024-10-02,Bengaluru,Karnataka,Organic Search,Loyal,55+,Female
+C01785,2025-05-10,Nagpur,Maharashtra,Organic Search,New,18-24,Non-binary
+C01786,2024-12-31,Mumbai,Maharashtra,Instagram,Loyal,55+,Male
+C01787,2025-02-04,Hyderabad,Telangana,Direct,New,25-34,Female
+C01788,2025-02-21,Hyderabad,Telangana,Direct,Returning,55+,Male
+C01789,2025-08-24,Mumbai,Maharashtra,YouTube,New,18-24,Non-binary
+C01790,2024-06-04,Aurangabad,Maharashtra,Direct,New,18-24,Male
+C01791,2025-11-28,Bengaluru,Karnataka,Direct,New,25-34,Non-binary
+C01792,2024-05-14,Kolkata,West Bengal,Instagram,New,55+,Prefer not to say
+C01793,2025-11-30,Mumbai,Maharashtra,YouTube,New,55+,Female
+C01794,2025-08-03,Aurangabad,Maharashtra,Direct,Loyal,18-24,Female
+C01795,2024-11-12,Aurangabad,Maharashtra,Referral,Loyal,18-24,Prefer not to say
+C01796,2025-04-10,Pune,Maharashtra,Instagram,New,35-44,Male
+C01797,2024-10-13,Pune,Maharashtra,Referral,New,18-24,Female
+C01798,2025-04-16,Aurangabad,Maharashtra,Instagram,Loyal,35-44,Prefer not to say
+C01799,2024-05-23,Nashik,Maharashtra,Organic Search,Loyal,45-54,Female
+C01800,2024-10-20,Hyderabad,Telangana,YouTube,New,55+,Male
+C01801,2025-01-10,Kolkata,West Bengal,Referral,Returning,35-44,Non-binary
+C01802,2025-11-29,Pune,Maharashtra,YouTube,Returning,35-44,Female
+C01803,2025-10-21,Nagpur,Maharashtra,Organic Search,Returning,25-34,Female
+C01804,2024-04-17,Aurangabad,Maharashtra,Instagram,New,55+,Prefer not to say
+C01805,2024-08-16,Pune,Maharashtra,YouTube,Loyal,18-24,Non-binary
+C01806,2025-04-24,Kolkata,West Bengal,Direct,Returning,45-54,Female
+C01807,2024-07-03,Pune,Maharashtra,Direct,New,45-54,Prefer not to say
+C01808,2025-02-15,Bengaluru,Karnataka,Instagram,New,35-44,Prefer not to say
+C01809,2025-05-02,Bengaluru,Karnataka,Organic Search,New,18-24,Male
+C01810,2024-05-29,Kolkata,West Bengal,Direct,New,55+,Female
+C01811,2025-01-24,Nagpur,Maharashtra,Organic Search,Loyal,35-44,Prefer not to say
+C01812,2024-08-06,Kolkata,West Bengal,Organic Search,New,18-24,Prefer not to say
+C01813,2024-09-15,Delhi,Delhi,Direct,New,25-34,Female
+C01814,2025-02-18,Delhi,Delhi,Organic Search,New,45-54,Prefer not to say
+C01815,2024-08-07,Jaipur,Rajasthan,Direct,Loyal,25-34,Female
+C01816,2025-03-14,Pune,Maharashtra,Instagram,Loyal,35-44,Male
+C01817,2024-12-23,Bengaluru,Karnataka,YouTube,Returning,55+,Male
+C01818,2025-03-23,Ahmedabad,Gujarat,Instagram,Loyal,55+,Prefer not to say
+C01819,2025-07-28,Mumbai,Maharashtra,Referral,New,55+,Male
+C01820,2025-11-11,Hyderabad,Telangana,Direct,Returning,35-44,Female
+C01821,2025-04-14,Aurangabad,Maharashtra,Paid Search,Returning,35-44,Female
+C01822,2025-02-20,Nashik,Maharashtra,Instagram,Returning,18-24,Prefer not to say
+C01823,2025-10-11,Aurangabad,Maharashtra,YouTube,Returning,55+,Female
+C01824,2024-08-11,Mumbai,Maharashtra,Direct,Loyal,45-54,Male
+C01825,2025-01-21,Nagpur,Maharashtra,Paid Search,New,25-34,Female
+C01826,2025-01-07,Hyderabad,Telangana,Organic Search,New,35-44,Female
+C01827,2025-05-26,Ahmedabad,Gujarat,Direct,Loyal,45-54,Prefer not to say
+C01828,2024-12-26,Hyderabad,Telangana,Referral,New,35-44,Female
+C01829,2025-04-14,Aurangabad,Maharashtra,YouTube,New,55+,Male
+C01830,2025-03-22,Jaipur,Rajasthan,YouTube,New,45-54,Non-binary
+C01831,2025-09-27,Ahmedabad,Gujarat,Organic Search,Loyal,18-24,Female
+C01832,2024-01-17,Nashik,Maharashtra,Referral,Loyal,18-24,Prefer not to say
+C01833,2025-09-30,Ahmedabad,Gujarat,Referral,New,45-54,Female
+C01834,2024-10-23,Nashik,Maharashtra,YouTube,New,45-54,Prefer not to say
+C01835,2024-07-19,Pune,Maharashtra,YouTube,Loyal,35-44,Prefer not to say
+C01836,2025-10-22,Chennai,Tamil Nadu,Direct,Returning,45-54,Female
+C01837,2024-08-17,Hyderabad,Telangana,Referral,New,35-44,Non-binary
+C01838,2025-11-20,Chennai,Tamil Nadu,Paid Search,New,45-54,Female
+C01839,2024-01-27,Mumbai,Maharashtra,Paid Search,Returning,55+,Non-binary
+C01840,2024-06-23,Hyderabad,Telangana,Referral,Loyal,25-34,Prefer not to say
+C01841,2025-09-23,Bengaluru,Karnataka,Direct,New,18-24,Prefer not to say
+C01842,2025-10-13,Aurangabad,Maharashtra,YouTube,Loyal,25-34,Prefer not to say
+C01843,2025-06-13,Hyderabad,Telangana,Paid Search,New,18-24,Male
+C01844,2024-05-01,Jaipur,Rajasthan,Direct,Returning,45-54,Non-binary
+C01845,2024-06-11,Jaipur,Rajasthan,Instagram,New,18-24,Female
+C01846,2024-01-12,Chennai,Tamil Nadu,Direct,Returning,25-34,Female
+C01847,2025-07-10,Nagpur,Maharashtra,Organic Search,Returning,18-24,Male
+C01848,2025-10-11,Kolkata,West Bengal,Direct,Returning,25-34,Male
+C01849,2024-08-15,Nashik,Maharashtra,Instagram,New,25-34,Prefer not to say
+C01850,2025-11-06,Delhi,Delhi,Organic Search,New,25-34,Female
+C01851,2025-08-16,Nashik,Maharashtra,Organic Search,New,55+,Female
+C01852,2024-05-25,Pune,Maharashtra,Instagram,New,25-34,Female
+C01853,2025-05-21,Pune,Maharashtra,Instagram,Loyal,25-34,Prefer not to say
+C01854,2025-05-17,Pune,Maharashtra,Organic Search,New,45-54,Female
+C01855,2025-03-05,Bengaluru,Karnataka,YouTube,Loyal,45-54,Male
+C01856,2024-11-01,Aurangabad,Maharashtra,Organic Search,Loyal,55+,Female
+C01857,2024-12-17,Pune,Maharashtra,Instagram,Returning,55+,Female
+C01858,2025-06-18,Aurangabad,Maharashtra,Direct,New,18-24,Male
+C01859,2024-01-31,Nagpur,Maharashtra,Referral,New,55+,Male
+C01860,2025-01-08,Bengaluru,Karnataka,Organic Search,Loyal,18-24,Non-binary
+C01861,2024-08-13,Aurangabad,Maharashtra,Organic Search,Returning,25-34,Non-binary
+C01862,2025-05-08,Delhi,Delhi,Paid Search,Loyal,35-44,Non-binary
+C01863,2025-05-22,Kolkata,West Bengal,YouTube,Returning,45-54,Male
+C01864,2024-06-26,Delhi,Delhi,Paid Search,Returning,35-44,Prefer not to say
+C01865,2025-08-20,Pune,Maharashtra,Referral,New,25-34,Prefer not to say
+C01866,2025-04-01,Chennai,Tamil Nadu,YouTube,Returning,35-44,Non-binary
+C01867,2024-04-20,Nagpur,Maharashtra,Referral,New,25-34,Non-binary
+C01868,2025-10-09,Hyderabad,Telangana,Organic Search,New,18-24,Non-binary
+C01869,2025-02-23,Nagpur,Maharashtra,Instagram,Returning,55+,Non-binary
+C01870,2024-01-31,Chennai,Tamil Nadu,Organic Search,New,35-44,Prefer not to say
+C01871,2025-01-01,Aurangabad,Maharashtra,Paid Search,New,35-44,Non-binary
+C01872,2024-11-17,Aurangabad,Maharashtra,Organic Search,New,18-24,Non-binary
+C01873,2025-04-21,Bengaluru,Karnataka,Referral,Returning,25-34,Female
+C01874,2024-10-17,Chennai,Tamil Nadu,Referral,New,25-34,Female
+C01875,2024-10-11,Jaipur,Rajasthan,Direct,Returning,18-24,Prefer not to say
+C01876,2025-03-21,Nashik,Maharashtra,Instagram,Returning,25-34,Male
+C01877,2025-05-20,Mumbai,Maharashtra,YouTube,New,35-44,Prefer not to say
+C01878,2024-05-07,Pune,Maharashtra,YouTube,New,35-44,Prefer not to say
+C01879,2025-08-13,Bengaluru,Karnataka,Organic Search,New,55+,Female
+C01880,2024-10-18,Kolkata,West Bengal,Paid Search,Returning,45-54,Female
+C01881,2025-06-24,Jaipur,Rajasthan,Organic Search,New,18-24,Female
+C01882,2024-04-07,Kolkata,West Bengal,YouTube,Returning,35-44,Non-binary
+C01883,2025-02-13,Hyderabad,Telangana,Organic Search,Returning,35-44,Prefer not to say
+C01884,2024-02-18,Nagpur,Maharashtra,YouTube,New,45-54,Prefer not to say
+C01885,2024-05-04,Nashik,Maharashtra,Instagram,Loyal,18-24,Female
+C01886,2024-02-18,Bengaluru,Karnataka,Organic Search,New,35-44,Prefer not to say
+C01887,2024-06-23,Bengaluru,Karnataka,Organic Search,New,35-44,Female
+C01888,2024-02-23,Ahmedabad,Gujarat,Instagram,Loyal,18-24,Female
+C01889,2024-11-07,Mumbai,Maharashtra,Organic Search,New,55+,Prefer not to say
+C01890,2024-06-23,Delhi,Delhi,Paid Search,Returning,18-24,Male
+C01891,2024-05-31,Hyderabad,Telangana,Referral,Loyal,45-54,Prefer not to say
+C01892,2024-05-05,Nashik,Maharashtra,Referral,Returning,55+,Prefer not to say
+C01893,2025-05-16,Nashik,Maharashtra,Instagram,New,45-54,Male
+C01894,2024-09-27,Pune,Maharashtra,Instagram,Returning,35-44,Male
+C01895,2025-10-24,Nashik,Maharashtra,Direct,Loyal,18-24,Female
+C01896,2024-03-02,Kolkata,West Bengal,Paid Search,New,25-34,Prefer not to say
+C01897,2024-07-11,Chennai,Tamil Nadu,YouTube,New,25-34,Non-binary
+C01898,2025-04-09,Delhi,Delhi,Direct,New,55+,Female
+C01899,2024-08-12,Aurangabad,Maharashtra,Instagram,New,45-54,Male
+C01900,2024-07-11,Chennai,Tamil Nadu,Organic Search,New,25-34,Non-binary
+C01901,2025-10-25,Nagpur,Maharashtra,Organic Search,New,18-24,Female
+C01902,2024-01-17,Bengaluru,Karnataka,YouTube,New,18-24,Prefer not to say
+C01903,2025-06-27,Nashik,Maharashtra,YouTube,New,18-24,Female
+C01904,2025-03-17,Hyderabad,Telangana,Paid Search,New,55+,Prefer not to say
+C01905,2024-12-07,Jaipur,Rajasthan,Organic Search,New,35-44,Female
+C01906,2025-10-26,Mumbai,Maharashtra,YouTube,Returning,45-54,Male
+C01907,2024-07-12,Delhi,Delhi,YouTube,New,35-44,Prefer not to say
+C01908,2025-03-19,Jaipur,Rajasthan,Organic Search,Returning,25-34,Female
+C01909,2024-04-27,Bengaluru,Karnataka,Organic Search,Loyal,55+,Non-binary
+C01910,2024-03-08,Bengaluru,Karnataka,Referral,New,25-34,Prefer not to say
+C01911,2025-02-06,Chennai,Tamil Nadu,Organic Search,New,35-44,Prefer not to say
+C01912,2024-06-24,Bengaluru,Karnataka,Paid Search,New,35-44,Non-binary
+C01913,2024-01-04,Ahmedabad,Gujarat,Organic Search,New,55+,Prefer not to say
+C01914,2024-11-08,Ahmedabad,Gujarat,Direct,New,35-44,Female
+C01915,2024-07-10,Aurangabad,Maharashtra,Instagram,Loyal,25-34,Female
+C01916,2025-04-30,Nashik,Maharashtra,YouTube,New,25-34,Non-binary
+C01917,2024-06-23,Pune,Maharashtra,Direct,Returning,18-24,Non-binary
+C01918,2025-08-20,Kolkata,West Bengal,Organic Search,Returning,25-34,Prefer not to say
+C01919,2024-02-16,Pune,Maharashtra,Organic Search,Returning,35-44,Male
+C01920,2025-05-30,Jaipur,Rajasthan,Paid Search,Returning,18-24,Female
+C01921,2024-12-09,Delhi,Delhi,YouTube,Returning,35-44,Non-binary
+C01922,2025-05-13,Nashik,Maharashtra,Instagram,New,18-24,Non-binary
+C01923,2024-12-07,Delhi,Delhi,Referral,Returning,55+,Prefer not to say
+C01924,2024-10-03,Pune,Maharashtra,Direct,Returning,18-24,Male
+C01925,2024-08-13,Chennai,Tamil Nadu,Direct,Loyal,35-44,Prefer not to say
+C01926,2024-09-07,Mumbai,Maharashtra,Referral,Returning,45-54,Non-binary
+C01927,2024-04-01,Bengaluru,Karnataka,Paid Search,Loyal,45-54,Female
+C01928,2025-10-03,Delhi,Delhi,Direct,Returning,45-54,Male
+C01929,2025-11-26,Delhi,Delhi,Instagram,Loyal,45-54,Prefer not to say
+C01930,2024-11-12,Delhi,Delhi,Paid Search,New,55+,Non-binary
+C01931,2024-05-05,Nagpur,Maharashtra,YouTube,Returning,55+,Non-binary
+C01932,2024-04-22,Delhi,Delhi,Organic Search,Returning,25-34,Prefer not to say
+C01933,2024-06-02,Nashik,Maharashtra,Referral,Loyal,55+,Male
+C01934,2025-05-13,Delhi,Delhi,Instagram,New,35-44,Female
+C01935,2024-02-11,Kolkata,West Bengal,Paid Search,New,55+,Female
+C01936,2025-05-15,Mumbai,Maharashtra,Instagram,New,35-44,Female
+C01937,2024-09-14,Mumbai,Maharashtra,Paid Search,New,35-44,Male
+C01938,2024-10-04,Pune,Maharashtra,Paid Search,Loyal,25-34,Prefer not to say
+C01939,2024-03-23,Nagpur,Maharashtra,Instagram,New,45-54,Non-binary
+C01940,2025-11-25,Bengaluru,Karnataka,Direct,New,45-54,Female
+C01941,2024-11-05,Delhi,Delhi,Referral,New,55+,Prefer not to say
+C01942,2024-11-26,Nashik,Maharashtra,Referral,New,25-34,Non-binary
+C01943,2025-03-02,Aurangabad,Maharashtra,Referral,New,35-44,Female
+C01944,2025-08-03,Delhi,Delhi,Direct,New,25-34,Prefer not to say
+C01945,2024-04-08,Chennai,Tamil Nadu,Paid Search,Returning,35-44,Non-binary
+C01946,2024-12-28,Kolkata,West Bengal,YouTube,New,45-54,Prefer not to say
+C01947,2025-07-26,Mumbai,Maharashtra,Organic Search,Loyal,45-54,Female
+C01948,2025-09-21,Aurangabad,Maharashtra,Instagram,Returning,55+,Non-binary
+C01949,2025-09-27,Aurangabad,Maharashtra,Referral,Loyal,35-44,Female
+C01950,2024-05-08,Chennai,Tamil Nadu,YouTube,Returning,45-54,Prefer not to say
+C01951,2024-03-27,Mumbai,Maharashtra,Organic Search,New,18-24,Non-binary
+C01952,2024-04-09,Nagpur,Maharashtra,Instagram,Returning,35-44,Female
+C01953,2025-08-21,Pune,Maharashtra,Direct,Returning,18-24,Male
+C01954,2024-05-27,Jaipur,Rajasthan,Referral,Returning,45-54,Male
+C01955,2025-11-22,Bengaluru,Karnataka,Direct,Loyal,35-44,Non-binary
+C01956,2024-01-07,Ahmedabad,Gujarat,YouTube,Returning,25-34,Female
+C01957,2024-01-01,Pune,Maharashtra,Paid Search,Returning,18-24,Female
+C01958,2024-07-28,Bengaluru,Karnataka,Organic Search,New,55+,Prefer not to say
+C01959,2024-02-26,Chennai,Tamil Nadu,Organic Search,New,45-54,Male
+C01960,2025-07-13,Bengaluru,Karnataka,Instagram,Returning,45-54,Female
+C01961,2024-05-29,Chennai,Tamil Nadu,Direct,New,25-34,Male
+C01962,2025-06-07,Aurangabad,Maharashtra,Direct,Returning,25-34,Prefer not to say
+C01963,2024-10-23,Kolkata,West Bengal,Instagram,Returning,55+,Prefer not to say
+C01964,2025-11-14,Hyderabad,Telangana,Instagram,New,18-24,Prefer not to say
+C01965,2025-03-11,Chennai,Tamil Nadu,Paid Search,New,45-54,Female
+C01966,2025-02-02,Nagpur,Maharashtra,Organic Search,Returning,18-24,Prefer not to say
+C01967,2024-12-29,Mumbai,Maharashtra,Paid Search,New,45-54,Non-binary
+C01968,2024-06-11,Mumbai,Maharashtra,Instagram,Returning,55+,Male
+C01969,2025-06-21,Hyderabad,Telangana,YouTube,Returning,25-34,Male
+C01970,2025-11-02,Hyderabad,Telangana,Direct,Returning,45-54,Male
+C01971,2025-11-05,Delhi,Delhi,Instagram,Loyal,18-24,Prefer not to say
+C01972,2025-04-28,Chennai,Tamil Nadu,Referral,Returning,55+,Non-binary
+C01973,2024-11-27,Aurangabad,Maharashtra,Referral,Loyal,35-44,Prefer not to say
+C01974,2024-02-16,Pune,Maharashtra,Organic Search,Loyal,25-34,Male
+C01975,2025-11-12,Pune,Maharashtra,Organic Search,Returning,45-54,Non-binary
+C01976,2024-08-30,Bengaluru,Karnataka,Organic Search,Loyal,25-34,Prefer not to say
+C01977,2024-03-06,Chennai,Tamil Nadu,Organic Search,Returning,18-24,Female
+C01978,2024-03-15,Ahmedabad,Gujarat,YouTube,Returning,55+,Female
+C01979,2024-11-24,Aurangabad,Maharashtra,Organic Search,Returning,45-54,Male
+C01980,2025-08-10,Nashik,Maharashtra,Referral,New,35-44,Prefer not to say
+C01981,2025-11-26,Kolkata,West Bengal,Instagram,New,25-34,Prefer not to say
+C01982,2024-07-15,Jaipur,Rajasthan,Organic Search,Returning,18-24,Male
+C01983,2024-05-23,Mumbai,Maharashtra,Organic Search,New,45-54,Female
+C01984,2024-07-08,Hyderabad,Telangana,Direct,Returning,55+,Prefer not to say
+C01985,2024-07-31,Bengaluru,Karnataka,Referral,Returning,55+,Non-binary
+C01986,2025-09-25,Hyderabad,Telangana,Referral,Loyal,18-24,Prefer not to say
+C01987,2025-10-02,Chennai,Tamil Nadu,YouTube,Loyal,55+,Female
+C01988,2025-06-13,Aurangabad,Maharashtra,Instagram,New,45-54,Male
+C01989,2025-09-07,Mumbai,Maharashtra,Referral,New,25-34,Non-binary
+C01990,2025-02-03,Delhi,Delhi,Direct,New,25-34,Non-binary
+C01991,2025-07-01,Pune,Maharashtra,Referral,New,55+,Non-binary
+C01992,2025-09-25,Chennai,Tamil Nadu,Organic Search,Returning,18-24,Prefer not to say
+C01993,2025-10-30,Delhi,Delhi,Organic Search,New,45-54,Non-binary
+C01994,2024-12-08,Bengaluru,Karnataka,Organic Search,New,55+,Non-binary
+C01995,2024-03-04,Nashik,Maharashtra,Paid Search,Returning,55+,Female
+C01996,2024-03-13,Hyderabad,Telangana,YouTube,Returning,55+,Female
+C01997,2025-05-05,Jaipur,Rajasthan,Paid Search,New,18-24,Female
+C01998,2025-05-23,Mumbai,Maharashtra,Referral,New,35-44,Prefer not to say
+C01999,2024-11-06,Kolkata,West Bengal,Paid Search,New,18-24,Female
+C02000,2025-07-01,Bengaluru,Karnataka,Referral,Loyal,18-24,Prefer not to say
+C02001,2025-01-31,Mumbai,Maharashtra,YouTube,Returning,45-54,Prefer not to say
+C02002,2024-05-21,Jaipur,Rajasthan,Organic Search,New,55+,Non-binary
+C02003,2024-07-17,Hyderabad,Telangana,Instagram,New,18-24,Male
+C02004,2024-04-04,Bengaluru,Karnataka,Referral,New,45-54,Female
+C02005,2024-09-12,Mumbai,Maharashtra,Organic Search,New,25-34,Prefer not to say
+C02006,2024-10-16,Aurangabad,Maharashtra,Organic Search,New,55+,Male
+C02007,2024-05-12,Delhi,Delhi,Referral,New,18-24,Female
+C02008,2024-09-13,Pune,Maharashtra,Referral,New,35-44,Male
+C02009,2024-11-05,Kolkata,West Bengal,Instagram,Returning,35-44,Male
+C02010,2024-09-30,Jaipur,Rajasthan,Instagram,Returning,55+,Female
+C02011,2024-12-20,Mumbai,Maharashtra,YouTube,Returning,55+,Prefer not to say
+C02012,2024-03-21,Delhi,Delhi,Paid Search,Loyal,55+,Male
+C02013,2025-07-20,Delhi,Delhi,Paid Search,New,25-34,Female
+C02014,2025-03-26,Bengaluru,Karnataka,Direct,Returning,18-24,Female
+C02015,2024-02-04,Kolkata,West Bengal,Instagram,New,45-54,Non-binary
+C02016,2024-03-02,Pune,Maharashtra,Instagram,Loyal,45-54,Prefer not to say
+C02017,2025-01-26,Mumbai,Maharashtra,YouTube,New,25-34,Male
+C02018,2024-07-07,Chennai,Tamil Nadu,Direct,New,18-24,Non-binary
+C02019,2025-07-08,Mumbai,Maharashtra,Instagram,Loyal,55+,Non-binary
+C02020,2025-08-28,Delhi,Delhi,Paid Search,Returning,35-44,Prefer not to say
+C02021,2024-02-28,Chennai,Tamil Nadu,Organic Search,Returning,35-44,Prefer not to say
+C02022,2025-08-09,Chennai,Tamil Nadu,Direct,Returning,55+,Non-binary
+C02023,2025-01-25,Aurangabad,Maharashtra,YouTube,Returning,25-34,Male
+C02024,2024-10-14,Mumbai,Maharashtra,Direct,Loyal,18-24,Male
+C02025,2024-10-29,Jaipur,Rajasthan,Instagram,Returning,18-24,Non-binary
+C02026,2024-10-02,Hyderabad,Telangana,Direct,New,55+,Female
+C02027,2024-11-10,Pune,Maharashtra,Referral,Returning,35-44,Male
+C02028,2025-04-18,Kolkata,West Bengal,Organic Search,New,45-54,Female
+C02029,2025-05-06,Hyderabad,Telangana,Direct,Returning,25-34,Prefer not to say
+C02030,2025-08-16,Mumbai,Maharashtra,instagram,New,55+,Non-binary
+C02031,2025-03-27,Pune,Maharashtra,Paid Search,New,35-44,Non-binary
+C02032,2024-05-10,Kolkata,West Bengal,Paid Search,Returning,25-34,Female
+C02033,2024-04-27,Bengaluru,Karnataka,Direct,New,55+,Prefer not to say
+C02034,2024-11-20,Nagpur,Maharashtra,Organic Search,Returning,25-34,Female
+C02035,2024-09-22,Ahmedabad,Gujarat,Instagram,New,35-44,Female
+C02036,2024-08-28,Nagpur,Maharashtra,Instagram,New,55+,Prefer not to say
+C02037,2025-06-07,Pune,Maharashtra,Organic Search,New,35-44,Non-binary
+C02038,2025-03-01,Nashik,Maharashtra,Organic Search,Returning,35-44,Male
+C02039,2024-11-30,Mumbai,Maharashtra,Referral,Returning,35-44,Prefer not to say
+C02040,2025-01-18,Nashik,Maharashtra,YouTube,Loyal,35-44,Female
+C02041,2025-01-12,Aurangabad,Maharashtra,Organic Search,New,25-34,Female
+C02042,2025-09-15,Pune,Maharashtra,Paid Search,Returning,55+,Non-binary
+C02043,2025-01-22,Bengaluru,Karnataka,Referral,New,25-34,Prefer not to say
+C02044,2024-03-21,Nashik,Maharashtra,Organic Search,Loyal,25-34,Prefer not to say
+C02045,2024-05-04,Jaipur,Rajasthan,Referral,Returning,55+,Prefer not to say
+C02046,2025-06-21,Nashik,Maharashtra,Referral,New,35-44,Male
+C02047,2024-10-27,Nagpur,Maharashtra,Paid Search,New,35-44,Male
+C02048,2024-11-18,Kolkata,West Bengal,Direct,Loyal,25-34,Prefer not to say
+C02049,2025-02-23,Ahmedabad,Gujarat,Instagram,New,55+,Female
+C02050,2025-10-31,Hyderabad,Telangana,YouTube,Returning,45-54,Prefer not to say
+C02051,2025-08-06,Bengaluru,Karnataka,Paid Search,Loyal,25-34,Prefer not to say
+C02052,2025-08-21,Nashik,Maharashtra,Direct,New,35-44,Non-binary
+C02053,2024-11-17,Hyderabad,Telangana,Organic Search,New,45-54,Male
+C02054,2025-05-21,Nagpur,Maharashtra,Direct,Loyal,25-34,Male
+C02055,2024-01-16,Kolkata,West Bengal,Paid Search,New,35-44,Prefer not to say
+C02056,2024-04-13,Ahmedabad,Gujarat,Paid Search,Loyal,45-54,Female
+C02057,2024-06-19,Ahmedabad,Gujarat,Organic Search,New,55+,Prefer not to say
+C02058,2024-12-28,Chennai,Tamil Nadu,Paid Search,New,55+,Male
+C02059,2024-10-27,Ahmedabad,Gujarat,Organic Search,New,35-44,Female
+C02060,2024-02-16,Ahmedabad,Gujarat,Organic Search,Returning,35-44,Prefer not to say
+C02061,2025-10-07,Chennai,Tamil Nadu,YouTube,Returning,45-54,Non-binary
+C02062,2024-05-17,Kolkata,West Bengal,Direct,New,55+,Female
+C02063,2024-01-08,Aurangabad,Maharashtra,Referral,Returning,45-54,Prefer not to say
+C02064,2025-03-25,Hyderabad,Telangana,Paid Search,Returning,55+,Non-binary
+C02065,2024-08-25,Pune,Maharashtra,Instagram,Returning,18-24,Prefer not to say
+C02066,2024-11-26,Delhi,Delhi,YouTube,New,25-34,Male
+C02067,2024-08-03,Mumbai,Maharashtra,YouTube,Returning,55+,Non-binary
+C02068,2024-12-21,Pune,Maharashtra,Instagram,New,35-44,Non-binary
+C02069,2025-03-25,Kolkata,West Bengal,Paid Search,Loyal,35-44,Non-binary
+C02070,2024-04-18,Nagpur,Maharashtra,Paid Search,Returning,25-34,Female
+C02071,2025-07-19,Bengaluru,Karnataka,Referral,Returning,18-24,Female
+C02072,2025-07-04,Jaipur,Rajasthan,Paid Search,New,18-24,Non-binary
+C02073,2024-10-15,Bengaluru,Karnataka,Referral,New,45-54,Male
+C02074,2024-10-29,Kolkata,West Bengal,Organic Search,Returning,18-24,Prefer not to say
+C02075,2025-05-20,Chennai,Tamil Nadu,Instagram,New,25-34,Non-binary
+C02076,2025-11-15,Ahmedabad,Gujarat,Organic Search,Loyal,18-24,Male
+C02077,2024-03-17,Ahmedabad,Gujarat,Instagram,New,35-44,Non-binary
+C02078,2025-10-07,Kolkata,West Bengal,Direct,Returning,18-24,Non-binary
+C02079,2025-03-19,Mumbai,Maharashtra,Organic Search,Loyal,55+,Non-binary
+C02080,2025-07-25,Bengaluru,Karnataka,Direct,Returning,18-24,Female
+C02081,2024-05-20,Bengaluru,Karnataka,Referral,New,25-34,Male
+C02082,2025-04-26,Delhi,Delhi,Paid Search,Returning,25-34,Prefer not to say
+C02083,2024-05-14,Delhi,Delhi,Paid Search,Returning,18-24,Male
+C02084,2025-03-20,Mumbai,Maharashtra,Organic Search,Returning,55+,Male
+C02085,2024-07-01,Ahmedabad,Gujarat,Organic Search,New,35-44,Prefer not to say
+C02086,2025-08-20,Nashik,Maharashtra,Paid Search,Returning,45-54,Male
+C02087,2024-08-25,Delhi,Delhi,Instagram,Returning,45-54,Prefer not to say
+C02088,2024-12-31,Nagpur,Maharashtra,Referral,Returning,18-24,Male
+C02089,2024-10-21,Pune,Maharashtra,YouTube,Loyal,35-44,Male
+C02090,2025-03-11,Nashik,Maharashtra,Organic Search,New,35-44,Female
+C02091,2025-02-11,Hyderabad,Telangana,Direct,New,45-54,Prefer not to say
+C02092,2025-02-25,Nagpur,Maharashtra,Direct,New,35-44,Non-binary
+C02093,2024-08-08,Jaipur,Rajasthan,YouTube,New,35-44,Non-binary
+C02094,2024-11-21,Nashik,Maharashtra,YouTube,New,45-54,Prefer not to say
+C02095,2024-09-23,Chennai,Tamil Nadu,Organic Search,New,25-34,Non-binary
+C02096,2024-02-16,Nashik,Maharashtra,Instagram,New,25-34,Male
+C02097,2024-07-30,Jaipur,Rajasthan,Direct,New,55+,Non-binary
+C02098,2025-09-11,Aurangabad,Maharashtra,Referral,New,18-24,Prefer not to say
+C02099,2024-12-07,Pune,Maharashtra,Instagram,Returning,55+,Female
+C02100,2024-02-20,Nashik,Maharashtra,Referral,New,55+,Male
+C02101,2025-07-02,Aurangabad,Maharashtra,YouTube,Loyal,25-34,Non-binary
+C02102,2025-01-17,Aurangabad,Maharashtra,Instagram,New,55+,Male
+C02103,2024-02-06,Mumbai,Maharashtra,Organic Search,Returning,55+,Female
+C02104,2025-02-11,Jaipur,Rajasthan,YouTube,New,35-44,Non-binary
+C02105,2024-08-23,Mumbai,Maharashtra,Direct,Returning,25-34,Female
+C02106,2024-05-06,Delhi,Delhi,YouTube,Returning,25-34,Non-binary
+C02107,2024-03-19,Pune,Maharashtra,Organic Search,Returning,45-54,Female
+C02108,2025-07-08,Mumbai,Maharashtra,Referral,Loyal,18-24,Prefer not to say
+C02109,2025-09-12,Bengaluru,Karnataka,Instagram,Returning,45-54,Female
+C02110,2024-10-07,Delhi,Delhi,YouTube,New,35-44,Prefer not to say
+C02111,2024-10-25,Chennai,Tamil Nadu,YouTube,New,45-54,Non-binary
+C02112,2024-10-18,Kolkata,West Bengal,Direct,Returning,25-34,Prefer not to say
+C02113,2025-05-23,Mumbai,Maharashtra,Direct,New,35-44,Female
+C02114,2024-08-17,Kolkata,West Bengal,Referral,Loyal,45-54,Male
+C02115,2025-01-13,Kolkata,West Bengal,YouTube,Returning,35-44,Non-binary
+C02116,2025-10-07,Aurangabad,Maharashtra,Organic Search,New,25-34,Male
+C02117,2025-08-30,Kolkata,West Bengal,Paid Search,New,45-54,Prefer not to say
+C02118,2025-08-03,Jaipur,Rajasthan,Paid Search,New,45-54,Non-binary
+C02119,2024-11-14,Chennai,Tamil Nadu,Direct,New,25-34,Female
+C02120,2025-08-01,Hyderabad,Telangana,Referral,New,18-24,Non-binary
+C02121,2024-08-02,Ahmedabad,Gujarat,Referral,Returning,55+,Prefer not to say
+C02122,2025-10-29,Hyderabad,Telangana,Paid Search,New,45-54,Female
+C02123,2025-03-11,Pune,Maharashtra,Direct,New,25-34,Female
+C02124,2025-06-16,Aurangabad,Maharashtra,Direct,New,25-34,Prefer not to say
+C02125,2024-02-09,Pune,Maharashtra,YouTube,Returning,55+,Prefer not to say
+C02126,2025-07-14,Aurangabad,Maharashtra,YouTube,New,35-44,Female
+C02127,2024-10-28,Chennai,Tamil Nadu,Direct,Loyal,35-44,Non-binary
+C02128,2025-01-15,Nagpur,Maharashtra,Referral,Returning,25-34,Non-binary
+C02129,2024-07-28,Jaipur,Rajasthan,Referral,Loyal,35-44,Non-binary
+C02130,2025-04-18,Kolkata,West Bengal,Paid Search,Loyal,25-34,Male
+C02131,2025-04-30,Jaipur,Rajasthan,Organic Search,New,25-34,Male
+C02132,2024-03-09,Kolkata,West Bengal,Organic Search,New,25-34,Male
+C02133,2024-04-06,Ahmedabad,Gujarat,Referral,New,18-24,Female
+C02134,2025-04-24,Nagpur,Maharashtra,Referral,New,35-44,Male
+C02135,2025-10-05,Hyderabad,Telangana,Organic Search,Loyal,35-44,Non-binary
+C02136,2025-08-21,Chennai,Tamil Nadu,Direct,New,55+,Prefer not to say
+C02137,2025-07-28,Delhi,Delhi,Referral,Returning,25-34,Female
+C02138,2024-06-05,Nagpur,Maharashtra,Organic Search,Returning,35-44,Male
+C02139,2025-07-31,Delhi,Delhi,Organic Search,New,55+,Prefer not to say
+C02140,2025-08-12,Hyderabad,Telangana,Referral,Returning,55+,Prefer not to say
+C02141,2024-06-21,Bengaluru,Karnataka,Paid search,Returning,25-34,Female
+C02142,2024-05-30,Nagpur,Maharashtra,Paid Search,New,18-24,Non-binary
+C02143,2024-02-23,Pune,Maharashtra,Paid Search,Returning,45-54,Prefer not to say
+C02144,2025-04-28,Nashik,Maharashtra,Instagram,New,18-24,Male
+C02145,2025-02-06,Jaipur,Rajasthan,YouTube,Returning,45-54,Non-binary
+C02146,2025-06-18,Delhi,Delhi,Instagram,Returning,55+,Male
+C02147,2025-10-10,Aurangabad,Maharashtra,Instagram,Returning,45-54,Prefer not to say
+C02148,2024-09-13,Kolkata,West Bengal,Direct,New,45-54,Non-binary
+C02149,2024-01-26,Aurangabad,Maharashtra,Instagram,Loyal,35-44,Prefer not to say
+C02150,2025-09-23,Bengaluru,Karnataka,Referral,Loyal,25-34,Prefer not to say
+C02151,2024-07-02,Hyderabad,Telangana,Direct,Loyal,25-34,Prefer not to say
+C02152,2025-06-22,Hyderabad,Telangana,Paid Search,New,35-44,Non-binary
+C02153,2025-01-12,Pune,Maharashtra,Instagram,Returning,18-24,Non-binary
+C02154,2025-10-24,Mumbai,Maharashtra,Instagram,Returning,45-54,Female
+C02155,2024-09-16,Ahmedabad,Gujarat,Instagram,Returning,55+,Female
+C02156,2025-04-27,Ahmedabad,Gujarat,Referral,Returning,45-54,Male
+C02157,2025-10-25,Kolkata,West Bengal,Referral,Returning,18-24,Non-binary
+C02158,2025-09-19,Mumbai,Maharashtra,Direct,New,25-34,Male
+C02159,2025-03-05,Pune,Maharashtra,Organic Search,New,18-24,Non-binary
+C02160,2025-07-11,Pune,Maharashtra,Instagram,Loyal,25-34,Female
+C02161,2025-11-19,Hyderabad,Telangana,Instagram,Loyal,25-34,Non-binary
+C02162,2024-01-15,Jaipur,Rajasthan,Direct,New,18-24,Female
+C02163,2025-05-28,Bengaluru,Karnataka,Paid Search,Returning,18-24,Male
+C02164,2024-02-15,Kolkata,West Bengal,Instagram,Returning,55+,Prefer not to say
+C02165,2025-10-12,Aurangabad,Maharashtra,Direct,Returning,18-24,Non-binary
+C02166,2025-07-28,Delhi,Delhi,Instagram,New,45-54,Female
+C02167,2025-04-19,Nagpur,Maharashtra,Organic Search,New,18-24,Male
+C02168,2024-03-29,Ahmedabad,Gujarat,Paid Search,New,18-24,Male
+C02169,2024-08-10,Mumbai,Maharashtra,Direct,New,18-24,Male
+C02170,2025-11-28,Delhi,Delhi,Direct,Loyal,25-34,Male
+C02171,2024-02-24,Delhi,Delhi,YouTube,Returning,25-34,Non-binary
+C02172,2025-08-01,Aurangabad,Maharashtra,Instagram,New,25-34,Non-binary
+C02173,2024-06-30,Bengaluru,Karnataka,Instagram,New,45-54,Non-binary
+C02174,2025-05-16,Pune,Maharashtra,Instagram,Returning,35-44,Prefer not to say
+C02175,2024-06-23,Nashik,Maharashtra,Organic Search,Loyal,55+,Prefer not to say
+C02176,2025-07-04,Aurangabad,Maharashtra,Referral,New,45-54,Non-binary
+C02177,2025-11-29,Nashik,Maharashtra,Instagram,New,55+,Non-binary
+C02178,2025-06-09,Pune,Maharashtra,Paid Search,New,45-54,Non-binary
+C02179,2024-04-28,Mumbai,Maharashtra,Referral,Returning,25-34,Prefer not to say
+C02180,2025-04-23,Aurangabad,Maharashtra,Referral,New,55+,Prefer not to say
+C02181,2025-08-25,Nashik,Maharashtra,Organic Search,New,18-24,Non-binary
+C02182,2024-06-11,Mumbai,Maharashtra,YouTube,New,35-44,Female
+C02183,2025-01-01,Aurangabad,Maharashtra,Instagram,New,55+,Male
+C02184,2025-03-25,Mumbai,Maharashtra,Referral,New,55+,Prefer not to say
+C02185,2025-02-12,Ahmedabad,Gujarat,YouTube,Returning,35-44,Non-binary
+C02186,2024-12-11,Nagpur,Maharashtra,YouTube,Returning,35-44,Female
+C02187,2025-06-03,Bengaluru,Karnataka,Organic Search,New,35-44,Prefer not to say
+C02188,2024-01-30,Nagpur,Maharashtra,Paid Search,Returning,35-44,Male
+C02189,2024-05-22,Nagpur,Maharashtra,Paid Search,Returning,18-24,Female
+C02190,2024-05-24,Delhi,Delhi,Instagram,New,25-34,Prefer not to say
+C02191,2025-11-05,Mumbai,Maharashtra,Paid Search,New,25-34,Non-binary
+C02192,2024-03-23,Delhi,Delhi,Paid Search,New,25-34,Prefer not to say
+C02193,2024-09-07,Pune,Maharashtra,Paid Search,Returning,35-44,Female
+C02194,2024-06-12,Kolkata,West Bengal,Instagram,New,55+,Prefer not to say
+C02195,2024-08-05,Ahmedabad,Gujarat,YouTube,Returning,45-54,Male
+C02196,2025-01-31,Pune,Maharashtra,Paid Search,New,25-34,Prefer not to say
+C02197,2024-10-16,Hyderabad,Telangana,Direct,Returning,45-54,Prefer not to say
+C02198,2024-03-14,Jaipur,Rajasthan,Instagram,Returning,55+,Female
+C02199,2025-09-15,Bengaluru,Karnataka,Paid Search,Returning,35-44,Non-binary
+C02200,2025-05-28,Hyderabad,Telangana,Organic Search,Returning,45-54,Female
+C02201,2024-08-23,Nashik,Maharashtra,Paid Search,Returning,18-24,Male
+C02202,2025-03-21,Delhi,Delhi,Organic Search,New,25-34,Prefer not to say
+C02203,2024-10-18,Aurangabad,Maharashtra,Instagram,New,45-54,Female
+C02204,2025-03-07,Delhi,Delhi,Paid Search,New,55+,Female
+C02205,2024-03-25,Kolkata,West Bengal,Instagram,Returning,18-24,Prefer not to say
+C02206,2024-06-13,Mumbai,Maharashtra,Instagram,New,55+,Prefer not to say
+C02207,2025-04-10,Nashik,Maharashtra,Organic Search,Returning,45-54,Prefer not to say
+C02208,2024-11-06,Mumbai,Maharashtra,YouTube,New,18-24,Prefer not to say
+C02209,2025-01-16,Jaipur,Rajasthan,YouTube,Returning,55+,Non-binary
+C02210,2024-07-02,Pune,Maharashtra,YouTube,Returning,45-54,Female
+C02211,2024-01-08,Aurangabad,Maharashtra,Instagram,Loyal,55+,Non-binary
+C02212,2025-06-11,Bengaluru,Karnataka,Referral,Returning,45-54,Prefer not to say
+C02213,2025-04-20,Mumbai,Maharashtra,Instagram,New,45-54,Prefer not to say
+C02214,2024-02-21,Hyderabad,Telangana,Referral,Returning,35-44,Prefer not to say
+C02215,2025-11-22,Hyderabad,Telangana,Instagram,Returning,18-24,Non-binary
+C02216,2024-10-27,Aurangabad,Maharashtra,Instagram,New,45-54,Non-binary
+C02217,2025-10-13,Delhi,Delhi,Organic Search,Returning,35-44,Female
+C02218,2025-02-09,Jaipur,Rajasthan,Paid Search,New,55+,Female
+C02219,2024-05-28,Aurangabad,Maharashtra,Direct,Returning,35-44,Non-binary
+C02220,2025-09-24,Kolkata,West Bengal,Paid Search,Loyal,55+,Prefer not to say
+C02221,2024-03-19,Mumbai,Maharashtra,Instagram,New,25-34,Female
+C02222,2025-06-08,Chennai,Tamil Nadu,Direct,New,35-44,Prefer not to say
+C02223,2024-01-23,Chennai,Tamil Nadu,Paid Search,Loyal,35-44,Female
+C02224,2024-04-29,Chennai,Tamil Nadu,Paid Search,Returning,35-44,Male
+C02225,2024-02-20,Ahmedabad,Gujarat,Instagram,Returning,25-34,Prefer not to say
+C02226,2024-07-09,Delhi,Delhi,Instagram,Returning,18-24,Prefer not to say
+C02227,2025-11-25,Aurangabad,Maharashtra,Instagram,New,45-54,Male
+C02228,2025-02-28,Mumbai,Maharashtra,Direct,New,35-44,Prefer not to say
+C02229,2025-10-12,Nagpur,Maharashtra,Instagram,New,25-34,Female
+C02230,2024-11-28,Ahmedabad,Gujarat,Paid Search,New,35-44,Prefer not to say
+C02231,2025-03-06,Nagpur,Maharashtra,Direct,Returning,55+,Prefer not to say
+C02232,2025-07-25,Kolkata,West Bengal,Organic Search,New,35-44,Non-binary
+C02233,2024-06-04,Kolkata,West Bengal,YouTube,Loyal,45-54,Male
+C02234,2024-06-23,Jaipur,Rajasthan,Direct,New,45-54,Female
+C02235,2025-08-08,Nashik,Maharashtra,Organic Search,Returning,55+,Non-binary
+C02236,2024-07-31,Pune,Maharashtra,Direct,Loyal,35-44,Non-binary
+C02237,2024-11-18,Delhi,Delhi,YouTube,Returning,18-24,Male
+C02238,2025-08-21,Nagpur,Maharashtra,Paid Search,Returning,55+,Prefer not to say
+C02239,2024-01-24,Chennai,Tamil Nadu,Instagram,Returning,45-54,Male
+C02240,2025-07-04,Chennai,Tamil Nadu,instagram,New,18-24,Female
+C02241,2024-08-11,Chennai,Tamil Nadu,Paid Search,Loyal,55+,Non-binary
+C02242,2024-06-11,Aurangabad,Maharashtra,Direct,Loyal,55+,Prefer not to say
+C02243,2024-08-10,Hyderabad,Telangana,Paid search,Loyal,35-44,Non-binary
+C02244,2025-10-07,Hyderabad,Telangana,Organic Search,Returning,35-44,Prefer not to say
+C02245,2025-02-17,Bengaluru,Karnataka,YouTube,Returning,35-44,Prefer not to say
+C02246,2024-06-30,Aurangabad,Maharashtra,YouTube,New,55+,Non-binary
+C02247,2025-11-02,Kolkata,West Bengal,Paid Search,Returning,18-24,Prefer not to say
+C02248,2025-10-30,Nagpur,Maharashtra,YouTube,Loyal,45-54,Male
+C02249,2024-01-30,Nashik,Maharashtra,Referral,New,55+,Female
+C02250,2025-08-07,Nagpur,Maharashtra,Direct,New,18-24,Non-binary
+C02251,2024-09-12,Nagpur,Maharashtra,Paid Search,Returning,45-54,Female
+C02252,2024-01-24,Hyderabad,Telangana,Direct,Returning,45-54,Male
+C02253,2025-04-13,Aurangabad,Maharashtra,Instagram,Returning,25-34,Male
+C02254,2024-07-23,Kolkata,West Bengal,Instagram,New,,Female
+C02255,2025-08-14,Bengaluru,Karnataka,YouTube,New,55+,Prefer not to say
+C02256,2024-06-30,Bengaluru,Karnataka,YouTube,Returning,18-24,Non-binary
+C02257,2024-09-07,Aurangabad,Maharashtra,YouTube,Returning,18-24,Female
+C02258,2024-02-03,Ahmedabad,Gujarat,Direct,Returning,55+,Prefer not to say
+C02259,2024-03-13,Chennai,Tamil Nadu,YouTube,Loyal,55+,Female
+C02260,2025-09-13,Ahmedabad,Gujarat,Direct,Loyal,18-24,Prefer not to say
+C02261,2024-03-02,Kolkata,West Bengal,Instagram,Returning,18-24,Non-binary
+C02262,2025-06-07,Chennai,Tamil Nadu,Direct,Returning,45-54,Female
+C02263,2024-05-29,Pune,Maharashtra,Instagram,Returning,55+,Female
+C02264,2024-06-22,Ahmedabad,Gujarat,Instagram,New,35-44,Male
+C02265,2025-05-09,Bengaluru,Karnataka,Paid Search,New,,Female
+C02266,2025-05-18,Kolkata,West Bengal,Paid Search,Returning,35-44,Non-binary
+C02267,2025-03-31,Ahmedabad,Gujarat,Instagram,Returning,35-44,Non-binary
+C02268,2024-02-06,Nagpur,Maharashtra,Paid Search,New,35-44,Female
+C02269,2025-01-14,Bengaluru,Karnataka,Referral,New,35-44,Non-binary
+C02270,2024-06-11,Ahmedabad,Gujarat,Referral,Returning,45-54,Prefer not to say
+C02271,2024-10-28,Nashik,Maharashtra,Paid Search,Returning,25-34,Male
+C02272,2024-10-26,Nagpur,Maharashtra,YouTube,New,25-34,Female
+C02273,2025-08-20,Bengaluru,Karnataka,Instagram,New,18-24,Non-binary
+C02274,2025-06-04,Hyderabad,Telangana,Direct,Loyal,55+,Prefer not to say
+C02275,2025-09-25,Kolkata,West Bengal,Paid Search,Loyal,25-34,Non-binary
+C02276,2025-01-18,Jaipur,Rajasthan,YouTube,Loyal,45-54,Male
+C02277,2025-05-08,Jaipur,Rajasthan,Paid Search,Returning,45-54,Female
+C02278,2024-03-07,Nashik,Maharashtra,Instagram,New,25-34,Male
+C02279,2024-10-11,Aurangabad,Maharashtra,Referral,Returning,18-24,Male
+C02280,2025-05-25,Hyderabad,Telangana,YouTube,Returning,18-24,Male
+C02281,2024-07-26,Ahmedabad,Gujarat,Instagram,Returning,45-54,Female
+C02282,2025-06-03,Hyderabad,Telangana,Organic Search,New,55+,Female
+C02283,2025-04-02,Mumbai,Maharashtra,Referral,Returning,25-34,Non-binary
+C02284,2024-07-06,Ahmedabad,Gujarat,Direct,Loyal,25-34,Male
+C02285,2025-04-12,Ahmedabad,Gujarat,Paid Search,New,55+,Non-binary
+C02286,2024-10-11,Jaipur,Rajasthan,Organic Search,Returning,18-24,Male
+C02287,2024-11-06,Jaipur,Rajasthan,Organic Search,New,25-34,Prefer not to say
+C02288,2024-04-10,mumbai,West Bengal,Referral,Loyal,18-24,Non-binary
+C02289,2024-03-15,Nashik,Maharashtra,Paid Search,New,45-54,Female
+C02290,2024-07-21,Kolkata,West Bengal,Organic Search,Returning,25-34,Prefer not to say
+C02291,2025-08-05,Delhi,Delhi,Organic Search,Returning,18-24,Prefer not to say
+C02292,2024-07-18,Nashik,Maharashtra,Referral,Returning,55+,Prefer not to say
+C02293,2024-09-14,Mumbai,Maharashtra,YouTube,Returning,45-54,Male
+C02294,2025-06-03,Hyderabad,Telangana,YouTube,Returning,35-44,Non-binary
+C02295,2024-09-11,Jaipur,Rajasthan,Instagram,New,55+,Non-binary
+C02296,2025-03-26,Nashik,Maharashtra,Organic Search,Loyal,25-34,Prefer not to say
+C02297,2024-11-22,Mumbai,Maharashtra,Referral,New,25-34,Male
+C02298,2025-03-18,Pune,Maharashtra,Direct,New,45-54,Non-binary
+C02299,2025-07-05,Nashik,Maharashtra,Paid Search,New,18-24,Male
+C02300,2024-11-10,Bengaluru,Karnataka,Referral,New,55+,Prefer not to say
+C02301,2024-11-03,Pune,Maharashtra,Referral,New,25-34,Non-binary
+C02302,2024-07-15,Aurangabad,Maharashtra,YouTube,Returning,25-34,Male
+C02303,2025-06-12,Hyderabad,Telangana,YouTube,Returning,45-54,Non-binary
+C02304,2024-09-26,Bengaluru,Karnataka,YouTube,Loyal,35-44,Non-binary
+C02305,2024-11-09,Aurangabad,Maharashtra,Instagram,Returning,35-44,Prefer not to say
+C02306,2025-03-11,Delhi,Delhi,Referral,New,45-54,Female
+C02307,2024-02-26,Chennai,Tamil Nadu,YouTube,New,25-34,Prefer not to say
+C02308,2024-01-20,Delhi,Delhi,Direct,New,35-44,Non-binary
+C02309,2024-01-25,Hyderabad,Telangana,Instagram,New,45-54,Non-binary
+C02310,2025-07-27,Jaipur,Rajasthan,Direct,New,25-34,Prefer not to say
+C02311,2024-04-19,Delhi,Delhi,Organic Search,New,35-44,Prefer not to say
+C02312,2025-08-30,Ahmedabad,Gujarat,YouTube,Loyal,18-24,Prefer not to say
+C02313,2025-05-13,Ahmedabad,Gujarat,Paid Search,New,55+,Prefer not to say
+C02314,2024-04-13,Mumbai,Maharashtra,Organic Search,Returning,35-44,Non-binary
+C02315,2024-10-18,Kolkata,West Bengal,Organic Search,New,18-24,Non-binary
+C02316,2025-02-27,Ahmedabad,Gujarat,Paid Search,Loyal,55+,Non-binary
+C02317,2024-07-23,Nagpur,Maharashtra,Referral,New,25-34,Non-binary
+C02318,2025-07-13,Nagpur,Maharashtra,Direct,New,55+,Non-binary
+C02319,2024-01-23,Ahmedabad,Gujarat,Paid Search,Returning,18-24,Non-binary
+C02320,2025-04-01,Hyderabad,Telangana,Direct,Loyal,25-34,Non-binary
+C02321,2024-08-21,Kolkata,West Bengal,YouTube,New,25-34,Non-binary
+C02322,2025-09-10,Delhi,Delhi,Direct,Loyal,25-34,Female
+C02323,2025-02-24,Nashik,Maharashtra,YouTube,New,45-54,Female
+C02324,2024-03-02,Jaipur,Rajasthan,Referral,New,55+,Prefer not to say
+C02325,2025-05-31,Mumbai,Maharashtra,Instagram,Returning,45-54,Non-binary
+C02326,2024-12-07,Nagpur,Maharashtra,Direct,New,18-24,Female
+C02327,2024-04-25,Jaipur,Rajasthan,Referral,New,55+,Female
+C02328,2025-04-24,Nagpur,Maharashtra,Referral,Returning,25-34,Female
+C02329,2025-03-17,Nashik,Maharashtra,Instagram,New,25-34,Non-binary
+C02330,2024-07-05,Pune,Maharashtra,Direct,Returning,45-54,Prefer not to say
+C02331,2025-02-15,Mumbai,Maharashtra,Referral,New,55+,Prefer not to say
+C02332,2024-01-09,Mumbai,Maharashtra,Paid Search,New,25-34,Non-binary
+C02333,2025-08-21,Bengaluru,Karnataka,Direct,Returning,55+,Prefer not to say
+C02334,2025-11-12,Nashik,Maharashtra,Paid Search,Returning,55+,Non-binary
+C02335,2025-08-13,Ahmedabad,Gujarat,Paid Search,New,25-34,Male
+C02336,2024-07-04,Delhi,Delhi,Organic Search,New,55+,Female
+C02337,2025-07-07,Aurangabad,Maharashtra,Instagram,Loyal,35-44,Non-binary
+C02338,2025-11-04,Bengaluru,Karnataka,Paid Search,New,25-34,Prefer not to say
+C02339,2024-08-26,Delhi,Delhi,Paid Search,Returning,18-24,Male
+C02340,2024-05-06,Kolkata,West Bengal,YouTube,New,25-34,Prefer not to say
+C02341,2025-04-02,Mumbai,Maharashtra,YouTube,New,25-34,Prefer not to say
+C02342,2024-05-07,Nagpur,Maharashtra,Organic Search,Loyal,55+,Female
+C02343,2024-08-02,Aurangabad,Maharashtra,Organic Search,Loyal,55+,Non-binary
+C02344,2024-11-20,Ahmedabad,Gujarat,YouTube,New,18-24,Non-binary
+C02345,2024-09-18,Kolkata,West Bengal,Referral,New,45-54,Female
+C02346,2025-01-24,Mumbai,Maharashtra,YouTube,New,18-24,Non-binary
+C02347,2024-11-13,Hyderabad,Telangana,Organic Search,New,35-44,Male
+C02348,2024-03-27,Ahmedabad,Gujarat,Direct,Returning,45-54,Prefer not to say
+C02349,2024-10-08,Mumbai,Maharashtra,Direct,Returning,35-44,Female
+C02350,2024-09-11,Aurangabad,Maharashtra,Paid Search,Returning,25-34,Male
+C02351,2025-04-26,Aurangabad,Maharashtra,Organic Search,New,25-34,Non-binary
+C02352,2025-09-24,Hyderabad,Telangana,YouTube,Returning,45-54,Male
+C02353,2025-06-15,Aurangabad,Maharashtra,Paid Search,Returning,25-34,Non-binary
+C02354,2024-06-15,Pune,Maharashtra,Organic Search,Returning,35-44,Prefer not to say
+C02355,2025-01-17,Nashik,Maharashtra,Instagram,Returning,,Female
+C02356,2024-01-30,Hyderabad,Telangana,YouTube,New,25-34,Prefer not to say
+C02357,2025-07-06,Mumbai,Maharashtra,YouTube,Returning,55+,Male
+C02358,2024-04-12,Aurangabad,Maharashtra,Organic Search,New,25-34,Female
+C02359,2024-03-08,Chennai,Tamil Nadu,Organic Search,Loyal,45-54,Prefer not to say
+C02360,2025-03-26,Jaipur,Rajasthan,Paid Search,Loyal,18-24,Non-binary
+C02361,2025-04-25,Kolkata,West Bengal,Instagram,New,55+,Non-binary
+C02362,2025-11-15,Nagpur,Maharashtra,Direct,New,45-54,Male
+C02363,2024-08-12,Aurangabad,Maharashtra,Referral,New,25-34,Male
+C02364,2024-03-25,Nashik,Maharashtra,Direct,New,45-54,Non-binary
+C02365,2024-04-17,Nagpur,Maharashtra,Paid Search,New,25-34,Non-binary
+C02366,2025-04-18,Hyderabad,Telangana,Direct,Returning,55+,Non-binary
+C02367,2024-12-01,Aurangabad,Maharashtra,YouTube,New,25-34,Female
+C02368,2025-01-29,Ahmedabad,Gujarat,Direct,New,25-34,Male
+C02369,2024-05-26,Mumbai,Maharashtra,Direct,New,25-34,Male
+C02370,2024-11-26,Chennai,Tamil Nadu,Organic Search,Returning,45-54,Non-binary
+C02371,2025-10-05,Bengaluru,Karnataka,Referral,New,25-34,Prefer not to say
+C02372,2024-09-26,Nagpur,Maharashtra,Referral,New,35-44,Non-binary
+C02373,2024-07-09,Hyderabad,Telangana,Instagram,New,45-54,Prefer not to say
+C02374,2024-04-08,Nashik,Maharashtra,Direct,Loyal,55+,Non-binary
+C02375,2025-01-09,Pune,Maharashtra,YouTube,Returning,55+,Male
+C02376,2024-08-20,Pune,Maharashtra,YouTube,Returning,18-24,Non-binary
+C02377,2024-12-21,Aurangabad,Maharashtra,Instagram,New,55+,Female
+C02378,2024-07-05,Jaipur,Rajasthan,YouTube,Returning,55+,Male
+C02379,2025-11-27,Aurangabad,Maharashtra,Paid Search,Returning,25-34,Non-binary
+C02380,2025-09-07,Jaipur,Rajasthan,Paid Search,Returning,55+,Female
+C02381,2025-01-06,Jaipur,Rajasthan,Referral,New,55+,Male
+C02382,2024-06-11,Hyderabad,Telangana,Organic Search,Returning,55+,Male
+C02383,2024-06-04,Ahmedabad,Gujarat,Referral,Loyal,55+,Prefer not to say
+C02384,2024-10-12,Bengaluru,Karnataka,Organic Search,Loyal,45-54,Non-binary
+C02385,2025-06-18,Chennai,Tamil Nadu,YouTube,Loyal,45-54,Non-binary
+C02386,2024-11-03,Aurangabad,Maharashtra,Organic Search,New,55+,Non-binary
+C02387,2025-09-19,Bengaluru,Karnataka,Referral,Loyal,18-24,Prefer not to say
+C02388,2024-05-27,Aurangabad,Maharashtra,YouTube,Returning,25-34,Prefer not to say
+C02389,2025-10-23,Aurangabad,Maharashtra,YouTube,New,25-34,Male
+C02390,2024-03-13,Hyderabad,Telangana,Paid Search,Loyal,35-44,Male
+C02391,2024-05-06,Chennai,Tamil Nadu,Direct,Returning,25-34,Male
+C02392,2024-05-25,Kolkata,West Bengal,Direct,New,35-44,Female
+C02393,2024-04-30,Nashik,Maharashtra,Referral,New,18-24,Prefer not to say
+C02394,2025-11-07,Bengaluru,Karnataka,YouTube,New,18-24,Prefer not to say
+C02395,2024-03-13,Aurangabad,Maharashtra,Direct,New,35-44,Female
+C02396,2024-09-18,Chennai,Tamil Nadu,Organic Search,Returning,45-54,Male
+C02397,2025-05-13,Ahmedabad,Gujarat,Instagram,New,18-24,Female
+C02398,2025-09-09,Ahmedabad,Gujarat,Referral,Loyal,25-34,Prefer not to say
+C02399,2025-03-18,Ahmedabad,Gujarat,YouTube,New,18-24,Non-binary
+C02400,2024-10-09,Ahmedabad,Gujarat,Instagram,Returning,35-44,Prefer not to say
+C02401,2024-09-14,Nashik,Maharashtra,Instagram,New,18-24,Prefer not to say
+C02402,2025-08-22,Bengaluru,Karnataka,YouTube,New,45-54,Non-binary
+C02403,2025-05-14,Pune,Maharashtra,Referral,Returning,55+,Prefer not to say
+C02404,2025-06-15,Nagpur,Maharashtra,Direct,New,55+,Female
+C02405,2025-10-20, MUMBAI ,Maharashtra,Organic Search,Returning,18-24,Male
+C02406,2025-08-17,Hyderabad,Telangana,Direct,Returning,55+,Prefer not to say
+C02407,2024-02-10,Chennai,Tamil Nadu,Instagram,Returning,45-54,Prefer not to say
+C02408,2025-06-19,Nagpur,Maharashtra,Organic Search,Loyal,45-54,Female
+C02409,2025-08-03,Bengaluru,Karnataka,Paid Search,New,35-44,Female
+C02410,2025-02-26,Delhi,Delhi,Organic Search,Returning,35-44,Non-binary
+C02411,2024-12-18,Nashik,Maharashtra,Instagram,Loyal,25-34,Non-binary
+C02412,2024-02-18,Kolkata,West Bengal,Instagram,New,35-44,Male
+C02413,2025-07-25,Bengaluru,Karnataka,Referral,Returning,45-54,Non-binary
+C02414,2025-05-26,Aurangabad,Maharashtra,Organic Search,New,55+,Male
+C02415,2024-11-09,Hyderabad,Telangana,Organic Search,Loyal,18-24,Prefer not to say
+C02416,2025-09-28,Hyderabad,Telangana,YouTube,Returning,45-54,Male
+C02417,2025-05-12,Delhi,Delhi,Instagram,New,45-54,Non-binary
+C02418,2024-06-21,Aurangabad,Maharashtra,Instagram,New,25-34,Non-binary
+C02419,2025-10-19,Jaipur,Rajasthan,Referral,New,55+,Male
+C02420,2025-09-25,Chennai,Tamil Nadu,Direct,New,18-24,Female
+C02421,2025-09-04,Ahmedabad,Gujarat,Direct,New,35-44,Male
+C02422,2024-12-14,Ahmedabad,Gujarat,Referral,New,25-34,Prefer not to say
+C02423,2024-10-27,Pune,Maharashtra,Referral,Returning,18-24,Non-binary
+C02424,2025-03-29,Bengaluru,Karnataka,Organic Search,New,25-34,Non-binary
+C02425,2025-05-21,Mumbai,Maharashtra,Paid Search,Returning,25-34,Male
+C02426,2025-03-26,Bengaluru,Karnataka,Direct,Returning,25-34,Female
+C02427,2024-09-06,Delhi,Delhi,Organic Search,Loyal,45-54,Prefer not to say
+C02428,2025-07-23,Chennai,Tamil Nadu,Referral,Loyal,25-34,Prefer not to say
+C02429,2025-06-15,Aurangabad,Maharashtra,Referral,New,55+,Prefer not to say
+C02430,2024-09-24,Ahmedabad,Gujarat,Direct,Returning,35-44,Non-binary
+C02431,2025-01-14,Chennai,Tamil Nadu,Instagram,Loyal,25-34,Non-binary
+C02432,2024-12-31,Jaipur,Rajasthan,Organic Search,Loyal,25-34,Non-binary
+C02433,2024-09-09,Ahmedabad,Gujarat,Referral,Returning,18-24,Prefer not to say
+C02434,2024-11-17,Jaipur,Rajasthan,Organic Search,Returning,55+,Male
+C02435,2024-12-22,Ahmedabad,Gujarat,Direct,Returning,55+,Male
+C02436,2024-10-02,Kolkata,West Bengal,Referral,Returning,45-54,Prefer not to say
+C02437,2025-08-28,Kolkata,West Bengal,YouTube,New,25-34,Female
+C02438,2025-04-04,Jaipur,Rajasthan,Referral,Returning,35-44,Prefer not to say
+C02439,2024-05-31,Ahmedabad,Gujarat,Organic Search,Returning,18-24,Non-binary
+C02440,2024-09-15,Nagpur,Maharashtra,Direct,New,55+,Prefer not to say
+C02441,2024-05-16,Chennai,Tamil Nadu,YouTube,New,45-54,Non-binary
+C02442,2025-11-21,Jaipur,Rajasthan,Instagram,New,55+,Prefer not to say
+C02443,2025-07-06,Aurangabad,Maharashtra,Direct,Returning,18-24,Female
+C02444,2025-01-01,Ahmedabad,Gujarat,Referral,New,18-24,Female
+C02445,2025-02-27,Jaipur,Rajasthan,Direct,New,25-34,Male
+C02446,2024-07-02,Nagpur,Maharashtra,Paid Search,New,45-54,Female
+C02447,2024-04-01,Hyderabad,Telangana,Organic Search,Loyal,55+,Prefer not to say
+C02448,2025-01-25,Chennai,Tamil Nadu,Direct,New,35-44,Male
+C02449,2024-11-14,Pune,Maharashtra,Instagram,New,45-54,Non-binary
+C02450,2024-04-02,Kolkata,West Bengal,Paid Search,New,25-34,Male
+C02451,2025-10-24,Hyderabad,Telangana,Direct,New,45-54,Female
+C02452,2024-09-20,Jaipur,Rajasthan,Organic Search,Loyal,18-24,Female
+C02453,2025-01-17,Nashik,Maharashtra,Organic Search,New,55+,Female
+C02454,2024-11-30,Mumbai,Maharashtra,YouTube,New,55+,Non-binary
+C02455,2024-06-25,Pune,Maharashtra,Paid Search,Returning,45-54,Male
+C02456,2024-08-11,Jaipur,Rajasthan,Instagram,New,25-34,Non-binary
+C02457,2024-06-30,Nagpur,Maharashtra,YouTube,Returning,25-34,Male
+C02458,2024-02-01,Kolkata,West Bengal,Referral,New,55+,Female
+C02459,2024-10-25,Delhi,Delhi,Organic Search,New,25-34,Male
+C02460,2025-05-24,Pune,Maharashtra,Paid Search,Returning,55+,Non-binary
+C02461,2025-11-05,Kolkata,West Bengal,Referral,Returning,45-54,Female
+C02462,2025-07-21,Nashik,Maharashtra,Organic Search,New,35-44,Male
+C02463,2025-05-17,Bengaluru,Karnataka,Paid Search,Returning,18-24,Non-binary
+C02464,2025-05-06,Mumbai,Maharashtra,Direct,Returning,55+,Female
+C02465,2024-04-03,Jaipur,Rajasthan,Direct,Returning,55+,Prefer not to say
+C02466,2025-10-20,Jaipur,Rajasthan,Paid Search,New,25-34,Prefer not to say
+C02467,2024-10-26,Bengaluru,Karnataka,Direct,New,45-54,Prefer not to say
+C02468,2025-05-17,Pune,Maharashtra,Organic Search,Returning,35-44,Prefer not to say
+C02469,2025-02-02,Nagpur,Maharashtra,Instagram,Returning,35-44,Female
+C02470,2024-02-12,Jaipur,Rajasthan,Paid Search,Loyal,35-44,Male
+C02471,2024-11-17,Nashik,Maharashtra,Direct,New,18-24,Female
+C02472,2025-01-29,Delhi,Delhi,Paid Search,New,55+,Female
+C02473,2025-03-20,Nashik,Maharashtra,Direct,Returning,25-34,Non-binary
+C02474,2024-02-15,Nashik,Maharashtra,Paid Search,New,25-34,Male
+C02475,2024-11-23,Ahmedabad,Gujarat,Organic Search,Returning,45-54,Male
+C02476,2025-10-17,Nagpur,Maharashtra,Referral,New,45-54,Male
+C02477,2024-04-29,Ahmedabad,Gujarat,Instagram,New,25-34,Non-binary
+C02478,2025-02-03,Aurangabad,Maharashtra,Paid Search,New,45-54,Female
+C02479,2024-05-25,Aurangabad,Maharashtra,Referral,New,35-44,Prefer not to say
+C02480,2025-08-07,Nashik,Maharashtra,Direct,Loyal,35-44,Male
+C02481,2024-10-06,mumbai,Maharashtra,YouTube,Returning,45-54,Prefer not to say
+C02482,2024-10-11,Chennai,Tamil Nadu,Paid Search,Returning,45-54,Non-binary
+C02483,2024-01-11,Nagpur,Maharashtra,Direct,Returning,18-24,Prefer not to say
+C02484,2025-11-09,Aurangabad,Maharashtra,Direct,New,18-24,Female
+C02485,2025-05-15,Aurangabad,Maharashtra,Organic Search,New,35-44,Male
+C02486,2024-09-19,Ahmedabad,Gujarat,Direct,Returning,45-54,Non-binary
+C02487,2024-10-20,Jaipur,Rajasthan,Instagram,Loyal,35-44,Female
+C02488,2025-02-08,Pune,Maharashtra,Paid Search,Loyal,55+,Prefer not to say
+C02489,2024-05-10,Bengaluru,Karnataka,Referral,Loyal,45-54,Prefer not to say
+C02490,2024-04-24,Pune,Maharashtra,Paid Search,New,45-54,Male
+C02491,2024-03-10,Pune,Maharashtra,Paid Search,New,35-44,Prefer not to say
+C02492,2024-05-26,Ahmedabad,Gujarat,YouTube,Returning,18-24,Male
+C02493,2024-11-21,Bengaluru,Karnataka,Organic Search,Returning,25-34,Non-binary
+C02494,2024-06-28,Delhi,Delhi,Instagram,New,18-24,Prefer not to say
+C02495,2024-06-05,Chennai,Tamil Nadu,Instagram,Returning,25-34,Male
+C02496,2024-07-18,Nashik,Maharashtra,Instagram,Returning,45-54,Female
+C02497,2024-03-12,Kolkata,West Bengal,Paid Search,Returning,35-44,Male
+C02498,2025-07-14,Aurangabad,Maharashtra,Instagram,New,18-24,Prefer not to say
+C02499,2025-07-01,Jaipur,Rajasthan,Organic Search,Returning,25-34,Non-binary
+C02500,2024-02-09,Hyderabad,Telangana,Paid Search,Loyal,25-34,Female
+C01311,2025-03-08,Pune,Maharashtra,Instagram,Returning,45-54,Prefer not to say
+C02462,2025-07-21,Nashik,Maharashtra,Organic Search,New,35-44,Male
+C01581,2025-08-09,Nashik,Maharashtra,Instagram,Returning,35-44,Male
+C01939,2024-03-23,Nagpur,Maharashtra,Instagram,New,45-54,Non-binary
+C01125,2024-04-23,Mumbai,Maharashtra,YouTube,New,55+,Female
