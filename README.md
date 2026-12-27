@@ -26,8 +26,6 @@ The project uses three datasets — Customers, Orders, and Order Items — conta
 
 Power Bi: Data Cleaning · Data Transformation · Data Modeling · DAX · KPI Development · Data Visualization · Business Analysis
 
-## Results
-
  ## Results
 
 The analysis revealed key insights into GlowCart’s sales performance and order operations. Delivered revenue reached ₹17.79M, with an average order value of ₹3,317 across 5,362 delivered orders. The analysis also identified a cancellation rate of 6.91%, highlighting an opportunity to investigate order-related issues and improve operational performance.
